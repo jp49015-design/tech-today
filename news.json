@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-11-28T20:29:44.936364+00:00",
+  "updated_at": "2026-11-29T01:33:34.277054+00:00",
   "articles": [
+    {
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "published": "2026-11-29T00:29:18+00:00",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your ey",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
+      "url": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
+      "source": "9to5Google",
+      "published": "2026-11-29T00:05:55+00:00",
+      "summary": "This Govee lights Black Friday deal is good all weekend, and it takes up to 37% off the Permanent Outdoor Lights I’ve been using for years. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/govee-permanent-outdoor-lights-app-box-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+      "source": "MacRumors",
+      "published": "2026-11-28T23:50:03+00:00",
+      "summary": "If your iPhone Duo experiences the inner display cracking issue , be aware that Apple may repair your device rather than replace it entirely at this point. Apple was initially providing customers with an entire iPhone Duo replacement if their device exhibited ",
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Display-Cracking.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "BMW explains why it’s skipping CarPlay Ultra",
+      "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+      "source": "9to5Mac",
+      "published": "2026-11-28T23:42:46+00:00",
+      "summary": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “ver",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/Aston-Martin_Apple-CarPlay-Ultra_03.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday",
+      "url": "https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/",
+      "source": "9to5Mac",
+      "published": "2026-11-28T22:42:16+00:00",
+      "summary": "Anker’s new MagGo Pro 2 power bank offers active cooling, 25W MagSafe fast charging, 10,000mAh of capacity, and a smart display – all in one package. Anker touts it as the fastest and coolest wireless power bank on the market. For Black Friday weekend, it’s on",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04231-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T22:28:01+00:00",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "published": "2026-11-28T21:15:00+00:00",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "published": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
+      "url": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
+      "source": "9to5Mac",
+      "published": "2026-11-28T20:30:00+00:00",
+      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Everyone ideally wants to save more of their hard earned money, ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/misma-app.png?w=1600",
+      "category": "apple"
+    },
     {
       "title": "A tech girlie’s Black Friday guide to fabulous nails",
       "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
@@ -1359,87 +1440,6 @@
       "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a fe",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24483620/236554_Garmin_Forerunner_265S_AKrales_0072.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
-    },
-    {
-      "title": "Thanksgiving Android app deals and freebies: Bioweaver, Deus Ex GO, Seoul Exorcist 1111, Hitman GO, more",
-      "url": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-      "source": "9to5Google",
-      "published": "2026-11-26T18:18:40+00:00",
-      "summary": "The giant Amazon Thanksgiving sale is now live as part of its ongoing Black Friday event, alongside the 1-day Best Buy Thanksgiving Flash Sale , but it is time to take a look at today’s Android game and app deals. We have titles like Sands of Salzaar, Radiant:",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Play-collage-f806db.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "9to5Mac Daily: November 26, 2026 – Tech we’re thankful for",
-      "url": "https://9to5mac.com/2026/11/26/daily-november-26-2026/",
-      "source": "9to5Mac",
-      "published": "2026-11-26T18:06:20+00:00",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by LiberNovo : ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 28 to ‘revamp’ iPhone notifications, per report",
-      "url": "https://9to5mac.com/2026/11/26/ios-28-to-revamp-iphone-notifications-per-report/",
-      "source": "9to5Mac",
-      "published": "2026-11-26T18:04:57+00:00",
-      "summary": "iOS 28 is coming next year, and a new rumor says the update will “revamp the iPhone’s notification system.” This comes as Android has introduced features like “Notification Organizer” to help users sort notifications into different categories. 9to5Mac is spons",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/01/ios183-summarize-notifications.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "source": "Ars Technica",
-      "published": "2026-11-26T18:00:29+00:00",
-      "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ford-GT41-and-GT40_06-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "15 years of investing in Colombia’s talent and future",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/",
-      "source": "Google Blog",
-      "published": "2026-11-26T18:00:00+00:00",
-      "summary": "Google marks 15 years in Colombia with over $1M in Google.org funding for AI education, small businesses, rural youth, and disaster relief.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Doodle.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "XTEINK’s pocket-sized X4 Pro e-reader is an easy stocking stuffer at $84",
-      "url": "https://9to5google.com/2026/11/26/xteinks-pocket-sized-x4-pro-e-reader-is-an-easy-stocking-stuffer-at-84/",
-      "source": "9to5Google",
-      "published": "2026-11-26T17:07:10+00:00",
-      "summary": "If you want to spend a little less time doomscrolling and a more time reading stuff you’ll actually remember, an e-reader you can actually slip into a pocket is a good place to start. Right now, the XTEINK X4 Pro is down to $84 , taking $15 off its usual $99 p",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/xteink-x4-pro.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-26T17:07:00+00:00",
-      "summary": "If you’re looking for a new laptop or a gift for the student in your life, you can save $100 on the MacBook Neo at several retailers, in both storage sizes and all four colors. The 256GB model is currently discounted to $599.99 at Amazon and Costco, while the ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268387_Apple_MacBook_Neo_AKrales_0543.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "Android app developers will soon have to share their address publicly",
-      "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-      "source": "The Verge",
-      "published": "2026-11-26T17:06:24+00:00",
-      "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under the",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24007893/acastro_STK112_android_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "google"
-    },
-    {
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "source": "TechCrunch",
-      "published": "2026-11-26T17:00:00+00:00",
-      "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "image": "",
-      "category": "apple"
     }
   ]
 }
