@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-11-29T18:02:31.742267+00:00",
+  "updated_at": "2026-11-30T00:00:26.168538+00:00",
   "articles": [
+    {
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "published": "2026-11-29T22:21:43+00:00",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:54:57+00:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "source": "The Verge",
+      "published": "2026-11-29T21:01:01+00:00",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "source": "The Verge",
+      "published": "2026-11-29T20:30:00+00:00",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. O",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T20:20:12+00:00",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "published": "2026-11-29T20:02:26+00:00",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator informati",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "published": "2026-11-29T20:00:00+00:00",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 d",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "source": "The Verge",
+      "published": "2026-11-29T19:48:46+00:00",
+      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T19:46:59+00:00",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "TechCrunch",
+      "published": "2026-11-29T18:38:49+00:00",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "source": "Ars Technica",
+      "published": "2026-11-29T18:23:27+00:00",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "iPod Nano Can Finally Run iOS",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "source": "MacRumors",
+      "published": "2026-11-29T18:10:38+00:00",
+      "summary": "A new, unofficial software project allows Apple's seventh-generation iPod nano to run iOS and classic iPhone apps. Despite looking like a miniature iPod touch, the device originally ran its own operating system with an unusual, iOS 6-like interface and round a",
+      "image": "https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg",
+      "category": "apple"
+    },
     {
       "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
       "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
@@ -45,6 +180,15 @@
       "summary": "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon. They originally sold for $249, but are commonly available for $199 outside major deal ev",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0108.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "apple"
+    },
+    {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "published": "2026-11-29T17:17:00+00:00",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "How GoPro built a better action camera at the exact right time",
@@ -125,15 +269,6 @@
       "published": "2026-11-29T15:36:00+00:00",
       "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
       "image": "",
-      "category": "other"
-    },
-    {
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-29T15:14:23+00:00",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
     {
@@ -1305,141 +1440,6 @@
       "summary": "In most Grand Theft Auto games, and most open-world games for that matter, the world is left open for you to explore once the credits roll. It could be Los Santos or a twisted take on Manhattan, but the idea is that the main story is just one part of the exper",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
-    },
-    {
-      "title": "The Best Black Friday iPhone Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:58:27+00:00",
-      "summary": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, and Black Friday 2026 is no different, with major discounts at AT&T and T-Mobile , as well as Best Buy . Right now we're tracking notable offers on the iPhone 18",
-      "image": "https://images.macrumors.com/article-new/2026/11/iphone-18-snow.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday iPhone Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:58:22+00:00",
-      "summary": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, and Black Friday 2026 is no different, with major discounts at AT&T and T-Mobile , as well as Best Buy . Right now we're tracking notable offers on the iPhone 18",
-      "image": "https://images.macrumors.com/article-new/2026/11/iphone-18-snow.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "These $297 Meta Quest 3S Black Friday deals come with a $50 gift card",
-      "url": "https://9to5google.com/2026/11/27/meta-quest-3s-black-friday-week-2026-deal/",
-      "source": "9to5Google",
-      "published": "2026-11-27T12:54:53+00:00",
-      "summary": "This year’s Meta Quest 3S Black Friday deal just got even sweeter with an additional bonus from Amazon or Target. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/meta-quest-3s-thanksgiving.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The Best Black Friday iPad Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-ipad-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:54:15+00:00",
-      "summary": "iPad deals are in abundance this Black Friday season, with major discounts on the M4 iPad Air and iPad mini 7 happening today. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small",
-      "image": "https://images.macrumors.com/article-new/2026/11/ipad-snowflakes.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday iPad Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-ipad-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:54:10+00:00",
-      "summary": "iPad deals are in abundance this Black Friday season, with major discounts on the M4 iPad Air and iPad mini 7 happening today. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small",
-      "image": "https://images.macrumors.com/article-new/2026/11/ipad-snowflakes.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday Apple Watch Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-apple-watch-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:48:33+00:00",
-      "summary": "Major Apple Watch discounts have arrived for Black Friday , including the year's best prices on Apple Watch Series 12, Apple Watch SE 3, Apple Watch Ultra 4, and Apple Watch Ultra 3. Note: MacRumors is an affiliate partner with some of these vendors. When you ",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-lights-blue.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday Apple Watch Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-apple-watch-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:48:29+00:00",
-      "summary": "Major Apple Watch discounts have arrived for Black Friday , including the year's best prices on Apple Watch Series 12, Apple Watch SE 3, Apple Watch Ultra 4, and Apple Watch Ultra 3. Note: MacRumors is an affiliate partner with some of these vendors. When you ",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-lights-blue.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday AirTag Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-airtag-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:43:55+00:00",
-      "summary": "One of the cheapest Black Friday deals this year is Apple's AirTag 2 for $18.00 at Amazon and Best Buy , down from $29.00. This deal is on the 1-Pack of the AirTag 2, and it's a new record low price for the accessory. Note: MacRumors is an affiliate partner wi",
-      "image": "https://images.macrumors.com/article-new/2026/11/airtag-2-lights.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday AirTag Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-airtag-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:43:55+00:00",
-      "summary": "One of the cheapest Black Friday deals this year is Apple's AirTag 2 for $18.00 at Amazon and Best Buy , down from $29.00. This deal is on the 1-Pack of the AirTag 2, and it's a new record low price for the accessory. Note: MacRumors is an affiliate partner wi",
-      "image": "https://images.macrumors.com/article-new/2026/11/airtag-2-lights.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday Mac Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-mac-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:39:36+00:00",
-      "summary": "Black Friday is here, and we're tracking some of the year's best prices on Apple's Mac lineup today. This includes the new M6 MacBook Pro, MacBook Pro with PROLED XDR, MacBook Neo, MacBook Air, and more. Note: MacRumors is an affiliate partner with some of the",
-      "image": "https://images.macrumors.com/article-new/2026/11/mac-candy.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday Mac Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-mac-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:39:32+00:00",
-      "summary": "Black Friday is here, and we're tracking some of the year's best prices on Apple's Mac lineup today. This includes the new M6 MacBook Pro, MacBook Pro with PROLED XDR, MacBook Neo, MacBook Air, and more. Note: MacRumors is an affiliate partner with some of the",
-      "image": "https://images.macrumors.com/article-new/2026/11/mac-candy.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday AirPods Deals",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-airpods-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T12:32:29+00:00",
-      "summary": "Black Friday season is always the best time of year to shop for AirPods , and this year Amazon has great discounts on AirPods Pro 3 and AirPods Max 2. Note: MacRumors is an affiliate partner with Amazon. When you click a link and make a purchase, we may receiv",
-      "image": "https://images.macrumors.com/article-new/2026/11/airpods-snow.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T12:30:00+00:00",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, the news, or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. H",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/268335_TCL_X11L_TV_JHiggins_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "source": "Ars Technica",
-      "published": "2026-11-27T12:05:01+00:00",
-      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/intel-card-1536x864-1-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Share of US Smartphone Market Hits 57% as Rivals Slip",
-      "url": "https://www.macrumors.com/2026/11/27/iphone-share-us-smartphone-market-rises/",
-      "source": "MacRumors",
-      "published": "2026-11-27T11:53:24+00:00",
-      "summary": "U.S. smartphone shipments fell 9% year-over-year in the third quarter of 2026, and yet Apple grew its share of the market from 50% to 57%, according to the latest U.S. Market Monitor data from Counterpoint Research . Apple was the only major manufacturer to av",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.jpg",
-      "category": "apple"
     }
   ]
 }
