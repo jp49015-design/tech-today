@@ -1,6 +1,825 @@
 {
-  "updated_at": "2026-11-30T07:56:04.691686+00:00",
+  "updated_at": "2026-11-30T20:54:38.060360+00:00",
   "articles": [
+    {
+      "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
+      "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T20:45:27+00:00",
+      "summary": "404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and more. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/App-Store-fraud.webp?w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "published": "2026-11-30T20:38:00+00:00",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge",
+      "published": "2026-11-30T20:32:52+00:00",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attack",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "source": "MacRumors",
+      "published": "2026-11-30T20:31:55+00:00",
+      "summary": "OpenAI on Friday filed a countersuit against Apple [ PDF ], accusing the Cupertino company of trade secret theft. OpenAI first mentioned the possibility of a counterclaim in October, and has now followed through. According to OpenAI, former Apple worker \"Emplo",
+      "image": "https://images.macrumors.com/article-new/2026/05/OpenAI-vs-Apple-Feature-scaled.jpg",
+      "category": "ai"
+    },
+    {
+      "title": "Get into vinyl for less with these Cyber Monday deals",
+      "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+      "source": "The Verge",
+      "published": "2026-11-30T20:30:00+00:00",
+      "summary": "Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every recor",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T20:13:36+00:00",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T20:09:28+00:00",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
+      "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T19:58:44+00:00",
+      "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iphone-duo-display-crack-issue.jpg?quality=82&strip=all&w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T19:45:37+00:00",
+      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+      "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T19:38:05+00:00",
+      "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg",
+      "category": "other"
+    },
+    {
+      "title": "MagSafe Monday: Anker’s MagStand puts three chargers into a stand that’s the size of a Coke can",
+      "url": "https://9to5mac.com/2026/11/30/anker-magstand/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T19:30:00+00:00",
+      "summary": "Getting everything charged on your nightstand can be tricky without having a bunch of cables dangling around. The Anker MagStand Charging Station puts all of it into one stand about the size of a Coke can, with a Qi2.2 MagSave pad on top, a retractable USB-C c",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Anker-MagStand-Charging-Station.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
+      "url": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel/",
+      "source": "9to5Google",
+      "published": "2026-11-30T19:30:00+00:00",
+      "summary": "Find Hub trackers are everywhere now, with the wallet cards perhaps among the most useful because, after all, losing your wallet is everyone’s nightmare. Lately, though, I’ve been checking out the “LOC8” wallet from Journey, a magnetic wallet that has a Find H",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/journey-loc8-wallet-pixel-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Giant collection of Android games and apps on sale for Cyber Monday",
+      "url": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
+      "source": "9to5Google",
+      "published": "2026-11-30T19:21:44+00:00",
+      "summary": "We are well into the Pixel 11 Pro, Pixel 11 Pro XL, this wild $200 price drop on Pixel Watch 5 , $100 off the brand new Echo Time , and the regularly $120 Echo Dot Max at just $50 while you’re at it. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Play-collage-df3ee7.webp?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "published": "2026-11-30T19:15:00+00:00",
+      "summary": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/Govee-Table-Lamp-2-Lifestyle-Image-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T19:14:57+00:00",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "published": "2026-11-30T19:14:07+00:00",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "ai"
+    },
+    {
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "source": "The Verge",
+      "published": "2026-11-30T19:00:00+00:00",
+      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "source": "Google Blog",
+      "published": "2026-11-30T19:00:00+00:00",
+      "summary": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp",
+      "category": "google"
+    },
+    {
+      "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
+      "url": "https://9to5mac.com/2026/11/30/daily-november-30-2026/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T18:58:20+00:00",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "SpaceX gives Cursor a new name and faster interface",
+      "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T18:56:06+00:00",
+      "summary": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/cursor.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple TV comedy from Ted Lasso creator hailed as ‘TV’s funniest show’ in return",
+      "url": "https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T18:52:27+00:00",
+      "summary": "Apple TV ( now only $6.99 for Cyber Monday ) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first reviews for Bad Monkey season 2. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/bad-monkey-season-2.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "published": "2026-11-30T18:50:02+00:00",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data",
+      "url": "https://9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026/",
+      "source": "9to5Google",
+      "published": "2026-11-30T18:41:06+00:00",
+      "summary": "Grab this Google Pixel Watch 5 LTE Cyber Monday deal for just $299 and get 2 years of free Google Fi data included with it. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-Watch-5-Display.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]",
+      "url": "https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T18:39:13+00:00",
+      "summary": "When the M4 Mac mini launched two years ago, I called it the best value in Mac computers. Not only because it could be had for just $599 at the time, but also because it featured upgradable storage capability for those brave enough to crack open its case. Time",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/MacBook-Air-Best-Value-in-Macs-1.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "published": "2026-11-30T18:32:14+00:00",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offe",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
+      "url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
+      "source": "MacRumors",
+      "published": "2026-11-30T18:31:33+00:00",
+      "summary": "WhatsApp today ended support for iPhones running older versions of iOS. iOS 15.5 is now the earliest version of iOS WhatsApp supports, up from iOS 15.1. All iPhones that can run iOS 15.1 can also run iOS 15.5, so WhatsApp users on iOS 15.1 just need to update ",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T18:28:09+00:00",
+      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T18:18:28+00:00",
+      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Motorola’s ‘Razr Flex’ foldable leaks in real-life images with Fold 8 shape, almost no crease",
+      "url": "https://9to5google.com/2026/11/30/motorolas-razr-flex-foldable-leaks-in-real-life-images-with-fold-8-shape-almost-no-crease/",
+      "source": "9to5Google",
+      "published": "2026-11-30T18:07:00+00:00",
+      "summary": "New images show off Motorola’s upcoming “Razr Flex” foldable with its Galaxy Z Fold 8 / iPhone Duo shape, and a minimal display crease too. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-razr-flex-leak-ah-3.webp?w=1200",
+      "category": "google"
+    },
+    {
+      "title": "Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more",
+      "url": "https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T17:52:43+00:00",
+      "summary": "We have moved into the final 24 hours of the biggest deal season of the year with Amazon’s massive Cyber Monday sale now in full swing. Alongside the all-time low on Apple Watch Series 12 at $100 off , we now have the best prices ever on the Black Titanium App",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-cyber-Monday-deals-Macbook-AirPods-Apple-Watch.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T17:39:34+00:00",
+      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
+      "category": "google"
+    },
+    {
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T17:28:24+00:00",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T17:22:08+00:00",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+      "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+      "source": "The Verge",
+      "published": "2026-11-30T17:21:28+00:00",
+      "summary": "If you missed the slew of Apple deals available for Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes f",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0245.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "apple"
+    },
+    {
+      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "source": "The Verge",
+      "published": "2026-11-30T17:19:12+00:00",
+      "summary": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars st",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/KIT-FF-000541-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T17:00:00+00:00",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google Blog",
+      "published": "2026-11-30T17:00:00+00:00",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Cyber Monday deals: S26 Ultra $500+ off, new metal Kindle all-time low, Surface Laptops $600 off, more",
+      "url": "https://9to5google.com/2026/11/30/cyber-monday-deals-s26-ultra-kindle-surface-laptops-pixel/",
+      "source": "9to5Google",
+      "published": "2026-11-30T16:59:57+00:00",
+      "summary": "Update: This Pixel Watch 5 model just plummeted in price and is now $200 off at Amazon. We have moved into the final day of the biggest deal season of the year with Amazon’s massive Cyber Monday sale now in full swing alongside Best Buy’s giant sale event . Jo",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/9to5Google-Nov-30.webp?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More",
+      "url": "https://www.macrumors.com/2026/11/30/best-cyber-monday-accessory-deals/",
+      "source": "MacRumors",
+      "published": "2026-11-30T16:52:22+00:00",
+      "summary": "Cyber Monday is here, and as part of the event we're tracking great discounts on Apple-related accessories. If you're looking for Apple products, our dedicated post on all the Apple Cyber Monday deals available now covers every Apple device on sale right now. ",
+      "image": "https://images.macrumors.com/article-new/2026/11/Cyber-Monday-Deals-26-9.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T16:44:41+00:00",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "iOS 27.3 adds two-factor authentication redesign, here’s what’s new",
+      "url": "https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T16:40:53+00:00",
+      "summary": "iOS 27.3 is currently in beta and launches to all users very soon . Alongside its many new features , iOS 27.3 will introduce a redesign of Apple’s two-factor authentication feature. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iPhone-18-Pro-homescreen.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Podcasts Now Has Its Own Year-End Replay",
+      "url": "https://www.macrumors.com/2026/11/30/apple-podcasts-replay/",
+      "source": "MacRumors",
+      "published": "2026-11-30T16:32:23+00:00",
+      "summary": "Apple today launched Apple Podcasts Replay, letting users see which shows and podcast categories they spent the year listening to and watching. In its announcement , Apple explained that Replay displays each user's results on cards that fill the screen, just l",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-podcasts-replay-2026.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T16:31:39+00:00",
+      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
+      "url": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T16:31:06+00:00",
+      "summary": "The 2026 main event Amazon Cyber Monday sale is now in full swing, and with just 24 hours left on the biggest deal event of the year, we are taking a closer look at the all-time low Apple Watch deals . Not only do we have Apple Watch Series 12 sitting at the l",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Podcasts launches Replay 2026, its first-ever listening recap",
+      "url": "https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T16:24:10+00:00",
+      "summary": "Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-podcasts-replay-2026.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Music's Most Popular Song in 2026 Revealed",
+      "url": "https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026/",
+      "source": "MacRumors",
+      "published": "2026-11-30T16:19:03+00:00",
+      "summary": "Apple today released year-end charts for Apple Music and Shazam . Apple said country singer Ella Langley's \"Choosin' Texas\" was 2026's most popular song on Apple Music, at least through November 11, with the company noting that the song spent more than 50 days",
+      "image": "https://images.macrumors.com/article-new/2026/10/apple-music-new-logo-red.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T16:15:45+00:00",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Last Chance Holiday Streaming Deals: Apple TV and Disney+/Hulu Offers End Today",
+      "url": "https://www.macrumors.com/2026/11/30/last-chance-streaming-deals/",
+      "source": "MacRumors",
+      "published": "2026-11-30T16:09:31+00:00",
+      "summary": "We highlighted a few streaming deals during Black Friday last week, and today is your last chance to get two of them before they're gone for good. This includes big discounts on Apple TV and the Disney+/Hulu bundle . Note: MacRumors is an affiliate partner wit",
+      "image": "https://images.macrumors.com/article-new/2026/11/cyber-streaming.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T16:05:58+00:00",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:59:45+00:00",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more",
+      "url": "https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T15:59:13+00:00",
+      "summary": "The official 2026 Amazon Cyber Monday main event is now live and loaded with brilliant Apple deals, from the crazy $400 price drops on M5 MacBook Air right through to MacBook Neo at $599 ($100 off), we are also tracking the best prices of the year on AirPods P",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-rc-airpods-pro-3.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Most adults would rather quit social media than comply with digital ID age checks",
+      "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:57:46+00:00",
+      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple Music Replay 2026 now available: Highlight Reel, new data, more",
+      "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T15:50:00+00:00",
+      "summary": "The full-year Apple Music Replay 2026 recap is now available . Starting today, you can view a Highlight Reel recapping your top artists, songs, albums, and more for 2026. You can view it on the Apple Music website and in the “Home” tab of the Music app. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-music-replay.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:45:19+00:00",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "YouTube on mobile adds glassy pill navigation buttons",
+      "url": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/",
+      "source": "9to5Google",
+      "published": "2026-11-30T15:42:53+00:00",
+      "summary": "The ever-evolving YouTube on mobile is getting more changes, with a glassy pill UI element in the latest set of interface alterations to the streaming service. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/YouTube-Premium-interface-1.jpg?quality=82&strip=all&w=1600",
+      "category": "youtube"
+    },
+    {
+      "title": "Apple Music Replay 2026 Now Fully Available",
+      "url": "https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available/",
+      "source": "MacRumors",
+      "published": "2026-11-30T15:39:22+00:00",
+      "summary": "Apple today announced that the full Apple Music Replay 2026 experience is now available, allowing you to reflect on your listening habits over the past year. Apple Music already offers monthly Replay playlists throughout the year, but this full year-end experi",
+      "image": "https://images.macrumors.com/article-new/2026/11/Apple-Music-Replay-2026.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "PSA: Apple’s Black Friday Shopping Event ends tonight",
+      "url": "https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T15:32:52+00:00",
+      "summary": "You have just a few more hours to take advantage of Apple’s Black Friday Event . You can score an Apple Gift Card of up to $300 when you buy an eligible Apple device. The event kicked off on Friday, and it wraps up tonight at 11:59 p.m. PT. Apple’s promo, of c",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-black-friday-sale.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:30:00+00:00",
+      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
+      "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T15:16:19+00:00",
+      "summary": "iOS 27.3 and watchOS 27.3 introduce a powerful new AI feature on compatible hardware: Siri Recap. And leaker pdfu has discovered Apple’s plans to expand and upgrade recaps with suggested actions. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/ios-27-3-siri-recap-music-example.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
+      "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update/",
+      "source": "9to5Google",
+      "published": "2026-11-30T15:15:00+00:00",
+      "summary": "Fairphone has officially launched its Android 17 update for the latest Fairphone 6 and Fairphone 6+ devices. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/fairphone-gen-6-plus-3.webp?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Motorola Signature 27 is still getting GrapheneOS, but next year after ‘early’ launch",
+      "url": "https://9to5google.com/2026/11/30/motorola-signature-27-is-still-getting-grapheneos-but-next-year-after-early-launch/",
+      "source": "9to5Google",
+      "published": "2026-11-30T15:12:34+00:00",
+      "summary": "GrapheneOS’s original Signature 27 launch schedule seems unchanged, despite rumors of a support delay. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-graphene-os-logo-with-box-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple Pay Supporting the Fight Against AIDS This Week",
+      "url": "https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations/",
+      "source": "MacRumors",
+      "published": "2026-11-30T15:09:48+00:00",
+      "summary": "Apple has announced that it will again donate $5 to the Global Fund to Fight AIDS, Tuberculosis and Malaria for every purchase made using Apple Pay on Apple.com, through the Apple Store app, or at an Apple Store in the U.S. and many other countries from today ",
+      "image": "https://images.macrumors.com/article-new/2024/12/Apple-Pay-RED.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:05:53+00:00",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "Samsung ends free screen protector replacements for Galaxy foldables as price doubles",
+      "url": "https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/",
+      "source": "9to5Google",
+      "published": "2026-11-30T15:05:00+00:00",
+      "summary": "Samsung is making an interesting change for its Galaxy Z series foldables, stripping away a long-running promotion that offered free screen protector replacements for the inner display while also doubling the cost of those replacements going forward. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Screen-protector-on-Galaxy-Z-Fold-8.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google Blog",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Spotify confirms Wrapped 2026 ‘drops soon,’ probably this week",
+      "url": "https://9to5google.com/2026/11/30/spotify-confirms-wrapped-2026-drops-soon-probably-this-week/",
+      "source": "9to5Google",
+      "published": "2026-11-30T14:45:00+00:00",
+      "summary": "It’s almost time. Spotify has confirmed that Wrapped 2026 is dropping very soon. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/spotify-logo-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T14:40:03+00:00",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "category": "ai"
+    },
+    {
+      "title": "Apple Watch Ultra 4 Cyber Monday Deal Takes $150 Off Select Models",
+      "url": "https://www.macrumors.com/2026/11/30/apple-watch-ultra-4-cyber-monday/",
+      "source": "MacRumors",
+      "published": "2026-11-30T14:34:02+00:00",
+      "summary": "The Apple Watch Ultra 4 is back down at its all-time low price for Cyber Monday, available for $649.00 in a few colors, down from $799.00. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may rec",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-ultra-4-cyber.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple TV is $6.99/month (50% off) for today only, offer ends tonight",
+      "url": "https://9to5mac.com/2026/11/30/apple-tv-is-6-99-month-for-today-only-offer-ends-tonight/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T14:25:34+00:00",
+      "summary": "Apple TV has a Cyber Monday deal available now that lets new and returning subscribers get the service for just $6.99/month for up to six months (normally $14.99/month). Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/appl-tv-icon-26.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T14:23:06+00:00",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+      "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T14:13:02+00:00",
+      "summary": "Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot more. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/siri-ai.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
+      "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
+      "source": "MacRumors",
+      "published": "2026-11-30T14:12:47+00:00",
+      "summary": "Apple today announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions. The partnerships cover older reporting as well as breaking news, giving ‌Siri‌ more material to consult when respon",
+      "image": "https://images.macrumors.com/article-new/2026/11/Siri-AI-Icon.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T14:11:43+00:00",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple's New (RED) Products Available for Pickup a Day Early",
+      "url": "https://www.macrumors.com/2026/11/30/red-products-available-for-pickup-early/",
+      "source": "MacRumors",
+      "published": "2026-11-30T14:10:44+00:00",
+      "summary": "Apple's new (RED) collection is already available for same-day pickup at select Apple Stores, despite the company announcing that in-store availability would begin Tuesday, December 1. The HomePod mini 2 , AirPods Pro 3 with Wrist Strap, AirPods Max 2 , AirTag",
+      "image": "https://images.macrumors.com/article-new/2026/11/product-red-homepod-mini-2.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Google to roll out SMS verification to resolve automated account locks",
+      "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T14:07:49+00:00",
+      "summary": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "Picking up a Motorola Signature 27? Grab Motorola’s 90W charger while it’s still on sale for $48",
+      "url": "https://9to5google.com/2026/11/30/motorola-signature-27-90w-charger-cyber-monday-deal-2026/",
+      "source": "9to5Google",
+      "published": "2026-11-30T14:02:46+00:00",
+      "summary": "The Motorola Signature 27 is North America’s fastest-charging flagship phone of 2026, but you’ll need the right charger to get the job done. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-turbopower-charging-01.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
+      "url": "https://9to5google.com/2026/11/30/best-cyber-monday-deals-google-samsung-kindle-echo/",
+      "source": "9to5Google",
+      "published": "2026-11-30T14:01:14+00:00",
+      "summary": "The Pixel 11 Pro, Pixel 11 Pro XL, and dropped even lower and start from $285), not be outdone by all-time low on the 2026 Google Home Speaker and Google Pixelsnap Ring Stand at $24 . Alongside at least $450 off Galaxy Z Fold 8 and the S26 Ultra at $450 off (t",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Best-Cyber-Monday-deals-Android-Google-Samsung-2026.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "2026 tech gift guide for Apple users [Cyber Monday prices]",
+      "url": "https://9to5mac.com/2026/11/30/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T14:00:00+00:00",
+      "summary": "It’s Cyber Monday, and I’ve updated my 2026 tech gift guide with prices checked November 30. These are products I’ve used myself and would give to the Apple users in my life. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/2026-9to5mac-gift-guide.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
+      "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T13:53:13+00:00",
+      "summary": "The main event Cyber Monday sales are now live with millions of price drops at the ready over at Amazon and elsewhere. While the $100 price drop on AirPods Pro 3 is going in and out stock now, we do have a solid $150 off the latest AirPods Max 2 , all-time low",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Best-Cyber-Monday-Apple-deals-2026.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "M4 iPad Air Drops to Best Ever Post-Hike Prices for Cyber Monday",
+      "url": "https://www.macrumors.com/2026/11/30/m4-ipad-air-drops-cyber-monday/",
+      "source": "MacRumors",
+      "published": "2026-11-30T13:48:27+00:00",
+      "summary": "Apple's M4 iPad Air has hit a few new low prices for Cyber Monday, with as much as $150 off select models. Prices start at $599.00 for the 11-inch 128GB Wi-Fi iPad Air, down from $749.00, which is $50 cheaper than the deal we saw on Black Friday. Note: MacRumo",
+      "image": "https://images.macrumors.com/article-new/2026/11/m4-ipad-air-cyber.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "published": "2026-11-30T13:47:50+00:00",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "Apple's New (RED) Accessories Require Buying New Devices",
+      "url": "https://www.macrumors.com/2026/11/30/red-accessories-require-buying-devices/",
+      "source": "MacRumors",
+      "published": "2026-11-30T13:47:28+00:00",
+      "summary": "Apple's new (RED) Wrist Strap, Apple Watch Sport Band, and AirTag FineWoven Key Ring cannot be purchased separately, with each accessory exclusive to a bundle that includes a specially engraved device. The accessories are part of the new collection Apple annou",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-series-12-product-red.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
+      "url": "https://www.macrumors.com/2026/11/30/best-cyber-week-apple-deals/",
+      "source": "MacRumors",
+      "published": "2026-11-30T13:28:00+00:00",
+      "summary": "Cyber Week is here, and you can find popular Apple products like AirPods, iPad, Apple Watch, and more at all-time low prices. In this article, the majority of the discounts will be found on Amazon, and many of the deals we were tracking during Black Friday are",
+      "image": "https://images.macrumors.com/article-new/2026/11/Cyber-Monday-Deals-26-2.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Announces Five New (RED) Products",
+      "url": "https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products/",
+      "source": "MacRumors",
+      "published": "2026-11-30T13:27:00+00:00",
+      "summary": "Apple today announced five new (RED) products, all of which can be ordered starting today and will be available in Apple Stores on Tuesday, December 1 in the U.S. and dozens of other countries. However, Apple's website shows that in-store pickup is available i",
+      "image": "https://images.macrumors.com/article-new/2026/11/Apple-Five-RED-Products.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
+      "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T13:19:06+00:00",
+      "summary": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. It follows two earlier reports , one of which had an accurate photo of the box for the new HomePod m",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Here-are-all-the-new-Apple-RED-products-–-AirTag-Apple-Watch-HomePod-and-more.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T12:54:34+00:00",
+      "summary": "The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banne",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Should revamped iPhone notifications allow us to block promos? [Poll]",
+      "url": "https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T12:11:07+00:00",
+      "summary": "Way back in 2020, I wrote a feature request asking for more finely grained control over notifications . While Apple does fulfill many of these, this one hasn’t yet happened. A new report says that the company is planning to revamp notifications as part of iOS ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iPhone-notifications-revamp-needs-to-allow-us-to-block-promos.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T12:00:18+00:00",
+      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg",
+      "category": "google"
+    },
+    {
+      "title": "Your second phone case is free during Otterbox’s Cyber Week BOGO sale",
+      "url": "https://9to5google.com/2026/11/30/your-second-phone-case-is-free-during-otterboxs-cyber-week-bogo-sale/",
+      "source": "9to5Google",
+      "published": "2026-11-30T12:00:00+00:00",
+      "summary": "A phone case is one of those purchases you appreciate most when something goes wrong. A device slides off the couch, slips out of a jacket pocket, or takes a tumble while you’re jogging and you’re thanking your past self for buying yourself a little clumsiness",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/08/OtterBox-Pixel-9-cases-02.webp?w=1200",
+      "category": "google"
+    },
+    {
+      "title": "Apple Could Be Forced to Allow Rival App Stores in Yet Another Country",
+      "url": "https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/",
+      "source": "MacRumors",
+      "published": "2026-11-30T11:10:25+00:00",
+      "summary": "Apple is facing demands to allow third-party app stores in yet another country, with Chile's competition regulator seeking changes to its rules and a fine of more than $80 million. The Fiscalía Nacional Económica (FNE) announced late last week that it had brou",
+      "image": "https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Black.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
+      "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
+      "source": "9to5Mac",
+      "published": "2026-11-30T08:01:46+00:00",
+      "summary": "The official 2026 Amazon Cyber Monday main event is now live ! This is it, the final 24-hours of the biggest deal season of the year has arrived and the clock starts ticking now. With AirPods Pro 3 now live again at a wild $100 off , crazy $400 price drops on ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Amazon-Cyber-Monday-2026-now-live.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
       "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
@@ -164,15 +983,6 @@
       "category": "other"
     },
     {
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "source": "The Verge",
-      "published": "2026-11-29T17:46:36+00:00",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
       "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
       "source": "TechCrunch",
@@ -254,19 +1064,10 @@
       "category": "other"
     },
     {
-      "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
-      "url": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/",
-      "source": "MacRumors",
-      "published": "2026-11-29T15:50:32+00:00",
-      "summary": "Cyber Week is here, and you can find popular Apple products like AirPods, iPad, Apple Watch, and more at all-time low prices. In this article, the majority of the discounts will be found on Amazon, and many of the deals we were tracking during Black Friday are",
-      "image": "https://images.macrumors.com/article-new/2026/11/Cyber-Monday-Deals-26-2.jpg",
-      "category": "apple"
-    },
-    {
       "title": "Apple Gift Card Purchases Over $100 on Amazon Include $15 Credit",
       "url": "https://www.macrumors.com/2026/11/29/apple-gift-card-amazon-deal/",
       "source": "MacRumors",
-      "published": "2026-11-29T15:39:35+00:00",
+      "published": "2026-11-29T15:39:26+00:00",
       "summary": "Offers on Apple gift cards are rare nowadays, but this Black Friday/Cyber Monday season you can get $15 in Amazon credit when purchasing an Apple gift card worth $100 or more. Note: MacRumors is an affiliate partner with Amazon. When you click a link and make ",
       "image": "https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg",
       "category": "apple"
@@ -639,807 +1440,6 @@
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more",
-      "url": "https://9to5mac.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-3-macbook/",
-      "source": "9to5Mac",
-      "published": "2026-11-28T13:26:54+00:00",
-      "summary": "The official Amazon Black Friday sale has now transitioned to the official Cyber Monday Weekend event , and the Apple deals are still soaring. Alongside AirPods Pro 3 at the fantastic $100 off and AirPods Max at $130 off , we also still have the Apple Watch Se",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Cyber-Monday-Weekend-Apple-deals-now-live.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better",
-      "url": "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review/",
-      "source": "9to5Google",
-      "published": "2026-11-28T13:00:00+00:00",
-      "summary": "Robot vacuums and mops have come a long way from that old Roomba you’ve been using, and having tested a lot of different options, the Narwal Freo 20 lands the title of my favorite options this year thanks to its thoughtful design, excellent performance, and so",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/narwal-freo-20-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "source": "Ars Technica",
-      "published": "2026-11-28T12:00:20+00:00",
-      "summary": "Kindles are getting costlier faster than they're getting better.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
-      "category": "other"
-    },
-    {
-      "title": "HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement",
-      "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
-      "source": "MacRumors",
-      "published": "2026-11-28T03:50:47+00:00",
-      "summary": "The rumored (PRODUCT)RED version of the HomePod mini 2 has seemingly been spotted on display at a few stores before it is announced. The speaker is expected to be released by Tuesday, December 1, which is World AIDS Day. The photo on the left was initially sha",
-      "image": "https://images.macrumors.com/article-new/2026/11/HomePod-Mini-2-RED-Photos.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-28T03:30:00+00:00",
-      "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, w",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "The absolute best Black Friday deals you can still get",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-28T03:28:32+00:00",
-      "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_BLACK_FRIDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
-      "url": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
-      "source": "9to5Mac",
-      "published": "2026-11-28T03:07:04+00:00",
-      "summary": "Earlier this week, Bloomberg reported that Apple was gearing up to launch Product(RED) versions of select products, including the HomePod mini 2. However, a retail store may have inadvertently put the new model on display ahead of its official announcement. He",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/product-red-render-homepod-mini.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "source": "The Verge",
-      "published": "2026-11-28T01:30:00+00:00",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24662269/DSCF0790_Enhanced_NR_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "source": "The Verge",
-      "published": "2026-11-28T00:02:49+00:00",
-      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can g",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/img_20261127171000_s224i5s0.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves",
-      "url": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T23:58:36+00:00",
-      "summary": "The main event Amazon Black Friday sale is flying , and, much like some of you, we didn’t quite finish up our shopping during yesterday’s wild sale. For Black Friday edition of In My cart we are sharing with everyone the deals we are about to or have already c",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/In-My-Cart-Black-Friday-sale-we-are-buying-Amazon.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T23:53:19+00:00",
-      "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earli",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268836_MacBook_Pro_touchscreen_OLED_handson_ADiBenedetto_0048.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T23:32:17+00:00",
-      "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’r",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/8A0A6240.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-      "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T23:32:00+00:00",
-      "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-      "source": "The Verge",
-      "published": "2026-11-27T23:30:32+00:00",
-      "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional plat",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/V1-scaled-1.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T23:30:00+00:00",
-      "summary": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding which movie to watch feels less annoying; sifting through a movi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/9349173/BR-TRL-059_2040.0.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "WhatsApp announces travel eSIMs, tests view-once texts and a cleaner interface",
-      "url": "https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T22:30:06+00:00",
-      "summary": "In addition to officially announcing support for in-app travel eSIM purchases, WhatsApp is now reportedly testing two new features on iOS. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T22:30:00+00:00",
-      "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Friday. Right now, Amazon and Walmart are bo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268850_iPad_Mini_2026_DPierce_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "Google still doesn’t have a new Nest Hub to sell me, and I’m pretty tempted by Amazon’s Echo Show deals",
-      "url": "https://9to5google.com/2026/11/27/amazon-echo-show-black-friday-google-nest-hub/",
-      "source": "9to5Google",
-      "published": "2026-11-27T22:05:00+00:00",
-      "summary": "It’s infuriating that Google still hasn’t released a new Nest Hub, and it makes Amazon’s Black Friday discounts for Echo Show smart displays pretty darn tempting. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/09/amazon-echo-show-2025.jpg?quality=82&strip=all&w=1320",
-      "category": "google"
-    },
-    {
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T21:50:00+00:00",
-      "summary": "While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/World-of-Warcraft-Shaman-keyart.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
-      "url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T21:49:17+00:00",
-      "summary": "Counterpoint Research says Apple led smartphone sales in China during this year’s Double 11 shopping festival (also known as Singles’ Day), despite a broader slump in smartphone demand. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Craig-Federighi-on-how-Apple-helps-developers-make-the-most-of-the-iPhone-Duo.jpg?quality=82&strip=all&w=1500",
-      "category": "apple"
-    },
-    {
-      "title": "Pixelated 127: Nobody reads, nobody writes",
-      "url": "https://9to5google.com/2026/11/27/pixelated-127-nobody-reads-nobody-writes/",
-      "source": "9to5Google",
-      "published": "2026-11-27T21:30:00+00:00",
-      "summary": "Welcome to Pixelated episode 127. This week, we’re unlocking a bonus episode from the vault. Originally recorded in the aftermath of the Pixel 11 launch and review cycle, listen in as Abner, Damien, and Will discuss how they stay motivated to continue reportin",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Which Waterdrop water filters are actually worth buying this Black Friday?",
-      "url": "https://9to5google.com/2026/11/27/which-waterdrop-water-filters-are-actually-worth-buying-this-black-friday/",
-      "source": "9to5Google",
-      "published": "2026-11-27T21:17:44+00:00",
-      "summary": "Black Friday can turn something as simple as a home water upgrade into a real headache. Do you need a system that fills a glass in seconds, or one that keeps always-ready hot water available right on the counter? Maybe you’re more worried about finding one tha",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/WD-X16-7-crop.jpg?quality=82&strip=all&w=1200",
-      "category": "google"
-    },
-    {
-      "title": "The absolute best Black Friday deals we’ve found (so far)",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "published": "2026-11-27T21:09:43+00:00",
-      "summary": "This year’s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_BLACK_FRIDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "MacWhisper now remembers speakers’ voices across recordings",
-      "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T21:08:01+00:00",
-      "summary": "Dutch developer Jordi Bruin rolled out an update to his excellent transcription app MacWhisper this week with a much-requested feature: the ability to automatically identify previously named speakers in new recordings. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/macwhisper.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
-      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-      "source": "The Verge",
-      "published": "2026-11-27T20:48:04+00:00",
-      "summary": "Akai is continuing to open up its various music-making platforms with the MPC Sample 1.4 firmware. My favorite (and the most affordable) of the MPC samplers has become a popular home for vibe-coded custom firmwares and mods. The company has decided, rather tha",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268415_MPC_Sample_TO_Brien_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Here are the best Apple Watch deals for Black Friday",
-      "url": "https://9to5mac.com/2026/11/27/here-are-the-best-apple-watch-deals-for-black-friday/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T20:40:35+00:00",
-      "summary": "Amazon is serving up the best prices ever on the latest Apple Watch models for Black Friday 2026. As we push through the biggest sale of the year, with particularly fantastic deals live on AirPods Pro 3 at an insane $100 off and 2026 AirPods Max at $130 off , ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-series-12-ceramic1.jpeg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple faces potential $80 million fine and App Store overhaul in Chile [U: Apple responds]",
-      "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T20:31:12+00:00",
-      "summary": "Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution and in-app purchases. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple faces potential $80 million fine and App Store overhaul in Chile",
-      "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T20:31:12+00:00",
-      "summary": "Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution and in-app purchases. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T20:30:00+00:00",
-      "summary": "If our sub-$30 Black Friday roundup has you hungry for more great gadgets at low prices, you can currently grab the Nothing CMF Buds 2A in black starting at $17.89 on Amazon for Black Friday, which is about $11 less than the MSRP and the lowest price we’ve see",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/CMF-Buds-2a-in-Dark-Grey.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple’s latest AirTags have dropped to just $18 a pop for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042841/apple-airtag-2-black-friday-deal-2026-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T20:30:00+00:00",
-      "summary": "If you’re tired of constantly scrounging around for your lost belongings, Apple’s second-gen AirTags are on sale for an all-time low of $18 at Amazon, Walmart, and Best Buy. The handy location trackers have a list price of $29 each, but have been consistently ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268280_AirTags_2_AKrales_0003.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more",
-      "url": "https://9to5mac.com/2026/11/27/daily-november-27-2026/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T20:01:59+00:00",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by LiberNovo : ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "You might lose your Oura health data if you’re still using an old Android phone",
-      "url": "https://www.theverge.com/gadgets/1044314/oura-ring-health-data-android-11",
-      "source": "The Verge",
-      "published": "2026-11-27T19:44:19+00:00",
-      "summary": "Oura will be dropping support for Android 11 on December 8th, 2026, and users may not have access to all of their data if they don't upgrade to Android 12 or higher before the deadline. The support page now reads: Oura will drop support for Android 11 on Decem",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268600_oura_ring_5_AKrales_0176.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "google"
-    },
-    {
-      "title": "HomeKit Weekly: Meross’s new presence sensor splits a room into three zones for Apple Home",
-      "url": "https://9to5mac.com/2026/11/27/meross-ms605/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T19:30:00+00:00",
-      "summary": "Presence sensors tell Apple Home when someone is in a particular room, which is awesome for running automations based on that. They don’t tell it where in the room you are, though. That’s why these types of automations end up being all-or-nothing type things: ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Meross-Sensor.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The best Black Friday deals on smart home gear",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "source": "The Verge",
-      "published": "2026-11-27T19:30:00+00:00",
-      "summary": "I’ve spent my post-turkey haze powering through reams of deals on smart home gadgets to find the best discounts on some of my favorite products. Smart home is often one of the best categories to shop around Black Friday, as it’s traditionally when robot vacuum",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257805_Govee_Table_Lamp_2_Pro_JTuohy_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Google Play Black Friday deals: Loads of Android games and apps on sale today",
-      "url": "https://9to5toys.com/2026/11/27/google-play-black-friday-deals/",
-      "source": "9to5Google",
-      "published": "2026-11-27T19:29:59+00:00",
-      "summary": "The official main Pixel 11 Pro, Pixel 11 Pro XL. However, the Google Play Store has loads of deals of its own this week, and you’ll find the best of them waiting down below. Just be sure to also scope out Google’s Pixel Watch 5 starting from $285 shipped , the",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Play-collage-8fefe7.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The OnePlus ColorOS 17 update is proving to be a disappointment for fans",
-      "url": "https://9to5google.com/2026/11/27/the-oneplus-coloros-17-update-is-proving-to-be-a-disappointment-for-fans/",
-      "source": "9to5Google",
-      "published": "2026-11-27T19:27:57+00:00",
-      "summary": "As OxygenOS is slowly being replaced by ColorOS on OnePlus devices, long-time OnePlus fans are expressing their disappointment with several missing OnePlus features. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/11/oneplus-15-review-05.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple TV unveils major new sci-fi series that’s coming soon",
-      "url": "https://9to5mac.com/2026/11/27/apple-tv-unveils-major-new-sci-fi-series-thats-coming-soon/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T19:22:45+00:00",
-      "summary": "Apple TV ( only $6.99/month for Black Friday ) is about to debut its next major sci-fi series: Neuromancer. A recent behind-the-scenes piece reveals new details on what could be the streamer’s next Severance or Pluribus-sized hit. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/neuromancer-chair-callum-turner.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "I’m so glad I didn’t give up on the Galaxy Z Fold 8",
-      "url": "https://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8/",
-      "source": "9to5Google",
-      "published": "2026-11-27T19:15:00+00:00",
-      "summary": "For a phone that heavily tested my patience in the first few weeks, the Galaxy Z Fold 8 has become an all-time favorite. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-lavender-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Review: The Alexa Tablet 12 Pro is an iPad alternative I actually want to use",
-      "url": "https://9to5google.com/2026/11/27/amazon-alexa-tablet-12-pro-review/",
-      "source": "9to5Google",
-      "published": "2026-11-27T19:00:00+00:00",
-      "summary": "I knew Amazon’s new flagship tablet was different when I found myself actually reaching for it. Of course, you might be saying, that’s the job of a reviewer: to use the device throughout your daily life and let people know the good, the bad, and the ugly. But ",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-03.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds",
-      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T18:42:21+00:00",
-      "summary": "OpenAI has countersued Apple, accusing the iPhone maker of stealing trade secrets and threatening suppliers working on its upcoming devices. The filing escalates a legal fight that began with Apple’s lawsuit against OpenAI in July . more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "OpenAI countersues Apple, alleging trade secret theft and supplier threats",
-      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T18:42:21+00:00",
-      "summary": "OpenAI has countersued Apple, accusing the iPhone maker of stealing trade secrets and threatening suppliers working on its upcoming devices. The filing escalates a legal fight that began with Apple’s lawsuit against OpenAI in July . more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "What new Google Messages features are rolling out [November 2026]",
-      "url": "https://9to5google.com/2026/11/27/new-google-messages-features/",
-      "source": "9to5Google",
-      "published": "2026-11-27T18:38:00+00:00",
-      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current ",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/google-messages-logo-circle-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet",
-      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
-      "source": "The Verge",
-      "published": "2026-11-27T18:30:00+00:00",
-      "summary": "During Black Friday, the Anker 100W Universal Charger is on sale for $59.99 at Amazon, Best Buy, and Walmart, a $20 discount from its list price. That’s a few dollars lower than the previous best, with both the dark gray and silver versions available from all ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/anker-nano-100w-universal-travel-adapter.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Review: Aqara W200 supports Adaptive Temperature in HomeKit at a great price",
-      "url": "https://9to5mac.com/2026/11/27/aqara-w200-adaptive-temperature-thermostat-review/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T18:26:36+00:00",
-      "summary": "Earlier this year, my wife and I bought our first house. Along with all the other exciting things, it’s also let me spend a lot of time testing new smart home gear. One of the most important and useful smart home accessories is a smart thermostat. Six months a",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/aqara-w200.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The Pixel Watch 5 just hit a new low of $284 on Black Friday",
-      "url": "https://9to5google.com/2026/11/27/pixel-watch-5-black-friday-deal-2026/",
-      "source": "9to5Google",
-      "published": "2026-11-27T18:18:50+00:00",
-      "summary": "Target has already run out of the deal, but Amazon still seems to have stock of the 41mm Pixel Watch 5 Black Friday deal. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-Watch-5-Steph-Curry-.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The best wireless Android Auto + CarPlay adapter I’ve used gets a rare discount for Black Friday",
-      "url": "https://9to5google.com/2026/11/27/aawireless-android-auto-carplay-wireless-adapter-black-friday-sale/",
-      "source": "9to5Google",
-      "published": "2026-11-27T18:05:00+00:00",
-      "summary": "Android Auto and Apple CarPlay are important tools for any drive, but many cars can’t use them without a wire. That’s where wireless adapters step in, and AAWireless’ Android Auto + CarPlay adapter is the best I’ve used, and it’s got a solid Black Friday disco",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/aawireless-two-plus-android-auto-carplay-8.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Here are the best Black Friday iPad deals",
-      "url": "https://9to5mac.com/2026/11/27/here-are-the-best-black-friday-ipad-deals/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T18:03:10+00:00",
-      "summary": "The official Amazon Black Friday sale is flying right now with a bananas deal on AirPods Pro 3 at $100 off , an equally wild $400 off M5 MacBook Air , and now even lower prices on the new M6 MacBook Pro at $250 off , but there are some solid iPad discounts liv",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/ipad-mini-hero2-edited-1.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Waterdrop Filter’s Black Friday sale brings big savings on under-sink, countertop, and whole-home systems",
-      "url": "https://9to5google.com/2026/11/27/waterdrop-filters-black-friday-sale-brings-big-savings-on-under-sink-countertop-and-whole-home-systems/",
-      "source": "9to5Google",
-      "published": "2026-11-27T17:57:35+00:00",
-      "summary": "Black Friday is one of the best times of the year to tackle some of the bigger upgrades around your...",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "Three new iPhones will launch early next year, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T17:57:23+00:00",
-      "summary": "Apple recently launched the iPhone 18 Pro and iPhone Duo, but three more new iPhone models will reportedly arrive in early 2027. Here’s what’s coming. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-air-2-camera-concept-yellow.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Here are the best Black Friday deals you can grab for $30 or less",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T17:30:00+00:00",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug will let you control the Chris",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268280_AirTags_2_AKrales_0003.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple's M6 and PROLED MacBook Pro Reach New Low Prices for Black Friday",
-      "url": "https://www.macrumors.com/2026/11/27/m6-and-proled-macbook-pro-black-friday/",
-      "source": "MacRumors",
-      "published": "2026-11-27T17:27:01+00:00",
-      "summary": "It's Black Friday , and MacBook discounts have become some of the latest and greatest offers on Amazon today. You can get $250 off M6 MacBook Pro and up to $327 off PROLED MacBook Pro right now. Note: MacRumors is an affiliate partner with some of these vendor",
-      "image": "https://images.macrumors.com/article-new/2026/11/m6-macbook-pro-blue-snow.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The MacRumors Show: iPhone Air 2 and iPhone 18 Are Coming",
-      "url": "https://www.macrumors.com/2026/11/27/the-macrumors-show-iphone-air-2-and-18/",
-      "source": "MacRumors",
-      "published": "2026-11-27T17:20:55+00:00",
-      "summary": "On this week's episode of The MacRumors Show , we take a look at Apple's upcoming iPhone 18 , iPhone 18e, and iPhone Air 2, which are expected to launch in early 2027. Subscribe to The MacRumors Show YouTube channel for more videos Apple is expected to introdu",
-      "image": "",
-      "category": "apple"
-    },
-    {
-      "title": "TCL NXTPAPER displays look amazing, and they’re up to 38% off right now",
-      "url": "https://9to5google.com/2026/11/27/tcl-nxtpaper-black-friday-sale-2026/",
-      "source": "9to5Google",
-      "published": "2026-11-27T17:13:55+00:00",
-      "summary": "TCL’s Black Friday deals are making the company’s most affordable NXTPAPER phones and tablets an even better price. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/tcl-nxtpaper-11-plus-3.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The best Black Friday deals Ars could find",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "source": "Ars Technica",
-      "published": "2026-11-27T17:05:37+00:00",
-      "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Duo Diary: Pros & cons in early real-life use",
-      "url": "https://9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T17:00:00+00:00",
-      "summary": "I said back at the launch that I was experiencing extreme levels of technolust for the iPhone Duo despite feeling that it wasn’t the best match for me. A hands-on session of around half an hour in an Apple Store didn’t change either impression. But there’s of ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iPhone-Duo-Diary-–-Pros-cons-in-early-real-life-use.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Black Friday deals: Galaxy Z Fold 8 at least $450 off, Echo smart displays $100 off, Pixel Watch 5 $115 off, more",
-      "url": "https://9to5google.com/2026/11/27/black-friday-deals-fold-8-echo-smart-display-pixel-watch-5/",
-      "source": "9to5Google",
-      "published": "2026-11-27T16:57:55+00:00",
-      "summary": "The Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold , as much as $115 off Pixel Watch 5 models, and the best price ever on Google Home Speaker . We also have Galaxy Z Fold 8 at a giant $450 off the list price (or even lower for some users directly at Sams",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/9to5Google-Nov-27-2.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple Store in Brisbane Reopening Next Month With New Design",
-      "url": "https://www.macrumors.com/2026/11/27/apple-chermside-reopening-date/",
-      "source": "MacRumors",
-      "published": "2026-11-27T16:53:31+00:00",
-      "summary": "Apple has announced that its retail store at the Westfield Chermside shopping mall in Chermside, a suburb of Brisbane, Australia, will be reopening on Friday, December 11 at 9 a.m. local time. The store has been temporarily closed for renovations since late Ap",
-      "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "macOS 27.3 adds three new Mac features, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T16:53:06+00:00",
-      "summary": "macOS 27.3 is launching next month alongside iOS 27.3 and more, and it includes a variety of new features for Mac users. Here are three macOS 27.3 features coming soon. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/macos-27-golden-gate-wallpaper-bridge.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Like clockwork, the Pixel 11 is a way better buy after a few months [Video]",
-      "url": "https://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video/",
-      "source": "9to5Google",
-      "published": "2026-11-27T16:45:00+00:00",
-      "summary": "Like clockwork, the first quarter of the Pixel 11 brings discounts, and this shines a light on the base model that needs to be explored. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Pixel-11-design-6.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Amazon’s newest Ring Battery Doorbell beats Nest with 2K, and it’s only $39 right now",
-      "url": "https://9to5google.com/2026/11/27/ring-battery-doorbell-2k-cameras-black-friday-2026/",
-      "source": "9to5Google",
-      "published": "2026-11-27T16:44:53+00:00",
-      "summary": "A video doorbell for under $40? Kinda wild, but that’s how it goes with Ring Black Friday deals this year. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/11/All-New-Ring-Battery-Doorbell-Pro-01.webp?w=1200",
-      "category": "google"
-    },
-    {
-      "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
-      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-      "source": "The Verge",
-      "published": "2026-11-27T16:30:37+00:00",
-      "summary": "Black Friday is one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised the cost of some of its",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268836_MacBook_Pro_touchscreen_OLED_handson_ADiBenedetto_0048.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "Google Pixel prepares new ‘Priority Notifications’ feature – here’s what it will do",
-      "url": "https://9to5google.com/2026/11/27/google-pixel-prepares-new-priority-notifications-feature-heres-what-it-will-do/",
-      "source": "9to5Google",
-      "published": "2026-11-27T16:30:00+00:00",
-      "summary": "Google has a new “Priority Notifications” feature in the works for Pixel phones with the ability to pull your most important information to the top of the screen and even highlight it with a bit of color. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-11.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more",
-      "url": "https://9to5mac.com/2026/11/27/apple-black-friday-deals-airpods-macbook-watch/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T16:27:22+00:00",
-      "summary": "The official main event Black Friday sales are now live everywhere and the Apple deals are wild at Amazon. Alongside the brilliant deal on AirPods Pro 3 at a wild $100 off , the M5 MacBook Air offers at $400 off , and MacBook Neo models at $100 off , Amazon ha",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-official-Black-Friday-deals-2026.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for",
-      "url": "https://9to5mac.com/2026/11/27/apples-new-homeview-is-exactly-the-home-product-ive-been-waiting-for/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T16:14:17+00:00",
-      "summary": "Apple has launched several exciting new products in the last month, including iPhone Duo and the redesigned MacBook Pro. But my personal favorite new product is Apple’s HomeView . Here’s how I’ve been using it. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-facetime.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The 60+ Best Black Friday Accessory Deals on iPhone Chargers, TVs, Headphones, and More",
-      "url": "https://www.macrumors.com/2026/11/27/60-best-black-friday-accessory-deals/",
-      "source": "MacRumors",
-      "published": "2026-11-27T16:06:21+00:00",
-      "summary": "Black Friday is over, but we're still tracking great discounts on Apple-related accessories today. If you're looking for Apple products, our dedicated post on all the Apple Black Friday deals available now covers every Apple device on sale right now. In this a",
-      "image": "https://images.macrumors.com/article-new/2026/11/Black-Friday-Deals-26-10.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "2026 tech gift guide for Apple users [Black Friday prices]",
-      "url": "https://9to5mac.com/2026/11/27/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T16:00:00+00:00",
-      "summary": "It’s Black Friday, and I’ve updated my 2026 tech gift guide with today’s prices. These are products I’ve used myself and would give to the Apple users in my life. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/2026-9to5mac-gift-guide.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "AirPods Pro 3 one year later: Still the best, and getting even better",
-      "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T15:55:08+00:00",
-      "summary": "It’s been just over a year since Apple released AirPods Pro 3, and I can confidently say I’ve worn them every day since. After a year of heavy use, I’m even more convinced that AirPods Pro 3 are the best money you can spend on Apple gear (especially at current",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/AirPods-Pro-3-review0004.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Google Docs can now do more with Microsoft Word documents without converting the file",
-      "url": "https://9to5google.com/2026/11/27/google-docs-microsoft-word-compare-documents/",
-      "source": "9to5Google",
-      "published": "2026-11-27T15:55:00+00:00",
-      "summary": "Google Docs is getting an update in how it handles Microsoft Word documents, adding the ability to compare revisions without converting the file. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-docs-3.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "GTA VI Now (Barely) Running on Apple Silicon Macs",
-      "url": "https://www.macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs/",
-      "source": "MacRumors",
-      "published": "2026-11-27T15:46:16+00:00",
-      "summary": "\"Grand Theft Auto VI\" can theoretically now run on Apple silicon Macs via unofficial community projects, despite Rockstar Games offering no official Mac version. Developers have adapted the Xbox Series version of the game to work on macOS unofficially, with so",
-      "image": "https://images.macrumors.com/article-new/2026/11/grand-theft-auto-iv-scaled.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Android app developers will have to publicly post address, phone number in 2027",
-      "url": "https://9to5google.com/2026/11/27/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027/",
-      "source": "9to5Google",
-      "published": "2026-11-27T15:35:00+00:00",
-      "summary": "Following new regulations, Google Play will require Android app developers to publicly post a business address starting in 2027 and, while there are workarounds, it’s not going to be the easiest thing. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-14.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "iOS 27.2 has two CarPlay improvements, here’s what’s new",
-      "url": "https://9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T15:31:52+00:00",
-      "summary": "iOS 27.2 introduced new features for Messages , Apple TV , and more, including two improvements for CarPlay. Here’s what’s new for CarPlay users. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/carplay-ios-27-home-screen-car.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3",
-      "url": "https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T15:31:45+00:00",
-      "summary": "On this week’s Overtime, we talk Magic Mouse vs. MX Master, the smart glasses everyone keeps asking about, and what Jeff found when he tested the HomePod mini 2’s latency. Then we get into the best Black Friday Apple deals, like AirPods Pro 3 for $149 and why ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/9to5Mac-Overtime-092.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "When Google Store Black Friday 2026 deals end: Schedule",
-      "url": "https://9to5google.com/2026/11/27/google-store-black-friday-2026-schedule/",
-      "source": "9to5Google",
-      "published": "2026-11-27T15:30:00+00:00",
-      "summary": "The Google Store’s Black Friday 2026 discounts are well underway , but you should keep in mind their end dates across three distinct product waves. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Google-Store-Black-Friday-2026-schedule.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The Best Black Friday Streaming Deals on Apple TV, Disney+, and More",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-streaming/",
-      "source": "MacRumors",
-      "published": "2026-11-27T15:06:49+00:00",
-      "summary": "We've been focusing on deals on physical products over the past few weeks, but Black Friday is also a great time of year to purchase a streaming membership. Some of the biggest services have great discounts for new and select returning members this week, inclu",
-      "image": "https://images.macrumors.com/article-new/2025/11/streaming-black-friday-2025.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27.3 adds limits for these advanced features, details here",
-      "url": "https://9to5mac.com/2026/11/27/ios-27-3-adds-limits-for-these-advanced-features-details-here/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T14:50:41+00:00",
-      "summary": "iOS 27.3 launches soon with a key change: certain advanced AI features will have daily usage limits. In an article posted on X , leaker pdfu details how this new system works. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/siri-ai-apple-intelligence-ios-27-fi-site.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "WhatsApp is adding travel eSIMs",
-      "url": "https://9to5google.com/2026/11/27/whatsapp-is-adding-travel-esims/",
-      "source": "9to5Google",
-      "published": "2026-11-27T14:45:00+00:00",
-      "summary": "WhatsApp is adding support for eSIMs in its app, designed for keeping you connected while traveling, though details are not fully clear. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/WhatsApp-logo-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Google says it has fixed Gemini’s RAM usage error in Chrome",
-      "url": "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/",
-      "source": "9to5Google",
-      "published": "2026-11-27T14:35:00+00:00",
-      "summary": "Google has fixed an issue that caused excessive RAM use by Gemini for Chrome users. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/07/gemini-new-logo-1.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Apple TV's 'Carême' Wins International Emmy for Best Drama",
-      "url": "https://www.macrumors.com/2026/11/27/careme-wins-emmy/",
-      "source": "MacRumors",
-      "published": "2026-11-27T14:30:59+00:00",
-      "summary": "Apple TV's French-language drama \"Carême\" won the Drama Series award at the 54th International Emmy Awards earlier this week, marking Apple's second win in the category following \"Drops of God\" in 2024. The series follows a chef whose culinary ambitions draw h",
-      "image": "https://images.macrumors.com/article-new/2026/11/careme.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Storage is expensive right now, but these deals are worth it if you’re desperate for space",
-      "url": "https://9to5google.com/2026/11/27/storage-deals/",
-      "source": "9to5Google",
-      "published": "2026-11-27T14:30:00+00:00",
-      "summary": "We can blame AI for many things, least of all the steep increase in the cost of integral storage and memory we need for PCs, Macs, phones, and consoles. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/06/Physical-storage.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Best Black Friday deals: Google Pixel Watch 5, Pixel 11, Fold 8, accessories, TVs, more [Updated]",
-      "url": "https://9to5google.com/2026/11/27/best-thanksgiving-deals-pixel-galaxy-chargers/",
-      "source": "9to5Google",
-      "published": "2026-11-27T14:09:00+00:00",
-      "summary": "The giant Amazon Pixel 11 devices (up to $400 off), alongside the delivery of all-time low pricing on the latest Google Pixelsnap Ring Stand at $24 and the ongoing all-time low on the 2026 Google Home Speaker . All of that joins now even deeper deals on Galaxy",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Best-Black-Friday-Apple-deals-2026-Google.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple TV is $6.99/month (50% off) for Black Friday, details here",
-      "url": "https://9to5mac.com/2026/11/27/apple-tv-launches-50-off-black-friday-deal-6-99-month-for-6-months/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T13:59:20+00:00",
-      "summary": "Apple TV has a Black Friday deal now available that lets new and returning subscribers get the service for just $6.99/month for up to six months (normally $14.99/month). Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/appl-tv-icon-26.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Every single pair of Xreal smart glasses is now on sale for Black Friday",
-      "url": "https://9to5google.com/2026/11/27/all-xreal-glasses-black-friday-sale-2026/",
-      "source": "9to5Google",
-      "published": "2026-11-27T13:54:07+00:00",
-      "summary": "Xreal offers an impressively wide range of smart display glasses that give you a massive virtual display without the massive price tag. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/xreal-one-pro-vs-xreal-one-pro-plus-01-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "These are the best Mac Black Friday deals",
-      "url": "https://9to5mac.com/2026/11/27/mac-black-friday-deals-roundup/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T13:53:28+00:00",
-      "summary": "We have now made our way to the Black Friday main event , with Amazon’s biggest sale of the year delivering an incredible $100 price drop on AirPods Pro 3 , but the MacBook deals are going crazy here today too, folks. We have M5 MacBook Air at a wild $400 off ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 18 Production Delay Leaves Apple Little Time Before Launch",
-      "url": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/",
-      "source": "MacRumors",
-      "published": "2026-11-27T13:48:42+00:00",
-      "summary": "Apple's upcoming iPhone 18 and iPhone 18e models are reportedly suffering from another production delay. In a new post on Weibo, the leaker known as \"Fixed Focus Digital\" claimed that neither model has entered mass production, with the start pushed back from l",
-      "image": "https://images.macrumors.com/article-new/2026/03/Apple-iPhone-17e-feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Samsung’s biggest Galaxy Z Fold 8 discounts yet are live, up to $900 for some",
-      "url": "https://9to5google.com/2026/11/27/samsung-galaxy-z-fold-8-black-friday-deal/",
-      "source": "9to5Google",
-      "published": "2026-11-27T13:45:00+00:00",
-      "summary": "Samsung’s hit Galaxy Z Fold 8 saved its best deal for Black Friday, with a new low price on Amazon and a targeted Samsung.com offer that drops the price by up to $900 – here’s what you should know. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-32.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Bark and Garmin have Black Friday kids’ smartwatch deals you won’t want to refuse",
-      "url": "https://9to5google.com/2026/11/27/garmin-bark-watch-black-friday-deals-2026/",
-      "source": "9to5Google",
-      "published": "2026-11-27T13:30:01+00:00",
-      "summary": "Garmin and Bark are competing for your money this year, and these sales make it easy to get something fun that’ll keep your kids safe and in touch. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/bark-watch-garmin-bounce-2-on-wrist-02-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple Black Friday, Siri AI usage limits, more on HomeView",
-      "url": "https://9to5mac.com/2026/11/27/happy-hour-618/",
-      "source": "9to5Mac",
-      "published": "2026-11-27T13:26:05+00:00",
-      "summary": "Happy Thanksgiving! Benjamin and Chance talk about Apple’s typically underwhelming Black Friday shopping event, the apparent return of PRODUCT(RED), and Apple’s confusing ambitions for the future of the HomeView. Also, Apple starts enforcing limits on Siri AI ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/9to5mac-happy-hour-lead1.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday AirPods Deals Still Available",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-airpods-deals-2026/",
-      "source": "MacRumors",
-      "published": "2026-11-27T13:15:00+00:00",
-      "summary": "Black Friday season is always the best time of year to shop for AirPods , and this year Amazon has great discounts on AirPods Pro 3 and AirPods Max 2. Note: MacRumors is an affiliate partner with Amazon. When you click a link and make a purchase, we may receiv",
-      "image": "https://images.macrumors.com/article-new/2026/11/airpods-snow.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The Best Black Friday Deals on Apple Home Products",
-      "url": "https://www.macrumors.com/2026/11/27/the-best-black-friday-deals-on-apple-home-products/",
-      "source": "MacRumors",
-      "published": "2026-11-27T13:11:23+00:00",
-      "summary": "Black Friday deals started in October, but now that it's actually Black Friday, there are some deeper discounts on smart home products worth checking out. We've rounded up some of the best smart home deals we could find, many of which come from Amazon. Note: M",
-      "image": "https://images.macrumors.com/article-new/2026/11/The-Best-Black-Friday-Deals-on-Apple-Home-Products-Feature.jpg",
-      "category": "apple"
     }
   ]
 }
