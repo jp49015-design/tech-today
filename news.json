@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-04T22:47:12.637942+00:00",
+  "updated_at": "2026-12-05T03:53:07.809947+00:00",
   "articles": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T01:29:08+00:00",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T01:29:02+00:00",
+      "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “ Margo’s Got Money Troubles ,” “ Shrinking ,” and “ Widow’s Bay ” accounting for 10 of its 15 nods. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T01:26:27+00:00",
+      "summary": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay a",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+      "source": "9to5Google",
+      "published": "2026-12-05T01:00:00+00:00",
+      "summary": "As Gemini 4 Neon continues to gain popularity, Google’s Sundar Pichai says that usage has hit “all time highs” with a few interesting metrics to share. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp?w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T00:14:47+00:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "published": "2026-12-04T23:32:35+00:00",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "15 More iPhone Duo Apps Worth Trying",
+      "url": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
+      "source": "MacRumors",
+      "published": "2026-12-04T23:20:06+00:00",
+      "summary": "Apple says more than 400,000 apps are now optimized for the iPhone Duo , and there are clever new experiences coming out regularly. We're still waiting on many existing apps to add support, but in the meantime, there's plenty new to try. We've rounded up some ",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
+      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-04T22:58:39+00:00",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "published": "2026-12-04T22:57:28+00:00",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "source": "The Verge",
+      "published": "2026-12-04T22:57:14+00:00",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
+      "url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
+      "source": "9to5Google",
+      "published": "2026-12-04T22:55:00+00:00",
+      "summary": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are some features in the pipeline. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-18-notification-badge-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+      "source": "9to5Mac",
+      "published": "2026-12-04T22:54:59+00:00",
+      "summary": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "published": "2026-12-04T22:52:03+00:00",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+      "category": "other"
+    },
     {
       "title": "Pixelated 128: An exhaustive look at Google’s Pixel Tag",
       "url": "https://9to5google.com/2026/12/04/pixelated-128-an-exhaustive-look-at-googles-pixel-tag/",
@@ -1323,123 +1440,6 @@
       "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Deals: PROLED MacBook Pro $1,000 off, iPad Pro $350 off, MacBook Air $400 off, Apple Sport Band $12, more",
-      "url": "https://9to5mac.com/2026/12/03/deals-proled-macbook-pro-ipad-pro-macbook-air/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T16:22:31+00:00",
-      "summary": "Update: The PROLED XDR MacBook Pro deal is going in and out of stock – we have already seen it come back a couple times today, so stay tuned (the 9to5Toys X feed will have live updates). If you want a chance to score the new PROLED XDR MacBook Pro at an insane",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-MacBook-PROLED-iPad-Pro.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Alan Dye talks to Mark Gurman about Apple tenure, why he left for Meta, more",
-      "url": "https://9to5mac.com/2026/12/03/alan-dye-talks-to-mark-gurman-about-apple-tenure-why-he-left-for-meta-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T16:16:57+00:00",
-      "summary": "Mark Gurman’s Power On podcast today features two special guests from Meta: Chief Design Officer Alan Dye and Chief Technology Officer Andrew Bosworth. Here’s what Dye had to say about his time at Apple. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/alan-dye-apple-wwdc.jpg?quality=82&strip=all&w=1500",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 20 Pro Titanium Rumors Grow as Material Orders Rise",
-      "url": "https://www.macrumors.com/2026/12/03/iphone-20-pro-titanium-rumors-grow/",
-      "source": "MacRumors",
-      "published": "2026-12-03T15:59:02+00:00",
-      "summary": "Apple's 20th-anniversary iPhone could bring titanium back to the Pro lineup, with a leaker reporting a sharp rise in titanium powder orders for next year. In a new post on Weibo , the leaker known as \" Fixed Focus Digital \" claimed that orders for titanium pow",
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Here’s how much more your next Android phone will cost in 2027, and it won’t get better in 2028",
-      "url": "https://9to5google.com/2026/12/03/smartphone-android-price-projections-2027/",
-      "source": "9to5Google",
-      "published": "2026-12-03T15:50:00+00:00",
-      "summary": "According to a new report, the smartphone and PC markets are both in for a tough 2027, with drops similar to this year and no relief until at least the second half of 2028. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/S26-Ultra-Pixel-11-Pro-and-iPhone-17-Pro-3.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T15:48:02+00:00",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Google Home app prepares upgrade for Favorites page with more tile customization",
-      "url": "https://9to5google.com/2026/12/03/google-home-favorites-page-upgrade-prep/",
-      "source": "9to5Google",
-      "published": "2026-12-03T15:30:00+00:00",
-      "summary": "It looks like Google Home is preparing an app update with an improvement for the Favorites page that better allows users to customize their selected tiles. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-home-app-android-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple Announces 'The Morning Show' Season 5 Release Date",
-      "url": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
-      "source": "MacRumors",
-      "published": "2026-12-03T15:19:12+00:00",
-      "summary": "Apple today announced that \"The Morning Show\" will return to Apple TV for a fifth and final season starting March 31, 2027. \"Under attack by the wealthy and powerful, the journalists of UBN discover just how much the truth really costs,\" said Apple. \"The Morni",
-      "image": "https://images.macrumors.com/article-new/2026/07/The-Morning-Show-Hero.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Pay Promo Offers $25 Gift Card at Gorjana",
-      "url": "https://www.macrumors.com/2026/12/03/apple-pay-promo-offers-gift-card-at-gorjana/",
-      "source": "MacRumors",
-      "published": "2026-12-03T15:10:42+00:00",
-      "summary": "Apple's latest Apple Pay promotion offers a $25 gift card with purchases of $150 or more from jewelry retailer gorjana ahead of the holidays. The offer is available through December 14 on gorjana's website , in its app, and at its retail stores. Online and in-",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-pay-holiday-promo.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "M7 chip release date: Here’s the rumored timing and first products",
-      "url": "https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T15:00:49+00:00",
-      "summary": "Apple just launched its first M6 products this fall, but reporting indicates the next-generation M7 chip will launch on an accelerated timeline. Here’s the expected M7 launch timing and first products. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/m7-chip-mockup.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Ford issues massive recall after exhaust leaks kill two",
-      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T15:00:02+00:00",
-      "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Galaxy S27 Ultra reportedly gets upgraded Privacy Display, smaller Pro does not",
-      "url": "https://9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report/",
-      "source": "9to5Google",
-      "published": "2026-12-03T14:55:00+00:00",
-      "summary": "The key feature on Samsung’s Galaxy S26 Ultra was the Privacy Display, but while there’s an expansion coming in the Galaxy S27 series, only the Ultra will see improvements. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-s26-ultra-privacy-display-32.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T14:50:20+00:00",
-      "summary": "Flock is realizing that mass surveillance has a PR problem.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Apple Announces 2026 iPhone App of the Year and More",
-      "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/",
-      "source": "MacRumors",
-      "published": "2026-12-03T14:48:57+00:00",
-      "summary": "Apple today revealed the winners of its 2026 App Store Awards . Most notably, (Not Boring) Camera is the iPhone App of the Year. Released in June 2025, the (Not Boring) Camera app features a playful, customizable 3D interface inspired by physical cameras. Crea",
-      "image": "https://images.macrumors.com/article-new/2025/12/Apple-App-Store-Awards-2025.jpg",
-      "category": "apple"
     }
   ]
 }
