@@ -1,14 +1,239 @@
 {
-  "updated_at": "2026-12-05T12:50:42.414035+00:00",
+  "updated_at": "2026-12-05T20:58:07.903202+00:00",
   "articles": [
+    {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "published": "2026-12-05T20:55:57+00:00",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "published": "2026-12-05T20:33:04+00:00",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show u",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "published": "2026-12-05T20:24:32+00:00",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T20:22:40+00:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "HomeView is great, but its widgets have room for improvement",
+      "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T20:06:09+00:00",
+      "summary": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasion",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04430-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published": "2026-12-05T19:49:32+00:00",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immed",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "ai"
+    },
+    {
+      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T18:53:27+00:00",
+      "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline f",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T18:51:03+00:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "image": "",
+      "category": "youtube"
+    },
+    {
+      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+      "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T18:00:48+00:00",
+      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specifi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T17:00:00+00:00",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
+      "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T17:00:00+00:00",
+      "summary": "more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/16_9_holiday_newsletter_4.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T16:45:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple's (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around",
+      "url": "https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/",
+      "source": "MacRumors",
+      "published": "2026-12-05T16:33:39+00:00",
+      "summary": "MacBook deals have remained strong even after the end of Black Friday and Cyber Monday, with all-time low prices still available on M6 MacBook Pro, M5 MacBook Air, and PROLED MacBook Pro. You can also find great deals on the new (RED) AirPods Max 2 and iPhone ",
+      "image": "https://images.macrumors.com/article-new/2026/12/best-apple-deals-new-red.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
+      "url": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/",
+      "source": "MacRumors",
+      "published": "2026-12-05T16:23:23+00:00",
+      "summary": "Amazon has introduced a new record low price on the 14-inch M6 MacBook Pro with 24GB RAM and 1TB SSD, now available for $1,929.00 with an on-page coupon, down from $2,199.00. This beats the Black Friday price by $20 and is only available in Silver as of writin",
+      "image": "https://images.macrumors.com/article-new/2026/12/m6-macbook-pro-red.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Wallet Driver's Licenses Coming to These U.S. States",
+      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+      "source": "MacRumors",
+      "published": "2026-12-05T16:20:00+00:00",
+      "summary": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple Watch. The digital ID can be used to display proof of identity or age at TSA checkpoints in select airports, at ",
+      "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T16:15:00+00:00",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source": "The Verge",
+      "published": "2026-12-05T16:00:00+00:00",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to be",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "google"
+    },
+    {
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-05T15:58:00+00:00",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 h",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T15:18:36+00:00",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "published": "2026-12-05T15:00:00+00:00",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real w",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
+      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T14:10:16+00:00",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/FileMaker.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "source": "MacRumors",
+      "published": "2026-12-05T14:00:12+00:00",
+      "summary": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week. We're also looking ahead to 2027, with abundant iPhone rumors giving us an id",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "source": "The Verge",
+      "published": "2026-12-05T13:00:00+00:00",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "source": "The Verge",
+      "published": "2026-12-05T13:00:00+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about War",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
     {
       "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
       "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
       "source": "9to5Mac",
       "published": "2026-12-05T12:47:10+00:00",
-      "summary": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to l",
+      "summary": "Update 12/5: As we previously warned folks about over at 9to5Toys , the AirPods 5 price has now jumped back up – we will keep a close eye on it. This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source": "Ars Technica",
+      "published": "2026-12-05T12:00:40+00:00",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "category": "other"
     },
     {
       "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
@@ -1214,231 +1439,6 @@
       "published": "2026-12-03T19:14:33+00:00",
       "summary": "T-Mobile has quite a few Black Friday deals that are still live for Cyber Week , including discounts on the new iPhone 18 Pro, iPhone 18 Pro Max, and iPhone Duo. These offers come under T-Mobile's newly revamped \"T-Mix\" unlimited plans . Note: MacRumors is an ",
       "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 18: Three new upgrades coming soon",
-      "url": "https://9to5mac.com/2026/12/03/iphone-18-three-new-upgrades-coming-soon/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T19:11:18+00:00",
-      "summary": "iPhone 18 Pro launched in September, but for the first time it was missing a counterpart entry model. But there’s still a standard iPhone 18 model coming soon, with three new upgrades rumored. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-17-white-official.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T19:10:41+00:00",
-      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-      "image": "",
-      "category": "youtube"
-    },
-    {
-      "title": "Googlebook December update rolling out 48 new features & fixes: Better fingerprint unlock",
-      "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",
-      "source": "9to5Google",
-      "published": "2026-12-03T19:04:46+00:00",
-      "summary": "Google is rolling out the Googlebook December update today, and it’s another big release that follows last month’s OTA . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Googlebook-logo-Close-up.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T19:02:41+00:00",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-03T18:42:42+00:00",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one availabl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T18:39:06+00:00",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more",
-      "url": "https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/",
-      "source": "9to5Google",
-      "published": "2026-12-03T18:36:31+00:00",
-      "summary": "Today’s best Google Play app and game deals are ready, including Artika: Pixel Survival RPG, Elemental Dungeon: Roguelike, Stop Santa: Tower Defense, Digline: Cozy Mining, Slime Craft, Perfect RTS Game, and more. On your way down, scope out the ongoing deals o",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-6a2b94.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
-      "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
-      "source": "Google Blog",
-      "published": "2026-12-03T18:30:00+00:00",
-      "summary": "Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
-      "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T18:25:11+00:00",
-      "summary": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools. Here’s how it works. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "source": "Google Blog",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google Blog",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-      "category": "ai"
-    },
-    {
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike",
-      "url": "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/",
-      "source": "9to5Google",
-      "published": "2026-12-03T17:45:00+00:00",
-      "summary": "If you thought we could get to 2027 without another major streaming service raising its subscription rates, think again. This week, it’s YouTube’s turn, as its cable TV-replacement begins to approach three-digit territory. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/02/youtube-tv-logo-2.jpg?quality=82&strip=all&w=1600",
-      "category": "youtube"
-    },
-    {
-      "title": "9to5Mac Daily: December 3, 2026 – App Store Award winners, iPhone Duo",
-      "url": "https://9to5mac.com/2026/12/03/daily-december-3-2026/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T17:43:34+00:00",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T17:40:44+00:00",
-      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T17:36:34+00:00",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
-      "url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
-      "source": "9to5Google",
-      "published": "2026-12-03T17:27:39+00:00",
-      "summary": "This year has quickly turned into the year of wide folds, and Motorola is the next expected participant, with the subject of a recent render leak – the Motorola Razr Flex. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-render-header.jpg?quality=82&strip=all&w=1400",
-      "category": "google"
-    },
-    {
-      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T17:25:40+00:00",
-      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode",
-      "url": "https://9to5google.com/2026/12/03/pixel-camera-11-3/",
-      "source": "9to5Google",
-      "published": "2026-12-03T17:25:02+00:00",
-      "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-Camera-11.3-icon.jpg?quality=82&strip=all&w=1080",
-      "category": "google"
-    },
-    {
-      "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
-      "url": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/",
-      "source": "MacRumors",
-      "published": "2026-12-03T17:06:59+00:00",
-      "summary": "On the latest episode of his Power On podcast , Bloomberg 's Mark Gurman interviewed Alan Dye, who stepped down as Apple's software design chief last year to become Meta's design chief. On the podcast, Dye explained why he made this career change. Dye said he ",
-      "image": "https://images.macrumors.com/article-new/2026/12/Alan-Dye-WWDC-2025.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google Blog",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "source": "Google Blog",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Deals: Pixel 11 Pro up to $517 off, Galaxy Tab under $200, Best Buy Day 3 holiday discounts, more",
-      "url": "https://9to5google.com/2026/12/03/deals-pixel-11-galaxy-tab-best-buy/",
-      "source": "9to5Google",
-      "published": "2026-12-03T16:49:19+00:00",
-      "summary": "Joining the ongoing Best Buy Cyber Week sale , Pixel Watch 5 starting from $285 ($115 off), and the Pixel 11 lineup at up to $400 off, today we are also highlighting some notable opportunities to land Google’s latest the for event less. Best Buy has some great",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-3-3.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T16:40:08+00:00",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
-      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
-      "source": "MacRumors",
-      "published": "2026-12-03T16:39:04+00:00",
-      "summary": "Meta is reviving plans for a smartwatch and is open to developing an iPhone-style device as it builds its hardware strategy around Muse. In an interview on Bloomberg 's \"Power On\" podcast , Meta Chief Technology Officer Andrew Bosworth said the company would \"",
-      "image": "https://images.macrumors.com/article-new/2026/12/muse-charm.jpg",
       "category": "apple"
     }
   ]
