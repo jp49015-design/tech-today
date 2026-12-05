@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-05T03:53:07.809947+00:00",
+  "updated_at": "2026-12-05T12:50:42.414035+00:00",
   "articles": [
+    {
+      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T12:47:10+00:00",
+      "summary": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to l",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source": "Ars Technica",
+      "published": "2026-12-05T12:00:40+00:00",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "category": "other"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -1422,24 +1440,6 @@
       "summary": "Meta is reviving plans for a smartwatch and is open to developing an iPhone-style device as it builds its hardware strategy around Muse. In an interview on Bloomberg 's \"Power On\" podcast , Meta Chief Technology Officer Andrew Bosworth said the company would \"",
       "image": "https://images.macrumors.com/article-new/2026/12/muse-charm.jpg",
       "category": "apple"
-    },
-    {
-      "title": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work",
-      "url": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T16:35:59+00:00",
-      "summary": "Sonos is finally bringing Home Screen widgets to its iPhone app, making it easier to control playback and access your favorite music. The new feature offers a more convenient way to interact with your Sonos system directly from your Home Screen. Here’s how the",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sonos-widgets.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T16:27:49+00:00",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "image": "",
-      "category": "other"
     }
   ]
 }
