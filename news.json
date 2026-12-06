@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-05T20:58:07.903202+00:00",
+  "updated_at": "2026-12-06T02:12:33.544613+00:00",
   "articles": [
+    {
+      "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "source": "9to5Google",
+      "published": "2026-12-06T01:32:16+00:00",
+      "summary": "After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-winter-theme.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "published": "2026-12-05T22:46:47+00:00",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And i",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
     {
       "title": "Yo, one of the most pointless apps ever, is back",
       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
@@ -1422,24 +1440,6 @@
       "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
       "category": "other"
-    },
-    {
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T19:17:46+00:00",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Cyber Week iPhone Deals: Get an iPhone Duo at No Cost for the Holidays",
-      "url": "https://www.macrumors.com/2026/12/03/cyber-week-iphone-deals/",
-      "source": "MacRumors",
-      "published": "2026-12-03T19:14:33+00:00",
-      "summary": "T-Mobile has quite a few Black Friday deals that are still live for Cyber Week , including discounts on the new iPhone 18 Pro, iPhone 18 Pro Max, and iPhone Duo. These offers come under T-Mobile's newly revamped \"T-Mix\" unlimited plans . Note: MacRumors is an ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
-      "category": "apple"
     }
   ]
 }
