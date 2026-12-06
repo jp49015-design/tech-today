@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:12:33.544613+00:00",
+  "updated_at": "2026-12-06T10:26:50.068229+00:00",
   "articles": [
     {
       "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
@@ -36,6 +36,15 @@
       "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show u",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T20:30:00+00:00",
+      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Widgets have been around on the iPhone for quite some time, allo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Product-Spread-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -234,6 +243,15 @@
       "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about War",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
+    },
+    {
+      "title": "Weekend Apple deals: AirPods 5 $89 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T12:47:10+00:00",
+      "summary": "Update December 6, 2026 : The Black Friday all-time low has now returned on Apple’s AirPods Pro 3 at the wild $100 off ! And after jumping up to full price for a day, Amazon has now dropped the AirPods 5 price even lower to $89 shipped . This weekend’s Apple d",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
@@ -1421,24 +1439,6 @@
       "published": "2026-12-03T19:50:34+00:00",
       "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Some M5 Macs Have a Studio Display XDR Problem",
-      "url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
-      "source": "MacRumors",
-      "published": "2026-12-03T19:30:33+00:00",
-      "summary": "M5 Pro, M5 Max, and M5 Ultra Mac owners have found that there's an ongoing bug with Apple's Studio Display XDR and other 120Hz+ displays. When scrolling in apps, there is a slight stutter or choppiness when the display is set to 120Hz or above (on supported di",
-      "image": "https://images.macrumors.com/article-new/2026/03/studio-display-xdr.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T19:28:02+00:00",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
       "category": "other"
     }
   ]
