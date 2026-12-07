@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-07T00:43:42.549623+00:00",
+  "updated_at": "2026-12-07T09:01:22.324359+00:00",
   "articles": [
+    {
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "source": "The Verge",
+      "published": "2026-12-07T09:00:02+00:00",
+      "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "source": "MacRumors",
+      "published": "2026-12-07T01:20:18+00:00",
+      "summary": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg 's Mark Gurman. In his Power On newsletter today , however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internal",
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "The Verge",
+      "published": "2026-12-07T01:05:21+00:00",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -1413,33 +1440,6 @@
       "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more",
-      "url": "https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T22:00:55+00:00",
-      "summary": "Finalist has everything a paper planner offers, and adds everything that paper can’t do. And with version 4.3, available now on the App Store, the app introduces more powerful habit tracking, new planning layouts, and smarter scheduling features. Here’s a clos",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/finalist.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T21:58:21+00:00",
-      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
-      "url": "https://9to5mac.com/2026/12/03/happy-hour-619/",
-      "source": "9to5Mac",
-      "published": "2026-12-03T21:57:00+00:00",
-      "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Apple announces news publication partnerships to improve Siri ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
     }
   ]
 }
