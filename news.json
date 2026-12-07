@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-06T18:49:48.651249+00:00",
+  "updated_at": "2026-12-07T00:43:42.549623+00:00",
   "articles": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T21:42:49+00:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T21:03:40+00:00",
+      "summary": "This was probably inevitable.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T20:29:22+00:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "published": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomb",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "apple"
+    },
     {
       "title": "The uncredited father of the CD has died",
       "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
@@ -1404,42 +1440,6 @@
       "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Apple announces news publication partnerships to improve Siri ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
-      "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
-      "source": "MacRumors",
-      "published": "2026-12-03T21:50:43+00:00",
-      "summary": "YouTube TV is $7 more expensive starting today, with the standard plan increasing from $82.99 to $89.99 per month. YouTube offers cheaper genre plans starting at $54.99 per month, and pricing for those plans is not changing. \"We're updating the price of our mo",
-      "image": "https://images.macrumors.com/article-new/2022/03/youtube-tv.jpg",
-      "category": "youtube"
-    },
-    {
-      "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
-      "url": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",
-      "source": "9to5Google",
-      "published": "2026-12-03T21:49:36+00:00",
-      "summary": "Meta’s Tamagotchi-like device packs a powerful personal assistant inside, two cameras, a fingerprint sensor, a display, and even Verizon connectivity. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/meta-muse-charm-02.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "The Verge",
-      "published": "2026-12-03T21:47:18+00:00",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "source": "TechCrunch",
-      "published": "2026-12-03T21:43:28+00:00",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-      "image": "",
-      "category": "other"
     }
   ]
 }
