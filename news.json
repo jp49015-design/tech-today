@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-07T22:44:21.728723+00:00",
+  "updated_at": "2026-12-08T07:54:32.240729+00:00",
   "articles": [
+    {
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+      "source": "9to5Google",
+      "published": "2026-12-08T04:00:00+00:00",
+      "summary": "A little over five years after their launch, Google has officially ended software updates for the Pixel 6 and Pixel 6 Pro. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2021/10/google_pixel_6_pro_5.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "published": "2026-12-08T02:25:21+00:00",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+      "category": "other"
+    },
+    {
+      "title": "WhatsApp testing new analytics tools for channel admins",
+      "url": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+      "source": "9to5Mac",
+      "published": "2026-12-08T02:16:30+00:00",
+      "summary": "WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+      "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+      "source": "9to5Mac",
+      "published": "2026-12-08T01:41:02+00:00",
+      "summary": "The New York Times reports (via Daring Fireball ) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street Foundation in April. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lisa-jackson.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Xbox announces Apple Account support for new account sign-ups",
+      "url": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/",
+      "source": "9to5Mac",
+      "published": "2026-12-08T00:55:57+00:00",
+      "summary": "Xbox confirmed today that it is rolling out support for Apple and Google accounts, giving new users two additional ways to create an Xbox profile. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/xbox-signup.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Meta Brings Muse AI Agent to CarPlay",
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+      "source": "MacRumors",
+      "published": "2026-12-08T00:45:10+00:00",
+      "summary": "Meta today added CarPlay integration to its Muse AI app , so Muse users can now talk to the AI agent using their in-car infotainment system. Muse conversations sync from the iPhone to the ‌CarPlay‌ interface, with support for starting a new conversation or con",
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse-carplay.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "source": "The Verge",
+      "published": "2026-12-08T00:40:03+00:00",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "What’s new in Android’s December 2026 Google System Updates",
+      "url": "https://9to5google.com/2026/12/07/december-2026-google-system-updates/",
+      "source": "9to5Google",
+      "published": "2026-12-07T23:58:54+00:00",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at de",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "source": "The Verge",
+      "published": "2026-12-07T23:51:17+00:00",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the A",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "source": "The Verge",
+      "published": "2026-12-07T23:46:01+00:00",
+      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina N",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Google Photos 2026 Recap Now Available With More Editing Options",
+      "url": "https://www.macrumors.com/2026/12/07/google-photos-2026-recap/",
+      "source": "MacRumors",
+      "published": "2026-12-07T23:35:33+00:00",
+      "summary": "Google today announced that 2026 Google Photos recaps are now available, allowing Google users to relive their favorite moments of the year. Recaps are customized for each Google ‌Photos‌ user, complete with stats like total moments captured, selfie count, and",
+      "image": "https://images.macrumors.com/article-new/2026/12/google-photos-recap.jpg",
+      "category": "google"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "published": "2026-12-07T23:21:34+00:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+      "url": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+      "source": "9to5Mac",
+      "published": "2026-12-07T23:18:10+00:00",
+      "summary": "In an email to users over the weekend, Anything confirmed that it is shutting down its AI-powered app builder and will discontinue its hosting services in January, recommending that users migrate their projects to rival platform Replit. Here are the details. m",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/anything-vibe-coding.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+      "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-07T23:03:59+00:00",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "iOS 27.3 has four exciting new features for iPhone Duo",
       "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
@@ -18,6 +144,15 @@
       "summary": "The New York Times confirmed today that it has reached an agreement to acquire the popular film discovery and social networking platform Letterboxd. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/letterboxd-logo-v-neg-rgb-1000px.png?w=1600",
       "category": "apple"
+    },
+    {
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "source": "Ars Technica",
+      "published": "2026-12-07T22:30:19+00:00",
+      "summary": "Alleged tampering went on for 5 years.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
+      "category": "other"
     },
     {
       "title": "Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open",
@@ -551,6 +686,15 @@
       "category": "google"
     },
     {
+      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
+      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-07T16:42:30+00:00",
+      "summary": "The 2026 Google Photos Recap marks the app’s third annual edition and is beginning to roll out today. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Google-Photos-Recap-2026-cover.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
       "title": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
       "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving/",
       "source": "9to5Mac",
@@ -837,15 +981,6 @@
       "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
-      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
-      "source": "9to5Google",
-      "published": "2026-12-07T14:00:00+00:00",
-      "summary": "The 2026 Google Photos Recap marks the app’s third annual edition and is beginning to roll out today. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Photos-Recap-2026-cover.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
     },
     {
       "title": "Relive your favorite 2026 moments with Google Photos Recap",
@@ -1305,141 +1440,6 @@
       "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 h",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
-    },
-    {
-      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-      "source": "TechCrunch",
-      "published": "2026-12-05T15:18:36+00:00",
-      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-      "image": "",
-      "category": "apple"
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "published": "2026-12-05T15:00:00+00:00",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real w",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
-      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
-      "source": "9to5Mac",
-      "published": "2026-12-05T14:10:16+00:00",
-      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/FileMaker.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
-      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
-      "source": "MacRumors",
-      "published": "2026-12-05T14:00:12+00:00",
-      "summary": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week. We're also looking ahead to 2027, with abundant iPhone rumors giving us an id",
-      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "source": "The Verge",
-      "published": "2026-12-05T13:00:00+00:00",
-      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "source": "The Verge",
-      "published": "2026-12-05T13:00:00+00:00",
-      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about War",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Weekend Apple deals: AirPods 5 $89 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
-      "source": "9to5Mac",
-      "published": "2026-12-05T12:47:10+00:00",
-      "summary": "Update December 6, 2026 : The Black Friday all-time low has now returned on Apple’s AirPods Pro 3 at the wild $100 off ! And after jumping up to full price for a day, Amazon has now dropped the AirPods 5 price even lower to $89 shipped . We are also seeing sev",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
-      "source": "9to5Mac",
-      "published": "2026-12-05T12:47:10+00:00",
-      "summary": "Update 12/5: As we previously warned folks about over at 9to5Toys , the AirPods 5 price has now jumped back up – we will keep a close eye on it. This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "source": "Ars Technica",
-      "published": "2026-12-05T12:00:40+00:00",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "source": "Ars Technica",
-      "published": "2026-12-05T12:00:40+00:00",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "published": "2026-12-05T01:29:08+00:00",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
-      "source": "9to5Mac",
-      "published": "2026-12-05T01:29:02+00:00",
-      "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “ Margo’s Got Money Troubles ,” “ Shrinking ,” and “ Widow’s Bay ” accounting for 10 of its 15 nods. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
-      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
-      "source": "9to5Mac",
-      "published": "2026-12-05T01:26:27+00:00",
-      "summary": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay a",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
-      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
-      "source": "9to5Google",
-      "published": "2026-12-05T01:00:00+00:00",
-      "summary": "As Gemini 4 Neon continues to gain popularity, Google’s Sundar Pichai says that usage has hit “all time highs” with a few interesting metrics to share. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp?w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "published": "2026-12-05T00:14:47+00:00",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "image": "",
-      "category": "ai"
     }
   ]
 }
