@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:55:42.271290+00:00",
+  "updated_at": "2026-12-13T11:57:56.940188+00:00",
   "articles": [
     {
       "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
@@ -285,7 +285,7 @@
       "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
       "source": "9to5Mac",
       "published": "2026-12-12T12:56:14+00:00",
-      "summary": "As the Amazon 2026 Holiday Sale continues we have the return of AirPods Pro 3 back down at the wild $100 off (get in there before shipping slips beyond Christmas), Apple’s new Silver (RED) AirPods Max 2 dropping to the best price ever at $130 off , and the low",
+      "summary": "As the Amazon 2026 Holiday Sale continues we have the return of AirPods Pro 3 back down at the wild $100 off (get in there before shipping slips beyond Christmas), Apple’s new Silver (RED) AirPods Max 2 dropping to the best price ever at $120 off , and the low",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-weekend-holiday-deals.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     },
@@ -740,15 +740,6 @@
       "category": "apple"
     },
     {
-      "title": "iPhone Duo Diary: This purchase decision is simple, but not easy",
-      "url": "https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy/",
-      "source": "9to5Mac",
-      "published": "2026-12-11T17:00:00+00:00",
-      "summary": "Warren Buffett famously said that “investing is simple, but it’s not easy.” By this, he meant that his own personal rules were very simple to understand, but it isn’t always easy to ensure you have both the information and the emotional detachment needed to fo",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPhone-Duo-Diary-–-This-purchase-decision-is-simple-but-not-easy.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
       "title": "14 of the top Nano Banana trends of 2026",
       "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
       "source": "Google Blog",
@@ -765,6 +756,15 @@
       "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp",
       "category": "google"
+    },
+    {
+      "title": "iPhone Duo Diary: This purchase decision is simple, but not easy",
+      "url": "https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy/",
+      "source": "9to5Mac",
+      "published": "2026-12-11T17:00:00+00:00",
+      "summary": "Warren Buffett famously said that “investing is simple, but it’s not easy.” By this, he meant that his own personal rules were very simple to understand, but it isn’t always easy to ensure you have both the information and the emotional detachment needed to fo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPhone-Duo-Diary-–-This-purchase-decision-is-simple-but-not-easy.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "Motorola’s next earbuds will have tiny cameras, leak says",
@@ -1289,6 +1289,15 @@
       "category": "other"
     },
     {
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
+      "source": "9to5Mac",
+      "published": "2026-12-10T22:26:50+00:00",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-premium-app-icon-1.jpg?quality=82&strip=all&w=1600",
+      "category": "youtube"
+    },
+    {
       "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
       "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
       "source": "TechCrunch",
@@ -1296,15 +1305,6 @@
       "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-      "source": "9to5Google",
-      "published": "2026-12-10T22:25:00+00:00",
-      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-premium-app-icon-1.jpg?quality=82&strip=all&w=1600",
-      "category": "youtube"
     },
     {
       "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
