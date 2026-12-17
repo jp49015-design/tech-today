@@ -1,6 +1,366 @@
 {
-  "updated_at": "2026-12-17T17:39:55.298818+00:00",
+  "updated_at": "2026-12-17T21:30:13.555638+00:00",
   "articles": [
+    {
+      "title": "Android 18 Beta 2 for Pixel rolling out",
+      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+      "source": "9to5Google",
+      "published": "2026-12-17T21:19:33+00:00",
+      "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the initial release . more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/03/Android-Bot-minifig-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T21:03:48+00:00",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer",
+      "url": "https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/",
+      "source": "9to5Google",
+      "published": "2026-12-17T21:02:09+00:00",
+      "summary": "Four different wireless earbuds from Nothing’s CMF brand are on sale, and they’re incredibly easy gift recommendations. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/nothing-cmf-buds-neo-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "source": "The Verge",
+      "published": "2026-12-17T21:00:00+00:00",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T20:58:38+00:00",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T20:52:29+00:00",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T20:51:14+00:00",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+      "category": "other"
+    },
+    {
+      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
+      "url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T20:46:05+00:00",
+      "summary": "MKBHD’s annual Smartphone Awards video is up, and while Apple’s first foldable didn’t win the Best Foldable award, it did take home the biggest award of the year. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Three Apple Watch tips that made health tracking more useful for me",
+      "url": "https://9to5mac.com/2026/12/17/apple-watch-tips-daylight-sleep-heart-rate/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T20:31:03+00:00",
+      "summary": "Apple Watch ( from $179, reg. $249 ) lets you capture health data throughout the day and while you sleep. Here’s how to check three key metrics that I find the most useful. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-uotra-4-readiness.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google will soon let parents and schools block AI in search",
+      "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
+      "source": "9to5Google",
+      "published": "2026-12-17T20:25:28+00:00",
+      "summary": "Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-search-ai-mode-02.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-17T20:15:00+00:00",
+      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently mat",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "google"
+    },
+    {
+      "title": "Apple says iPhone XS Max is now obsolete",
+      "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T20:06:07+00:00",
+      "summary": "Apple has updated its list of vintage and obsolete products today, with two iPhone models now deemed ‘obsolete’—most notably the popular iPhone XS Max. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2020/12/apple-iphone-xs-max.jpg?quality=82&strip=all&w=1200",
+      "category": "apple"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T19:55:41+00:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T19:51:27+00:00",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+      "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+      "source": "9to5Google",
+      "published": "2026-12-17T19:41:43+00:00",
+      "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-redesign-cover.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
+      "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T19:38:52+00:00",
+      "summary": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T19:30:32+00:00",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality,",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T19:18:22+00:00",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "category": "other"
+    },
+    {
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-17T19:15:00+00:00",
+      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27.4: New features, release date, more",
+      "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T19:11:56+00:00",
+      "summary": "iOS 27.4 is now available for developers and public beta users . The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+      "source": "MacRumors",
+      "published": "2026-12-17T19:06:04+00:00",
+      "summary": "Apple today added two iPhones to its list of vintage and obsolete products . The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for service. A device is added to the vintage list when it's been five years since it w",
+      "image": "https://images.macrumors.com/article-new/2023/09/iPhone-XS-Max-Black-Background.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T19:01:29+00:00",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "published": "2026-12-17T18:53:08+00:00",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay pri",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T18:46:25+00:00",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
+      "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
+      "source": "MacRumors",
+      "published": "2026-12-17T18:38:04+00:00",
+      "summary": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers. iOS 27.4 is a smaller update with limited new features. It introduc",
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
+      "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:35:20+00:00",
+      "summary": "Update, December 17: The public betas are now available as well. In addition to macOS 27.4 beta 1 , Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-blue.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
+      "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:34:17+00:00",
+      "summary": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-public.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:32:47+00:00",
+      "summary": "Apple released its first developer betas this week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available too. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-public.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
+      "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:32:39+00:00",
+      "summary": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-public.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:29:37+00:00",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Meta opens up the voice behind Muse to other apps",
+      "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:24:51+00:00",
+      "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Claude can now clean up your dictation in almost any Mac app",
+      "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:13:58+00:00",
+      "summary": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "published": "2026-12-17T18:12:25+00:00",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's setting",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "source": "The Verge",
+      "published": "2026-12-17T18:12:00+00:00",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Swi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:09:35+00:00",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T18:02:15+00:00",
+      "summary": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:00:31+00:00",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:00:08+00:00",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T17:57:09+00:00",
+      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
+      "category": "other"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T17:42:57+00:00",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
       "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
@@ -38,33 +398,6 @@
       "category": "other"
     },
     {
-      "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Notes_from_Google_Play_social_s.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "A new fund to help scientists validate AI-generated ideas",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "category": "google"
-    },
-    {
       "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
       "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
       "source": "TechCrunch",
@@ -83,6 +416,69 @@
       "category": "other"
     },
     {
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Google.org supports pediatric literacy in Georgia.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Inside our project to curb stop-and-go traffic",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-li.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Notes_from_Google_Play_social_s.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+      "category": "google"
+    },
+    {
       "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
       "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
       "source": "TechCrunch",
@@ -95,7 +491,7 @@
       "title": "Apple Begins Testing iOS 27.3.1 Update for iPhones",
       "url": "https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/",
       "source": "MacRumors",
-      "published": "2026-12-17T16:56:16+00:00",
+      "published": "2026-12-17T16:56:06+00:00",
       "summary": "Apple has started testing iOS 27.3.1, according to MacRumors logs. Due to the holiday season, however, we do not know if Apple plans to release the software update before December ends or if it will arrive in January. In any case, iOS 27.3.1 should be a minor ",
       "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.3.1-on-iOS-26-Wallpaper-Feature-1-scaled.jpg",
       "category": "apple"
@@ -254,21 +650,21 @@
       "category": "apple"
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge",
-      "published": "2026-12-17T15:00:00+00:00",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And unti",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
       "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
       "source": "TechCrunch",
       "published": "2026-12-17T15:00:00+00:00",
       "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
       "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And unti",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
     {
@@ -294,7 +690,7 @@
       "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
       "source": "TechCrunch",
       "published": "2026-12-17T14:39:21+00:00",
-      "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+      "summary": "With this update, Spotify is playing catch-up with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
       "image": "",
       "category": "other"
     },
@@ -326,15 +722,6 @@
       "category": "apple"
     },
     {
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "source": "The Verge",
-      "published": "2026-12-17T14:00:00+00:00",
-      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-lev",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "How to unlock dark mode in three popular iPhone apps",
       "url": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/",
       "source": "9to5Mac",
@@ -360,6 +747,15 @@
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
       "category": "google"
+    },
+    {
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "source": "The Verge",
+      "published": "2026-12-17T14:00:00+00:00",
+      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-lev",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon",
@@ -470,15 +866,6 @@
       "category": "other"
     },
     {
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "source": "The Verge",
-      "published": "2026-12-17T12:00:00+00:00",
-      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
       "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
       "source": "9to5Google",
@@ -486,6 +873,15 @@
       "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/04/Nvidia-Shield-TV-Pro-2.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "source": "The Verge",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "Google is limiting Search results for users who aren’t signed in",
@@ -1043,402 +1439,6 @@
       "published": "2026-12-16T17:49:10+00:00",
       "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-      "category": "google"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T17:39:53+00:00",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "published": "2026-12-16T17:26:06+00:00",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T17:17:57+00:00",
-      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "Deals: Google Pixel Buds Pro 2 up to $134 off, Galaxy Buds 4 Pro, new Echo Show 16 $155 off, more",
-      "url": "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
-      "source": "9to5Google",
-      "published": "2026-12-16T17:02:18+00:00",
-      "summary": "Alongside the $100 or more off all Pixel Watch 5 models, up to $450 off Google Pixel 11 series phones, and the ongoing all-time low on the 2026 Google Home Speaker , we also spotted a chance to score Google Pixel Buds Pro 2 back at Black Friday pricing (or eve",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/9to5Google-Dec-16.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
-      "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Halide 3.5 is out today with a big speed boost for shooting with Process Zero and Apple ProRAW on iPhone. Additionally, if you end up with a dozen photos of the same subject, Halide now makes it easier to pick the best one. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/halide-mark-iii-3.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Google Phone app finally brings back Contacts bottom bar tab [U]",
-      "url": "https://9to5google.com/2026/12/16/google-phone-contacts-tab/",
-      "source": "9to5Google",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Last year’s Material 3 Expressive redesign of the Phone by Google app removed the Contacts tab, but it’s now coming back. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Phone-cover.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "source": "Google Blog",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google Blog",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-      "source": "Google Blog",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp",
-      "category": "ai"
-    },
-    {
-      "title": "Claude has a new way to give you fewer logins to remember",
-      "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T16:59:25+00:00",
-      "summary": "Anthropic just announced Sign in with Claude, a new login option for third-party plugins, apps, and websites. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sign-in-with-claude-plugins.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Shutting Down Its Last Remaining Customer Support Forums",
-      "url": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/",
-      "source": "MacRumors",
-      "published": "2026-12-16T16:33:49+00:00",
-      "summary": "Apple has announced that the French and German versions of its Support Community discussion forums for customer-to-customer tech support will be removed on December 18. The final posts were on December 10. Apple already removed the forums in English and other ",
-      "image": "https://images.macrumors.com/article-new/2026/11/Apple-Support-Community.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge",
-      "published": "2026-12-16T16:33:19+00:00",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "ai"
-    },
-    {
-      "title": "Deals: AirPods all-time lows, MacBook Neo $629, AirTag 2 $19 each, Midnight MacBook Air $400 off, more",
-      "url": "https://9to5mac.com/2026/12/16/deals-airpods-all-time-lows-macbook-neo-airtag-2/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T16:28:04+00:00",
-      "summary": "Shipping times are quickly closing on Apple deals at this point, so you had better secure the AirPods Pro 3 at $100 off and/or the AirPods 5 at the $89 all-time low while you still can if you still need a set. MacBook Neo is starting from $629 , but Amazon is ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-AirPods-holiday-delivery-Macbook-Adaptive-Temperature.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new",
-      "url": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T16:24:36+00:00",
-      "summary": "Apple’s Calendar app gets better in iOS 27.3 thanks to two welcome upgrades: design changes and new Siri AI powers. Here’s what’s new. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-calendar-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Providing schools and parents controls for AI products",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "source": "Google Blog",
-      "published": "2026-12-16T16:16:00+00:00",
-      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T16:03:47+00:00",
-      "summary": "That can fund a lot of nuclear weapons.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "YouTube brings video queues to TV but only for Premium users",
-      "url": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/",
-      "source": "9to5Google",
-      "published": "2026-12-16T16:03:25+00:00",
-      "summary": "Watching videos on your phone will be easier on YouTube on TVs, as a new “Premium” queue option is rolling out for the service. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/YouTube-Android-TV-icon-2.jpg?quality=82&strip=all&w=1600",
-      "category": "youtube"
-    },
-    {
-      "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
-      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
-      "source": "9to5Google",
-      "published": "2026-12-16T16:00:01+00:00",
-      "summary": "Following Gemini 4 Live , Nano Banana 3 , and Lyria 4 this month, Google today announced Gemini Titanium as its new frontier cybersecurity model. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-titanium-cover.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google Blog",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-      "category": "ai"
-    },
-    {
-      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "source": "The Verge",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-m",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Give the gift that finds the draft: Thermal Master’s thermal cameras are all on sale",
-      "url": "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/",
-      "source": "9to5Google",
-      "published": "2026-12-16T15:55:27+00:00",
-      "summary": "I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents. And if you’re already thinking about which window you’d check fir",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/thermalmaster-hero.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:54:58+00:00",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "iOS 27.3 makes Apple One Premier better than ever",
-      "url": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T15:46:14+00:00",
-      "summary": "iOS 27.3 is here and packed with new features, including some that make the higher-end Apple One Premier plan better than ever. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-one-ios-27-2.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge",
-      "published": "2026-12-16T15:45:27+00:00",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:43:42+00:00",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Discord is rolling out its blazing-fast new client to Nitro users today",
-      "url": "https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/",
-      "source": "9to5Google",
-      "published": "2026-12-16T15:41:24+00:00",
-      "summary": "Discord’s new Rust-based client is ready for public testing, and Nitro users get to try it out first. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/discord-phoenix-update.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "All The Best Apple Deals You Can Still Get Delivered for Christmas",
-      "url": "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/",
-      "source": "MacRumors",
-      "published": "2026-12-16T15:35:42+00:00",
-      "summary": "Christmas is just over a week away, and it's getting more and more difficult to guarantee delivery for the holiday with each passing day. In order to aid in any last minute holiday shopping, we've put together a list of the best Apple and Apple accessory disco",
-      "image": "https://images.macrumors.com/article-new/2025/12/Last-Minute-Holiday-Deals-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:34:04+00:00",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Review: Galaxy Buds On sound way better than open-ear earbuds should",
-      "url": "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
-      "source": "9to5Google",
-      "published": "2026-12-16T15:30:00+00:00",
-      "summary": "Open-ear earbuds are appealing for a ton of reasons, but they usually come with one big drawback, and that’s the sound quality. Yet, Samsung’s Galaxy Buds On sound better than this form factor should be able to, and I’ve been thrilled using them as of late. mo",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/samsung-galaxy-buds-on-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Where is CarPlay Ultra?",
-      "url": "https://www.macrumors.com/2026/12/16/where-is-carplay-ultra/",
-      "source": "MacRumors",
-      "published": "2026-12-16T15:28:30+00:00",
-      "summary": "In May 2025, Apple launched CarPlay Ultra , the long-awaited next-generation version of CarPlay that it first previewed in 2022 . Heading into 2027, though, CarPlay Ultra is still limited to select Aston Martin vehicles with six-figure price tags. In a press r",
-      "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "This clever rotating power brick is a great travel option for Apple devices",
-      "url": "https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T15:20:01+00:00",
-      "summary": "Power bricks may not be the most exciting tech in the world, but the emergence of affordable gallium nitride (GaN) chargers has been one of the best developments in recent years when it comes to travel. They dramatically reduce the size of chargers capable of ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Mukiya-70W-GaN-Universal-Travel-Adapter.jpeg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "tvOS 27.4 reveals that beta for Apple HomeView is coming soon",
-      "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T15:19:02+00:00",
-      "summary": "The HomeView is currently Apple’s only major product that doesn’t offer a beta software program. But according to code discovered in the tvOS 27.4 beta, that’s about to change. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-fireplace-homeview.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T15:15:05+00:00",
-      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T15:14:56+00:00",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-16T15:09:30+00:00",
-      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one availab",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "source": "The Verge",
-      "published": "2026-12-16T14:59:53+00:00",
-      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're s",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple Home Collection: All LG Accessories Now Available",
-      "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/",
-      "source": "MacRumors",
-      "published": "2026-12-16T14:57:30+00:00",
-      "summary": "Following a gradual rollout over the past month, Apple today announced that all of LG's smart home accessories in the Apple Home Collection are now available for purchase on Apple.com, in the Apple Store app, and at Apple Stores in the U.S. and Canada. Notably",
-      "image": "https://images.macrumors.com/article-new/2026/10/apple-home-collection-feature2.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
-      "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T14:53:00+00:00",
-      "summary": "Amazon’s iPhone app has long been one of the most popular apps that doesn’t support dark mode. But that’s finally changed, with a new dark appearance available in beta. Here’s how to enable it. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-app-dark-mode-ios.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
-      "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
-      "source": "MacRumors",
-      "published": "2026-12-16T14:43:44+00:00",
-      "summary": "Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies today announced . Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2028. ",
-      "image": "https://images.macrumors.com/article-new/2021/03/Apple-5G-Modem-Feature-16x9.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T14:43:16+00:00",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
-      "category": "other"
-    },
-    {
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "source": "The Verge",
-      "published": "2026-12-16T14:30:39+00:00",
-      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Fl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "Seven ‘Apple Home Collection’ products now available, including smart lock",
-      "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T14:25:43+00:00",
-      "summary": "Seven products in the new Apple Home Collection are now officially available in Apple Stores and for online purchase. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-home-collection-lg-products.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
-      "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T14:24:59+00:00",
-      "summary": "Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZqs_RUasAAw5B6.jpeg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
-      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
-      "source": "Google Blog",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp",
       "category": "google"
     }
   ]
