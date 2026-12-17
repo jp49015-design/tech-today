@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-17T00:00:11.688811+00:00",
+  "updated_at": "2026-12-17T05:38:14.035275+00:00",
   "articles": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T04:53:24+00:00",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T03:34:28+00:00",
+      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T01:25:21+00:00",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T01:09:22+00:00",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T00:21:58+00:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+      "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T00:09:01+00:00",
+      "summary": "If you subscribe to Apple One , you’re already paying for Apple Arcade . What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members. So what should you play? We’ve rounded up all 297 Apple Arcad",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-arcade-games-icon.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
       "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
@@ -20,15 +74,6 @@
       "category": "apple"
     },
     {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "source": "9to5Google",
-      "published": "2026-12-16T23:23:50+00:00",
-      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
       "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
       "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
       "source": "9to5Google",
@@ -45,6 +90,15 @@
       "summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more. Included in the update is a handy addition to the Camera app that iPhone users have had access to for a while. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
+    },
+    {
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T22:40:04+00:00",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "image": "",
+      "category": "other"
     },
     {
       "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
@@ -114,7 +168,7 @@
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "published": "2026-12-16T20:48:54+00:00",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "image": "",
       "category": "other"
     },
@@ -155,15 +209,6 @@
       "category": "other"
     },
     {
-      "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
-      "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T20:40:00+00:00",
-      "summary": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced with iOS 26 that’s especially useful with CarPlay. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
@@ -171,6 +216,15 @@
       "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "image": "",
       "category": "other"
+    },
+    {
+      "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
+      "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+      "source": "9to5Mac",
+      "published": "2026-12-16T20:40:00+00:00",
+      "summary": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced with iOS 26 that’s especially useful with CarPlay. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "Muse arrives on Meta AI glasses in the US",
@@ -866,15 +920,6 @@
       "category": "apple"
     },
     {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "image": "",
-      "category": "other"
-    },
-    {
       "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
       "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
       "source": "Google Blog",
@@ -882,6 +927,15 @@
       "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp",
       "category": "google"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-16T14:00:00+00:00",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "image": "",
+      "category": "other"
     },
     {
       "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
@@ -1385,60 +1439,6 @@
       "published": "2026-12-15T19:15:36+00:00",
       "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "iOS 27.4 expands Siri AI voice customization to more users",
-      "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
-      "source": "9to5Mac",
-      "published": "2026-12-15T19:15:30+00:00",
-      "summary": "iOS 27.4 beta 1 has arrived , and it includes an expansion of Siri AI’s voice customization features to more users. Here’s what’s new. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-27-dark.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Music and App Store May Get Conversational AI Search",
-      "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/",
-      "source": "MacRumors",
-      "published": "2026-12-15T19:13:24+00:00",
-      "summary": "Apple may be planning to overhaul the search experience in Apple Music and the App Store , according to code found by MacRumors in the iOS 27.4 beta. There are mentions of unreleased \"Ask Music\" and \"Ask the ‌App Store‌\" features that indicate the new Ask inte",
-      "image": "https://images.macrumors.com/article-new/2026/10/apple-music-new-logo-red.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Google Fi network switching rolls out on Pixel 9 or newer",
-      "url": "https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/",
-      "source": "9to5Google",
-      "published": "2026-12-15T19:11:39+00:00",
-      "summary": "Following last month’s announcement , Google Fi confirmed today that “super network automatic switching is now live” for the Pixel 9, 10, and 11. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/04/google-fi-new-logo-2023-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-15T19:04:36+00:00",
-      "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "iOS 27.4 adds new Image Search feature to Safari",
-      "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/",
-      "source": "9to5Mac",
-      "published": "2026-12-15T19:00:46+00:00",
-      "summary": "Apple today rolled out the first beta of iOS 27.4 for developers. We’re still digging into the update to find everything new, but we have confirmed that iOS 27.4 adds a new Image Search feature in Safari. Image Search in Safari allows you to attach a picture o",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/image-search.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-      "source": "The Verge",
-      "published": "2026-12-15T19:00:00+00:00",
-      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chat",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
       "category": "other"
     }
   ]
