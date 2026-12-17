@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T05:38:14.035275+00:00",
+  "updated_at": "2026-12-17T11:55:02.513989+00:00",
   "articles": [
+    {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "source": "The Verge",
+      "published": "2026-12-17T11:26:21+00:00",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "google"
+    },
+    {
+      "title": "Nothing Ear (3a) are insanely good earbuds at just $69.99 right now",
+      "url": "https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/",
+      "source": "9to5Google",
+      "published": "2026-12-17T10:27:43+00:00",
+      "summary": "While prices elsewhere are sky-high and rising, the good news is that you can get an incredible pair of earbuds in a striking color for under $70 with this Nothing Ear (3a) deal. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/nothing-ear-3a-6.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -9,15 +27,6 @@
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T03:34:28+00:00",
-      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
     },
     {
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
@@ -72,6 +81,15 @@
       "summary": "Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't. As generative AI opens up ne",
       "image": "https://images.macrumors.com/article-new/2026/12/adobe-generative-ai-toggle.jpg",
       "category": "apple"
+    },
+    {
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Google",
+      "published": "2026-12-16T23:23:50+00:00",
+      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
     },
     {
       "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
@@ -578,15 +596,6 @@
       "category": "google"
     },
     {
-      "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
-      "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T17:00:00+00:00",
-      "summary": "Halide 3.5 is out today with a big speed boost for shooting with Process Zero and Apple ProRAW on iPhone. Additionally, if you end up with a dozen photos of the same subject, Halide now makes it easier to pick the best one. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/halide-mark-iii-3.webp?w=1600",
-      "category": "apple"
-    },
-    {
       "title": "Google Phone app finally brings back Contacts bottom bar tab [U]",
       "url": "https://9to5google.com/2026/12/16/google-phone-contacts-tab/",
       "source": "9to5Google",
@@ -594,6 +603,15 @@
       "summary": "Last year’s Material 3 Expressive redesign of the Phone by Google app removed the Contacts tab, but it’s now coming back. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Phone-cover.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
+      "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
+      "source": "9to5Mac",
+      "published": "2026-12-16T17:00:00+00:00",
+      "summary": "Halide 3.5 is out today with a big speed boost for shooting with Process Zero and Apple ProRAW on iPhone. Additionally, if you end up with a dozen photos of the same subject, Halide now makes it easier to pick the best one. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/halide-mark-iii-3.webp?w=1600",
+      "category": "apple"
     },
     {
       "title": "Generate more AI videos in Google Vids through January 31",
@@ -1422,24 +1440,6 @@
       "summary": "The Academy of Motion Picture Arts and Sciences today unveiled its shortlists across 12 award categories, and two Apple Originals are in the running for 2027 Oscar nominations. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "Review: Amazon’s Alexa Tablet 11 is a remarkably good choice, especially when it’s on sale",
-      "url": "https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/",
-      "source": "9to5Google",
-      "published": "2026-12-15T19:30:49+00:00",
-      "summary": "The Android tablet space isn’t as bare as it once was, but knowing which model to recommend isn’t always easy. With its new Alexa Tablet 11, though, Amazon scores an easy win – when the sale price kicks in, at least. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/amazon-alexa-tablet-11-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Bluesky gets an edit button",
-      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "source": "The Verge",
-      "published": "2026-12-15T19:15:36+00:00",
-      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
     }
   ]
 }
