@@ -1,11 +1,65 @@
 {
-  "updated_at": "2026-12-18T00:56:53.957411+00:00",
+  "updated_at": "2026-12-18T06:21:22.311044+00:00",
   "articles": [
+    {
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "source": "MacRumors",
+      "published": "2026-12-18T03:18:29+00:00",
+      "summary": "Repair site iFixit today took apart the OLED iPad mini to see how it differs from prior ‌iPad mini‌ models. Aside from an all-new ‌OLED‌ display panel and an acoustic display, the new ‌iPad mini‌ is easier to repair. It uses standard Phillips screws throughout",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "source": "9to5Mac",
+      "published": "2026-12-18T02:58:07+00:00",
+      "summary": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "published": "2026-12-18T02:01:55+00:00",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to r",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "source": "MacRumors",
+      "published": "2026-12-18T01:10:44+00:00",
+      "summary": "Anthropic today updated Claude with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps. With quick write, users can talk to Claude on almost any website or app and have",
+      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:02:00+00:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
       "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
       "source": "MacRumors",
-      "published": "2026-12-18T00:46:19+00:00",
+      "published": "2026-12-18T00:46:09+00:00",
       "summary": "The iPhone 18e will have a larger display and a Dynamic Island that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the iPhone 18 and the iPhone 18e, based on the leaked dummies",
       "image": "https://images.macrumors.com/article-new/2026/12/iphone-18e-dummy-model-scaled.jpg",
       "category": "apple"
@@ -20,6 +74,15 @@
       "category": "apple"
     },
     {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "published": "2026-12-17T23:52:44+00:00",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with ship",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
       "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
       "url": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
       "source": "9to5Mac",
@@ -27,6 +90,24 @@
       "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
+    },
+    {
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "source": "The Verge",
+      "published": "2026-12-17T23:05:35+00:00",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "source": "The Verge",
+      "published": "2026-12-17T23:04:20+00:00",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both Worl",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -1359,87 +1440,6 @@
       "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
       "category": "ai"
-    },
-    {
-      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "source": "Google Blog",
-      "published": "2026-12-16T20:00:00+00:00",
-      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
-      "url": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
-      "source": "9to5Google",
-      "published": "2026-12-16T19:52:50+00:00",
-      "summary": "The Google holiday deals continue with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off , but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art Histor",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-263580.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Brazil signs new digital services tax into law, targeting App Store revenue",
-      "url": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T19:51:15+00:00",
-      "summary": "Following its approval by Congress last week, Brazil has now signed into law a new tax that will see tech giants pay up to 5% of their revenue from services such as app stores and digital advertising. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/brazil-app-store.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-      "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-      "source": "9to5Google",
-      "published": "2026-12-16T19:49:56+00:00",
-      "summary": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Muse-standing-behind-Ray-Ban-audio-glasses.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T19:46:55+00:00",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Best Apple deals still shipping in time for Christmas (Up to 40% off)",
-      "url": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T19:46:11+00:00",
-      "summary": "Update December 17, 2026: Amazon has now dropped Apple Watch Series 12 back to Black Friday pricing at $100 off , and the new Ceramic models have hit the best price ever at $110 off . The Christmas delivery window is closing quickly, but there is still time to",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-holiday-deals-christmas-delivery.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "source": "The Verge",
-      "published": "2026-12-16T19:45:40+00:00",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While o",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-      "category": "other"
-    },
-    {
-      "title": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
-      "url": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
-      "source": "9to5Google",
-      "published": "2026-12-16T19:30:00+00:00",
-      "summary": "The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market. With the death of OnePlus earlier this year also went one of the best Wear OS smartwatch lineups, and the Moto Watch Ultra mostly fills the gap. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/moto-watch-ultra-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
-      "url": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
-      "source": "MacRumors",
-      "published": "2026-12-16T19:29:32+00:00",
-      "summary": "Which is better, the iPhone Duo or the iPhone 18 Pro paired with an iPad mini ? That's the question MacRumors videographer Dan Barbera aims to answer in our latest YouTube video. The ‌iPhone Duo‌ starts at $1,999 for 256GB of storage. The 256GB ‌iPhone 18 Pro‌",
-      "image": "",
-      "category": "apple"
     }
   ]
 }
