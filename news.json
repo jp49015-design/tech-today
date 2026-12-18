@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-17T21:30:13.555638+00:00",
+  "updated_at": "2026-12-18T00:56:53.957411+00:00",
   "articles": [
+    {
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
+      "source": "MacRumors",
+      "published": "2026-12-18T00:46:19+00:00",
+      "summary": "The iPhone 18e will have a larger display and a Dynamic Island that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the iPhone 18 and the iPhone 18e, based on the leaked dummies",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18e-dummy-model-scaled.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+      "source": "MacRumors",
+      "published": "2026-12-18T00:09:50+00:00",
+      "summary": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev. The dummy model has the same two vertical camera lenses as the iPhone 17 , bu",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
+      "url": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T23:25:09+00:00",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T22:55:45+00:00",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "url": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",
+      "source": "MacRumors",
+      "published": "2026-12-17T22:44:08+00:00",
+      "summary": "Apple today released a new update for Safari Technology Preview , the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the S",
+      "image": "https://images.macrumors.com/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+      "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T22:38:11+00:00",
+      "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+      "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
+      "source": "MacRumors",
+      "published": "2026-12-17T22:35:28+00:00",
+      "summary": "Apple is expanding the AirPods Pro 2 and AirPods Pro 3 Hearing Test and Hearing Aid functionality to Mexico. Hearing tests can be taken by connecting the AirPods Pro 2 or ‌AirPods Pro 3‌ to an iPhone running iOS 26 or later. The AirPods Pro hearing test mirror",
+      "image": "https://images.macrumors.com/article-new/2024/10/AirPods-Hearing-Aid-Thumb-1.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "published": "2026-12-17T22:31:48+00:00",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/XPS-Googlebook-On-Table-.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T22:16:36+00:00",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
+      "url": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T22:14:07+00:00",
+      "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
+      "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T22:01:11+00:00",
+      "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his hands on the first smart home items in the",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "source": "The Verge",
+      "published": "2026-12-17T22:00:03+00:00",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running L",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "google"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge",
+      "published": "2026-12-17T21:56:23+00:00",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostl",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
+      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
+      "source": "9to5Google",
+      "published": "2026-12-17T21:54:20+00:00",
+      "summary": "Google is rolling out Android 18 Beta 2 just under two weeks after the initial release. The next stable release is Android 17 QPR3, which just got Beta 6 earlier this week. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+      "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T21:51:33+00:00",
+      "summary": "Following its teardowns of the iPhone Duo , the touchscreen MacBook Pro , and the Apple HomeView , today it was the new iPad mini (A20 Pro) ’s turn to go under iFixit’s knife. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ipadmini-teardown.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "published": "2026-12-17T21:45:45+00:00",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+      "category": "ai"
+    },
     {
       "title": "Android 18 Beta 2 for Pixel rolling out",
       "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
@@ -1296,150 +1440,6 @@
       "summary": "Which is better, the iPhone Duo or the iPhone 18 Pro paired with an iPad mini ? That's the question MacRumors videographer Dan Barbera aims to answer in our latest YouTube video. The ‌iPhone Duo‌ starts at $1,999 for 256GB of storage. The 256GB ‌iPhone 18 Pro‌",
       "image": "",
       "category": "apple"
-    },
-    {
-      "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
-      "url": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T19:16:22+00:00",
-      "summary": "Apple TV is currently airing new seasons of two hit comedies— Bad Monkey and Stick —that have garnered 100% Rotten Tomatoes scores in their returns. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-florida-sunset.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T19:13:34+00:00",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
-      "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T19:05:33+00:00",
-      "summary": "I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is. Even though there was a ton of excitement at launch, I knew it was an expensive first-gen product with a handful o",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-1.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
-      "url": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
-      "source": "9to5Google",
-      "published": "2026-12-16T18:57:37+00:00",
-      "summary": "RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/rayneo-io-wearing-01.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
-      "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
-      "source": "MacRumors",
-      "published": "2026-12-16T18:49:55+00:00",
-      "summary": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from Bloomberg that suggests the future of the $3,699 headset is in jeopardy. Only a few retail locations offer the Vision Pro for in-store p",
-      "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T18:47:34+00:00",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Apple Vision Pro now nearly impossible to buy without long wait",
-      "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T18:37:47+00:00",
-      "summary": "A new report from Bloomberg says that Apple is scaling back Vision Pro sales amid little consumer demand. Bloomberg’s checks found that only three of Apple’s 269 US stores, in California, Illinois and New Jersey, offered the headset for in-store pickup. Even a",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/john-ternus-apple-vision-pro.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "source": "The Verge",
-      "published": "2026-12-16T18:31:40+00:00",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or wo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge",
-      "published": "2026-12-16T18:30:00+00:00",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see whi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge",
-      "published": "2026-12-16T18:20:59+00:00",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Googl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "google"
-    },
-    {
-      "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
-      "source": "9to5Google",
-      "published": "2026-12-16T18:15:00+00:00",
-      "summary": "Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/google-home-speaker-nest-hub-1.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
-      "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
-      "source": "9to5Google",
-      "published": "2026-12-16T18:06:43+00:00",
-      "summary": "Google is rolling out new Immersive Audio Overviews in beta for Gemini Notebook. It comes as users have made over 250 million audio generations. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Notebook-Immersive-Audio-Overviews.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-      "source": "Google Blog",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "source": "The Verge",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES i",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "published": "2026-12-16T17:49:10+00:00",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-      "category": "google"
     }
   ]
 }
