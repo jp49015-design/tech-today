@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-18T06:21:22.311044+00:00",
+  "updated_at": "2026-12-18T13:07:01.731703+00:00",
   "articles": [
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "published": "2026-12-18T13:00:03+00:00",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encou",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple Watch keeps getting better with these four new AI apps",
+      "url": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
+      "source": "9to5Mac",
+      "published": "2026-12-18T13:00:00+00:00",
+      "summary": "Apple Watch ( from $179, reg. $249 ) has picked up four new AI apps in less than six weeks. Here’s what each one can do, plus a tip for the AI app built into watchOS 27. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/watchos-27-dynamic-app-grid-new-siri.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "These amazing MacBook deals still arrive in time for Christmas",
+      "url": "https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/",
+      "source": "9to5Mac",
+      "published": "2026-12-18T12:53:15+00:00",
+      "summary": "While you can still land AirPods Pro 3 at $100 off , the new AirPods 5 at the $89 all-time low , and, now, AirPods Max 2 down even lower at a giant $150 off , the MacBook deals are flying as we push into the final week before Santa takes to the skies. Amazon i",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-ports.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Pixel 11a may have just been leaked by an Australian electronics store",
+      "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+      "source": "9to5Google",
+      "published": "2026-12-18T12:49:19+00:00",
+      "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-10a-berry-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
+      "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/",
+      "source": "9to5Mac",
+      "published": "2026-12-18T12:19:08+00:00",
+      "summary": "The Apple TV hit film Greyhound , starring Tom Hanks and released during the pandemic, has been one of its most successful original movies and still charts highly on its Top 10 movies list, six years after it debuted. Given the success, a sequel was inevitable",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-greyhound-2.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T12:00:01+00:00",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "source": "The Verge",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collec",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "source": "The Verge",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source": "The Verge",
+      "published": "2026-12-18T11:55:56+00:00",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffir",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
     {
       "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
       "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
@@ -26,6 +107,15 @@
       "published": "2026-12-18T02:01:55+00:00",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to r",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "image": "",
       "category": "other"
     },
     {
@@ -632,7 +722,7 @@
       "category": "other"
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch",
       "published": "2026-12-17T17:00:00+00:00",
@@ -947,15 +1037,6 @@
       "category": "apple"
     },
     {
-      "title": "How to unlock dark mode in three popular iPhone apps",
-      "url": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T14:00:00+00:00",
-      "summary": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-facebook-linkedin-dark-mode.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
       "title": "Review: Motorola MA2 updates the ‘go-to’ wireless Android Auto adapter, but is it enough?",
       "url": "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/",
       "source": "9to5Google",
@@ -963,6 +1044,15 @@
       "summary": "The concept of a wireless Android Auto adapter is pretty set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it was dead simple, back",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-ma2-3.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "How to unlock dark mode in three popular iPhone apps",
+      "url": "https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/",
+      "source": "9to5Mac",
+      "published": "2026-12-17T14:00:00+00:00",
+      "summary": "If you use dark mode on your iPhone, you’d be forgiven for thinking Amazon, Facebook, and LinkedIn don’t support it. It turns out each has support, but the toggle is hidden. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-facebook-linkedin-dark-mode.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "What artists taught us about creative tools in 2026",
@@ -1136,15 +1226,6 @@
       "category": "other"
     },
     {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T03:34:28+00:00",
-      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
       "source": "TechCrunch",
@@ -1197,6 +1278,15 @@
       "summary": "Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't. As generative AI opens up ne",
       "image": "https://images.macrumors.com/article-new/2026/12/adobe-generative-ai-toggle.jpg",
       "category": "apple"
+    },
+    {
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Google",
+      "published": "2026-12-16T23:23:50+00:00",
+      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
     },
     {
       "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
@@ -1350,96 +1440,6 @@
       "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T20:38:07+00:00",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple Releases New Firmware for Beats Solo Buds",
-      "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
-      "source": "MacRumors",
-      "published": "2026-12-16T20:36:09+00:00",
-      "summary": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received since December 2024 . The firmware has a build number of 3B326, up from 3A130. We don't know what's included in the new firmware, and Apple",
-      "image": "https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "source": "The Verge",
-      "published": "2026-12-16T20:30:00+00:00",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 of",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
-      "url": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
-      "source": "9to5Google",
-      "published": "2026-12-16T20:25:47+00:00",
-      "summary": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-music-ai-label.jpg?quality=82&strip=all&w=1600",
-      "category": "youtube"
-    },
-    {
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-      "source": "TechCrunch",
-      "published": "2026-12-16T20:22:00+00:00",
-      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "source": "The Verge",
-      "published": "2026-12-16T20:21:56+00:00",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 h",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "X Money expands to free accounts in the US with Apple Pay support",
-      "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
-      "source": "9to5Mac",
-      "published": "2026-12-16T20:19:34+00:00",
-      "summary": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-      "source": "9to5Google",
-      "published": "2026-12-16T20:12:00+00:00",
-      "summary": "The latest Google Home release notes ( December 16, 2026 ) are all about Gemini for Home, including a new concise response style. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/12/Gemini-for-Home-Nest-Display-1.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "source": "The Verge",
-      "published": "2026-12-16T20:06:29+00:00",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the sma",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Google Blog",
-      "published": "2026-12-16T20:00:00+00:00",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
-      "category": "ai"
     }
   ]
 }
