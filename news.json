@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-19T00:58:10.804158+00:00",
+  "updated_at": "2026-12-19T06:01:32.926636+00:00",
   "articles": [
+    {
+      "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+      "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T04:00:00+00:00",
+      "summary": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?w=1568",
+      "category": "apple"
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T02:45:00+00:00",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+      "source": "MacRumors",
+      "published": "2026-12-19T01:56:53+00:00",
+      "summary": "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports Axios . Existing Muse users will be able to opt in to Interests ",
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T01:54:37+00:00",
+      "summary": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
+      "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
+      "source": "MacRumors",
+      "published": "2026-12-19T01:15:37+00:00",
+      "summary": "Serious security flaws in the Govee app could have let a hacker access 37 million Govee devices worldwide, reports The Verge . Luckily, the hacker who found the flaws shared them with Govee instead of exploiting them. Sammy Azdoufal found the vulnerabilities i",
+      "image": "https://images.macrumors.com/article-new/2026/03/govee-chromatic-lights-1.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T01:10:18+00:00",
+      "summary": "The dire wolf story is coming apart.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
@@ -1386,60 +1440,6 @@
       "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "iOS 27.3.1 could launch soon as next iPhone update",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T17:19:06+00:00",
-      "summary": "Apple shipped iOS 27.3 to all users earlier this week , but a bug fix iOS 27.3.1 update could be on the way soon too. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
-      "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T17:10:24+00:00",
-      "summary": "Elyx for Mac is out of beta today . The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elyxr.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T17:03:13+00:00",
-      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Here’s how we help cities time traffic lights to cut emissions.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Google.org supports pediatric literacy in Georgia.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Inside our project to curb stop-and-go traffic",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
-      "source": "Google Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-li.max-600x600.format-webp.webp",
-      "category": "google"
     }
   ]
 }
