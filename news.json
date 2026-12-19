@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-19T11:52:55.042959+00:00",
+  "updated_at": "2026-12-19T16:19:45.648911+00:00",
   "articles": [
+    {
+      "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
+      "url": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
+      "source": "MacRumors",
+      "published": "2026-12-19T15:39:08+00:00",
+      "summary": "Amazon today kicked off its \"Super Saturday\" event , which marks the final Saturday for holiday shopping before Christmas arrives next week. This event is full of gift ideas across numerous categories, with discounts on TVs, chargers, headphones, video games, ",
+      "image": "https://images.macrumors.com/article-new/2026/11/hisense-tv-black-friday.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
+      "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
+      "source": "MacRumors",
+      "published": "2026-12-19T15:34:46+00:00",
+      "summary": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic ",
+      "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life c",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+      "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T14:25:00+00:00",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+      "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+      "source": "MacRumors",
+      "published": "2026-12-19T14:00:12+00:00",
+      "summary": "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the pu",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled wi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sur",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+      "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T12:59:57+00:00",
+      "summary": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "published": "2026-12-19T12:15:32+00:00",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "category": "other"
+    },
     {
       "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
       "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
@@ -689,7 +788,7 @@
       "title": "AirPods Max 2 Hits Black Friday Low: $399 Holiday Deal Returns",
       "url": "https://www.macrumors.com/2026/12/18/airpods-max-2-holiday-deal-returns/",
       "source": "MacRumors",
-      "published": "2026-12-18T14:22:03+00:00",
+      "published": "2026-12-18T14:21:52+00:00",
       "summary": "Apple's AirPods Max 2 headphones have returned to their all-time low price of $399.00 today on Amazon and Best Buy , down from $549.00. This sale is available in every color except the new (RED) option, which sits at $429.00. Note: MacRumors is an affiliate pa",
       "image": "https://images.macrumors.com/article-new/2026/11/airpods-max-2-new-cyber.jpeg",
       "category": "apple"
@@ -1339,105 +1438,6 @@
       "source": "TechCrunch",
       "published": "2026-12-17T18:29:37+00:00",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Meta opens up the voice behind Muse to other apps",
-      "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:24:51+00:00",
-      "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Claude can now clean up your dictation in almost any Mac app",
-      "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:13:58+00:00",
-      "summary": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
-      "published": "2026-12-17T18:12:25+00:00",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's setting",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source": "The Verge",
-      "published": "2026-12-17T18:12:00+00:00",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Swi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T18:09:35+00:00",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:02:15+00:00",
-      "summary": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T18:00:31+00:00",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T18:00:08+00:00",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T17:57:09+00:00",
-      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
-      "category": "other"
-    },
-    {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T17:42:57+00:00",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T17:30:00+00:00",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
       "image": "",
       "category": "other"
     }
