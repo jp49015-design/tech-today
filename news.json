@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-19T16:19:45.648911+00:00",
+  "updated_at": "2026-12-19T19:53:54.222758+00:00",
   "articles": [
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T18:00:00+00:00",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T18:00:00+00:00",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T17:55:45+00:00",
+      "summary": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T17:23:18+00:00",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Grok Build can now run Xcode on a virtual Mac",
+      "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T17:00:55+00:00",
+      "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-build-virtual-mac.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "url": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T16:30:57+00:00",
+      "summary": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicat",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/disbar.webp?w=1600",
+      "category": "apple"
+    },
     {
       "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
       "url": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
@@ -641,21 +695,21 @@
       "category": "ai"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "image": "",
-      "category": "ai"
-    },
-    {
       "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
       "url": "https://9to5google.com/2026/12/18/gemini-helium/",
       "source": "9to5Google",
       "published": "2026-12-18T16:00:00+00:00",
       "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "image": "",
       "category": "ai"
     },
     {
@@ -1386,60 +1440,6 @@
       "summary": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers. iOS 27.4 is a smaller update with limited new features. It introduc",
       "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
       "category": "apple"
-    },
-    {
-      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
-      "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:35:20+00:00",
-      "summary": "Update, December 17: The public betas are now available as well. In addition to macOS 27.4 beta 1 , Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-blue.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-      "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:34:17+00:00",
-      "summary": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
-      "url": "https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:32:47+00:00",
-      "summary": "Apple released its first developer betas this week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available too. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
-      "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T18:32:39+00:00",
-      "summary": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-public.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T18:29:37+00:00",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T18:29:37+00:00",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "image": "",
-      "category": "other"
     }
   ]
 }
