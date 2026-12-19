@@ -1,13 +1,67 @@
 {
-  "updated_at": "2026-12-19T19:53:54.222758+00:00",
+  "updated_at": "2026-12-19T22:43:41.217602+00:00",
   "articles": [
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "published": "2026-12-19T18:00:00+00:00",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "title": "Apple says its Siri team is building the ‘next generation of agents’",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T22:11:01+00:00",
+      "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.” more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "published": "2026-12-19T21:46:30+00:00",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T21:26:42+00:00",
+      "summary": "NYC passed a separate ban on December 12.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T20:55:20+00:00",
+      "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:43:28+00:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+      "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+      "source": "9to5Mac",
+      "published": "2026-12-19T20:30:00+00:00",
+      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year, Spotify Wrapped-style data recap feature",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/health-stats.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "image": "",
       "category": "other"
     },
     {
@@ -17,6 +71,15 @@
       "published": "2026-12-19T18:00:00+00:00",
       "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
       "image": "",
+      "category": "other"
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T18:00:00+00:00",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
     {
@@ -68,8 +131,8 @@
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
       "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
       "source": "MacRumors",
-      "published": "2026-12-19T15:34:46+00:00",
-      "summary": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic ",
+      "published": "2026-12-19T15:34:35+00:00",
+      "summary": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. The store opened in its current space in 2012 and still ha",
       "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
       "category": "apple"
     },
@@ -695,21 +758,21 @@
       "category": "ai"
     },
     {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
-      "source": "9to5Google",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
       "published": "2026-12-18T16:00:00+00:00",
       "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "source": "9to5Google",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
       "category": "ai"
     },
     {
@@ -1377,69 +1440,6 @@
       "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
       "category": "other"
-    },
-    {
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-17T19:15:00+00:00",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27.4: New features, release date, more",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T19:11:56+00:00",
-      "summary": "iOS 27.4 is now available for developers and public beta users . The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
-      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
-      "source": "MacRumors",
-      "published": "2026-12-17T19:06:04+00:00",
-      "summary": "Apple today added two iPhones to its list of vintage and obsolete products . The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for service. A device is added to the vintage list when it's been five years since it w",
-      "image": "https://images.macrumors.com/article-new/2023/09/iPhone-XS-Max-Black-Background.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T19:01:29+00:00",
-      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "image": "",
-      "category": "apple"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
-      "published": "2026-12-17T18:53:08+00:00",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay pri",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T18:46:25+00:00",
-      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
-      "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
-      "source": "MacRumors",
-      "published": "2026-12-17T18:38:04+00:00",
-      "summary": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers. iOS 27.4 is a smaller update with limited new features. It introduc",
-      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
-      "category": "apple"
     }
   ]
 }
