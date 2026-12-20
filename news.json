@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T06:58:30.837505+00:00",
+  "updated_at": "2026-12-20T13:09:28.535622+00:00",
   "articles": [
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "published": "2026-12-20T12:05:36+00:00",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "published": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "ai"
+    },
     {
       "title": "Apple says its Siri team is building the ‘next generation of agents’",
       "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
@@ -65,21 +83,21 @@
       "category": "other"
     },
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "published": "2026-12-19T18:00:00+00:00",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
       "source": "TechCrunch",
       "published": "2026-12-19T18:00:00+00:00",
       "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
       "image": "",
+      "category": "other"
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T18:00:00+00:00",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
     {
@@ -204,7 +222,7 @@
       "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
       "source": "9to5Mac",
       "published": "2026-12-19T12:59:57+00:00",
-      "summary": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard",
+      "summary": "Update December 20, 2026: Amazon is now offering Apple AirPods 5 with ANC and the Wireless Charging Case back at the $104 all-time low – labeled as arriving before Christmas (going in and out of stock). While shipping times are starting to slip beyond the big ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     },
@@ -1422,24 +1440,6 @@
       "summary": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T19:30:32+00:00",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T19:18:22+00:00",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-      "category": "other"
     }
   ]
 }
