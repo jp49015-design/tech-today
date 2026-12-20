@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-20T17:44:22.384034+00:00",
+  "updated_at": "2026-12-20T20:47:39.150948+00:00",
   "articles": [
+    {
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T18:34:00+00:00",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "published": "2026-12-20T18:00:00+00:00",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a pus",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+      "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+      "source": "9to5Mac",
+      "published": "2026-12-20T17:44:44+00:00",
+      "summary": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -20,15 +47,6 @@
       "category": "apple"
     },
     {
-      "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
-      "url": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
-      "source": "9to5Google",
-      "published": "2026-12-20T17:05:00+00:00",
-      "summary": "Google’s 5-year-old Nest Cam models might finally get an update, with the 2021 generation seemingly set for a hardware update according to a new leak. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/09/Google-Nest-Cam-with-Floodlight.jpg?quality=82&strip=all&w=1500",
-      "category": "google"
-    },
-    {
       "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
       "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
       "source": "TechCrunch",
@@ -36,6 +54,15 @@
       "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "image": "",
       "category": "other"
+    },
+    {
+      "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
+      "url": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-20T17:05:00+00:00",
+      "summary": "Google’s 5-year-old Nest Cam models might finally get an update, with the 2021 generation seemingly set for a hardware update according to a new leak. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/09/Google-Nest-Cam-with-Floodlight.jpg?quality=82&strip=all&w=1500",
+      "category": "google"
     },
     {
       "title": "2026 was the year Google caught up",
@@ -78,7 +105,7 @@
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "source": "Ars Technica",
       "published": "2026-12-20T12:05:36+00:00",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "category": "other"
     },
@@ -155,21 +182,21 @@
       "category": "other"
     },
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "published": "2026-12-19T18:00:00+00:00",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
       "source": "TechCrunch",
       "published": "2026-12-19T18:00:00+00:00",
       "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
       "image": "",
+      "category": "other"
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T18:00:00+00:00",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
     {
@@ -848,21 +875,21 @@
       "category": "ai"
     },
     {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
-      "source": "9to5Google",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
       "published": "2026-12-18T16:00:00+00:00",
       "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "source": "9to5Google",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
       "category": "ai"
     },
     {
@@ -1413,33 +1440,6 @@
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T20:52:29+00:00",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T20:51:14+00:00",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
-      "url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T20:46:05+00:00",
-      "summary": "MKBHD’s annual Smartphone Awards video is up, and while Apple’s first foldable didn’t win the Best Foldable award, it did take home the biggest award of the year. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
     }
   ]
 }
