@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-20T20:47:39.150948+00:00",
+  "updated_at": "2026-12-20T23:57:25.019807+00:00",
   "articles": [
+    {
+      "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+      "source": "9to5Mac",
+      "published": "2026-12-20T23:40:00+00:00",
+      "summary": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for the iPhone Duo, and today we’ll be looking at their MagSafe wa",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "url": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-20T22:21:43+00:00",
+      "summary": "In recent years, Macs had been getting more and more affordable. Cheaper starting points, more memory and storage per dollar, and the introduction of MacBook Neo. For the first time, Apple had started to become one of the best values on the market. While Apple",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "url": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+      "source": "9to5Google",
+      "published": "2026-12-20T21:55:00+00:00",
+      "summary": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:48:42+00:00",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "source": "9to5Mac",
+      "published": "2026-12-20T21:40:12+00:00",
+      "summary": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/09/siri-glow-activation-iphone-16-pro.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+      "source": "9to5Google",
+      "published": "2026-12-20T21:28:48+00:00",
+      "summary": "The latest release of Google Antigravity introduces custom UI themes, while free users now have access to Remote Agents. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-Custom-Themes.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "source": "9to5Google",
+      "published": "2026-12-20T21:10:00+00:00",
+      "summary": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+      "category": "apple"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:05:06+00:00",
+      "summary": "The House could take up the bill on Monday.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "The underrated pleasures of an internet radio",
       "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
@@ -1367,78 +1439,6 @@
       "published": "2026-12-17T21:56:23+00:00",
       "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostl",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
-      "source": "9to5Google",
-      "published": "2026-12-17T21:54:20+00:00",
-      "summary": "Google is rolling out Android 18 Beta 2 just under two weeks after the initial release. The next stable release is Android 17 QPR3, which just got Beta 6 earlier this week. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
-      "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T21:51:33+00:00",
-      "summary": "Following its teardowns of the iPhone Duo , the touchscreen MacBook Pro , and the Apple HomeView , today it was the new iPad mini (A20 Pro) ’s turn to go under iFixit’s knife. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ipadmini-teardown.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica",
-      "published": "2026-12-17T21:45:45+00:00",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "category": "ai"
-    },
-    {
-      "title": "Android 18 Beta 2 for Pixel rolling out",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
-      "source": "9to5Google",
-      "published": "2026-12-17T21:19:33+00:00",
-      "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the initial release . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/03/Android-Bot-minifig-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T21:03:48+00:00",
-      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer",
-      "url": "https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/",
-      "source": "9to5Google",
-      "published": "2026-12-17T21:02:09+00:00",
-      "summary": "Four different wireless earbuds from Nothing’s CMF brand are on sale, and they’re incredibly easy gift recommendations. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/nothing-cmf-buds-neo-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "source": "The Verge",
-      "published": "2026-12-17T21:00:00+00:00",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T20:58:38+00:00",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "image": "",
       "category": "other"
     }
   ]
