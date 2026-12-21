@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T23:57:25.019807+00:00",
+  "updated_at": "2026-12-21T04:52:00.673198+00:00",
   "articles": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published": "2026-12-21T02:03:04+00:00",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing sel",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "ai"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00+00:00",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
       "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
@@ -947,24 +965,6 @@
       "category": "ai"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
-      "source": "9to5Google",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google Blog",
@@ -980,6 +980,24 @@
       "published": "2026-12-18T16:00:00+00:00",
       "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+      "category": "ai"
+    },
+    {
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "source": "9to5Google",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "image": "",
       "category": "ai"
     },
     {
@@ -1422,24 +1440,6 @@
       "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his hands on the first smart home items in the",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "source": "The Verge",
-      "published": "2026-12-17T22:00:03+00:00",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running L",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "google"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge",
-      "published": "2026-12-17T21:56:23+00:00",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
     }
   ]
 }
