@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-21T04:52:00.673198+00:00",
+  "updated_at": "2026-12-21T12:28:39.030894+00:00",
   "articles": [
+    {
+      "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+      "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/",
+      "source": "9to5Mac",
+      "published": "2026-12-21T12:21:33+00:00",
+      "summary": "One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. You’d expect the developer of Halide to be particularly critical of these, but Ben Sandofsky’s photographic review of the device is r",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "published": "2026-12-21T12:00:51+00:00",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "source": "The Verge",
+      "published": "2026-12-21T11:53:59+00:00",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" a",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Spotify upgrades ‘local’ audio files to work on other devices, like YouTube Music",
+      "url": "https://9to5google.com/2026/12/21/spotify-local-audio-files-upgrade/",
+      "source": "9to5Google",
+      "published": "2026-12-21T11:30:00+00:00",
+      "summary": "Spotify is upgrading its ability to import audio files, letting those files sync across devices similar to YouTube Music. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/spotify-logo-3.jpg?quality=82&strip=all&w=1600",
+      "category": "youtube"
+    },
     {
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -18,6 +63,15 @@
       "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "image": "",
       "category": "other"
+    },
+    {
+      "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+      "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+      "source": "9to5Google",
+      "published": "2026-12-20T23:45:00+00:00",
+      "summary": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
     },
     {
       "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
@@ -76,10 +130,10 @@
     {
       "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
       "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
-      "source": "9to5Google",
-      "published": "2026-12-20T21:10:00+00:00",
+      "source": "9to5Mac",
+      "published": "2026-12-20T21:24:16+00:00",
       "summary": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
       "category": "apple"
     },
     {
@@ -965,6 +1019,15 @@
       "category": "ai"
     },
     {
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "source": "9to5Mac",
+      "published": "2026-12-18T16:10:54+00:00",
+      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google Blog",
@@ -980,15 +1043,6 @@
       "published": "2026-12-18T16:00:00+00:00",
       "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
-      "category": "ai"
-    },
-    {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
-      "source": "9to5Google",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&w=1600",
       "category": "ai"
     },
     {
@@ -1385,60 +1439,6 @@
       "published": "2026-12-17T22:44:08+00:00",
       "summary": "Apple today released a new update for Safari Technology Preview , the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the S",
       "image": "https://images.macrumors.com/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
-      "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T22:38:11+00:00",
-      "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
-      "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
-      "source": "MacRumors",
-      "published": "2026-12-17T22:35:28+00:00",
-      "summary": "Apple is expanding the AirPods Pro 2 and AirPods Pro 3 Hearing Test and Hearing Aid functionality to Mexico. Hearing tests can be taken by connecting the AirPods Pro 2 or ‌AirPods Pro 3‌ to an iPhone running iOS 26 or later. The AirPods Pro hearing test mirror",
-      "image": "https://images.macrumors.com/article-new/2024/10/AirPods-Hearing-Aid-Thumb-1.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
-      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
-      "source": "9to5Google",
-      "published": "2026-12-17T22:31:48+00:00",
-      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/XPS-Googlebook-On-Table-.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "published": "2026-12-17T22:16:36+00:00",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
-      "url": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T22:14:07+00:00",
-      "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
-      "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
-      "source": "9to5Mac",
-      "published": "2026-12-17T22:01:11+00:00",
-      "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his hands on the first smart home items in the",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     }
   ]
