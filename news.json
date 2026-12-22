@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-21T21:15:31.334463+00:00",
+  "updated_at": "2026-12-22T02:44:07.498961+00:00",
   "articles": [
+    {
+      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+      "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+      "source": "MacRumors",
+      "published": "2026-12-22T00:43:15+00:00",
+      "summary": "Meta today launched the Muse Network , which allows your Muse AI assistant to talk to the Muse AI assistant of another person, taking over back-and-forth planning tasks like finding out when two people are free for dinner. When you connect with someone, your M",
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse-network.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+      "source": "9to5Google",
+      "published": "2026-12-21T23:45:00+00:00",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at de",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
+      "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
+      "source": "9to5Mac",
+      "published": "2026-12-21T23:27:55+00:00",
+      "summary": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "published": "2026-12-21T23:05:26+00:00",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source": "The Verge",
+      "published": "2026-12-21T22:37:01+00:00",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications w",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "published": "2026-12-21T22:11:56+00:00",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "category": "google"
+    },
+    {
+      "title": "This hidden Safari setting is a must for anyone who uses profiles",
+      "url": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
+      "source": "9to5Mac",
+      "published": "2026-12-21T22:08:13+00:00",
+      "summary": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/safari-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:55:48+00:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:46:02+00:00",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "published": "2026-12-21T21:44:38+00:00",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "published": "2026-12-21T21:42:20+00:00",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:41:00+00:00",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:35:40+00:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T21:31:09+00:00",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "published": "2026-12-21T21:31:05+00:00",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+      "category": "other"
+    },
+    {
+      "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+      "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
+      "source": "9to5Mac",
+      "published": "2026-12-21T21:22:23+00:00",
+      "summary": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/find-my-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more",
+      "url": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/",
+      "source": "9to5Google",
+      "published": "2026-12-21T21:15:31+00:00",
+      "summary": "On top of the ongoing all-time lows on Google’s latest Fitbit Air and Fitbit Edge , the $450 price drops on Google Pixel 11 Pro XL , and the best deal yet on HP’s latest 14-inch 3K OLED Googlebook , we have a fresh batch of Android game and app deals to check ",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-292062.webp?w=1600",
+      "category": "google"
+    },
     {
       "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
       "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
@@ -42,7 +195,7 @@
       "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
       "source": "The Verge",
       "published": "2026-12-21T20:50:41+00:00",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black and white images sho",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images sho",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
@@ -794,15 +947,6 @@
       "category": "apple"
     },
     {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "source": "TechCrunch",
-      "published": "2026-12-20T17:05:00+00:00",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "image": "",
-      "category": "other"
-    },
-    {
       "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
       "url": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
       "source": "9to5Google",
@@ -810,6 +954,15 @@
       "summary": "Google’s 5-year-old Nest Cam models might finally get an update, with the 2021 generation seemingly set for a hardware update according to a new leak. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/09/Google-Nest-Cam-with-Floodlight.jpg?quality=82&strip=all&w=1500",
       "category": "google"
+    },
+    {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T17:05:00+00:00",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "image": "",
+      "category": "other"
     },
     {
       "title": "2026 was the year Google caught up",
@@ -1287,159 +1440,6 @@
       "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
       "category": "other"
-    },
-    {
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T20:48:59+00:00",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "published": "2026-12-18T20:48:26+00:00",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T20:42:33+00:00",
-      "summary": "iOS 27.3 launched this week with an all-new Apple Health experience , but it’s only available on AI-compatible iPhone models. Here’s why. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Ordered to Pay $2 in Legal Dispute",
-      "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
-      "source": "MacRumors",
-      "published": "2026-12-18T20:40:17+00:00",
-      "summary": "In 2025, Apple was ordered to pay $110 million in damages to Spanish company TOT Power Control after a jury found wireless chips in iPhones, iPads, and Apple Watches violated one of TOT's 3G patents. However, Reuters today reported that a U.S. judge reduced th",
-      "image": "https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T20:30:50+00:00",
-      "summary": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-generates-2.4-million-per-employee-but-is-only-third-in-the-ranking.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
-      "url": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
-      "source": "9to5Google",
-      "published": "2026-12-18T20:12:40+00:00",
-      "summary": "If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 201",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Nomad-Galaxy-S26-Ultra-cases-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "These last-minute Galaxy Watch deals are up to 42% off",
-      "url": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
-      "source": "9to5Google",
-      "published": "2026-12-18T19:59:57+00:00",
-      "summary": "Get a new Samsung Galaxy Watch for as low as $229 while there’s still time for shipping before Christmas. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Galaxy-Watch-9-and-Watch-Ultra-2-v2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple TV has five hit shows named TV’s best of the year",
-      "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T19:58:53+00:00",
-      "summary": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Channels cord-cutting app adds iPhone Duo support, much more",
-      "url": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T19:45:46+00:00",
-      "summary": "Channels is a powerful cord-cutting app that lets you watch, record, and organize your TV shows and movies. The Channels team recently announced several updates to the platform, including iPhone Duo optimization and more. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/channels-7-5-og.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T19:40:03+00:00",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug",
-      "url": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T19:36:00+00:00",
-      "summary": "If you’re looking to kick off your smart home in 2027, don’t start with a smart lock or a thermostat that requires a more complicated installation. Start with an easy-to-install smart plug. The Onvis S4AM is a new Matter over Thread smart plug that turns a lam",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley-1.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TechCrunch",
-      "published": "2026-12-18T19:29:10+00:00",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
-      "url": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T19:24:24+00:00",
-      "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboar",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&strip=all&w=1200",
-      "category": "ai"
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "source": "The Verge",
-      "published": "2026-12-18T19:01:12+00:00",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampir",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T18:41:54+00:00",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Friday’s Android app deals and freebies: Red Dead Redemption, Thronefall, Project Neon, more",
-      "url": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
-      "source": "9to5Google",
-      "published": "2026-12-18T18:37:08+00:00",
-      "summary": "Joining the ongoing all-time lows on Fitbit Air and Fitbit Edge and the up to $450 price drops on Google Pixel 11 Pro XL , we have now collected Friday’s best Android game and app deals. Starting off with a rare discount on Rockstar’s Red Dead Redemption, ther",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-b3a7ce.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T18:23:30+00:00",
-      "summary": "iOS 27.4 debuted this week in beta with a handful of new features , but leaker pdfu has uncovered several other changes in the works as revealed by the code. Here’s what’s coming. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
     }
   ]
 }
