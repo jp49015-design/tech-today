@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T02:44:07.498961+00:00",
+  "updated_at": "2026-12-22T09:36:25.985194+00:00",
   "articles": [
+    {
+      "title": "Arc Browser for Mac and Windows Shuts Down Today",
+      "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+      "source": "MacRumors",
+      "published": "2026-12-22T09:00:08+00:00",
+      "summary": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia. The company says it will deactivate all Arc accounts today and delete the associated personal data within 30 days. Arc Search for iPho",
+      "image": "https://images.macrumors.com/t/KFbCWGKYAs3v-cMdDfqyX2cn0KM%3D/400x0/article-new/2026/12/arc-logo-hero-2560x1440-1.jpg?lossy=",
+      "category": "apple"
+    },
+    {
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "Ars Technica",
+      "published": "2026-12-22T03:49:39+00:00",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+      "category": "other"
+    },
     {
       "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
       "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
@@ -1422,24 +1440,6 @@
       "summary": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by sig",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&w=1600",
       "category": "ai"
-    },
-    {
-      "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T21:34:12+00:00",
-      "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "source": "Ars Technica",
-      "published": "2026-12-18T21:06:44+00:00",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
-      "category": "other"
     }
   ]
 }
