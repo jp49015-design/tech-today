@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-22T22:03:04.299742+00:00",
+  "updated_at": "2026-12-23T02:10:41.290031+00:00",
   "articles": [
+    {
+      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+      "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+      "source": "9to5Mac",
+      "published": "2026-12-23T02:08:58+00:00",
+      "summary": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
+      "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
+      "source": "9to5Google",
+      "published": "2026-12-23T01:20:04+00:00",
+      "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+      "source": "9to5Mac",
+      "published": "2026-12-23T00:53:40+00:00",
+      "summary": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "source": "Ars Technica",
+      "published": "2026-12-22T23:14:44+00:00",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "source": "9to5Mac",
+      "published": "2026-12-22T23:00:00+00:00",
+      "summary": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even he",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
+      "category": "apple"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "published": "2026-12-22T22:54:35+00:00",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-ac",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+      "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/",
+      "source": "9to5Google",
+      "published": "2026-12-22T22:39:00+00:00",
+      "summary": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source": "Ars Technica",
+      "published": "2026-12-22T22:30:19+00:00",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "source": "9to5Mac",
+      "published": "2026-12-22T22:26:02+00:00",
+      "summary": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "source": "MacRumors",
+      "published": "2026-12-22T22:24:53+00:00",
+      "summary": "The redesigned Apple Health app in iOS 27.3 has a new option to order a series of blood tests for $119, with the results added to the Health app to influence Health Age. Earlier this month, I paid the fee, scheduled an appointment, and had my blood drawn to se",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
+      "category": "apple"
+    },
     {
       "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
@@ -362,21 +452,21 @@
       "category": "other"
     },
     {
-      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
-      "source": "Google Blog",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp",
-      "category": "ai"
-    },
-    {
       "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
       "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
       "source": "9to5Mac",
       "published": "2026-12-22T16:00:00+00:00",
       "summary": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you can turn a conversation into a new project without giving th",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "source": "Google Blog",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp",
       "category": "ai"
     },
     {
@@ -1219,10 +1309,10 @@
     {
       "title": "Google releases Antigravity app on Android and iPhone",
       "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-      "source": "9to5Mac",
-      "published": "2026-12-21T16:53:06+00:00",
+      "source": "9to5Google",
+      "published": "2026-12-21T16:52:53+00:00",
       "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     },
     {
@@ -1350,96 +1440,6 @@
       "summary": "Apple plans to use a thin sheet of glass for the back of the standard iPhone 18 to reduce manufacturing costs, according to the Chinese leaker known as \" Fixed Focus Digital .\" Image via Vadim Yuryev on X In a post on Weibo over the weekend, the leaker said th",
       "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
       "category": "apple"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge",
-      "published": "2026-12-21T15:00:00+00:00",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T14:56:40+00:00",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T14:52:36+00:00",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "source": "Ars Technica",
-      "published": "2026-12-21T14:41:07+00:00",
-      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "30 Years Ago: Apple Acquires NeXT and Brings Back Steve Jobs",
-      "url": "https://www.macrumors.com/2026/12/21/30-years-ago-apple-brings-back-steve-jobs/",
-      "source": "MacRumors",
-      "published": "2026-12-21T14:36:39+00:00",
-      "summary": "Yesterday marked the 30th anniversary of Apple announcing it had agreed to acquire NeXT for $400 million. The stunning move brought Steve Jobs back to Apple more than a decade after he left the company following a power struggle, and the Unix-based NeXTSTEP op",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-NeXT-Logos.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "published": "2026-12-21T14:34:10+00:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
-      "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
-      "source": "9to5Mac",
-      "published": "2026-12-21T14:30:13+00:00",
-      "summary": "Apple Photos last got a big redesign in iOS 18, and it proved controversial. Now leaker pdfu has found evidence in iOS 27 code of another big design change in the works for the Photos app. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Amazon shopping comes to Apple’s iMessage",
-      "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
-      "source": "9to5Mac",
-      "published": "2026-12-21T14:29:21+00:00",
-      "summary": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-instinct-imessage-iphone.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How to use Claude to check for redundant Mac apps and login items",
-      "url": "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/",
-      "source": "9to5Mac",
-      "published": "2026-12-21T14:22:52+00:00",
-      "summary": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some whose names I didn’t even recognize. In a triumph of optimis",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/How-to-use-Claude-to-check-for-redundant-Mac-apps-and-login-items.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
     }
   ]
 }
