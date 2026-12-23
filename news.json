@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-23T02:10:41.290031+00:00",
+  "updated_at": "2026-12-23T08:47:31.004175+00:00",
   "articles": [
+    {
+      "title": "This free Mac app lets you fling snow off your Dock and windows",
+      "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+      "source": "9to5Mac",
+      "published": "2026-12-23T03:34:27+00:00",
+      "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
+      "category": "apple"
+    },
     {
       "title": "OLED iPad Air could be just a few months away, here’s what to expect",
       "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
@@ -9,6 +18,15 @@
       "summary": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
+    },
+    {
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "source": "Google Blog",
+      "published": "2026-12-23T02:00:00+00:00",
+      "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Creativity_EOY_Blog_Hero_Social.max-600x600.format-webp.webp",
+      "category": "google"
     },
     {
       "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
@@ -443,15 +461,6 @@
       "category": "apple"
     },
     {
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscr",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
       "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
       "source": "9to5Mac",
@@ -459,6 +468,15 @@
       "summary": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you can turn a conversation into a new project without giving th",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600",
       "category": "ai"
+    },
+    {
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
@@ -1421,24 +1439,6 @@
       "published": "2026-12-21T15:20:41+00:00",
       "summary": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages . Here are two recent upgrades for Messages that the app really needed. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "source": "Ars Technica",
-      "published": "2026-12-21T15:19:10+00:00",
-      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "iPhone 18 Rumored to Drop Sculpted Glass Back to Cut Costs",
-      "url": "https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/",
-      "source": "MacRumors",
-      "published": "2026-12-21T15:15:42+00:00",
-      "summary": "Apple plans to use a thin sheet of glass for the back of the standard iPhone 18 to reduce manufacturing costs, according to the Chinese leaker known as \" Fixed Focus Digital .\" Image via Vadim Yuryev on X In a post on Weibo over the weekend, the leaker said th",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
       "category": "apple"
     }
   ]
