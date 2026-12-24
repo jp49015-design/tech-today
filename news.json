@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-23T21:14:37.451351+00:00",
+  "updated_at": "2026-12-24T01:31:49.390824+00:00",
   "articles": [
+    {
+      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+      "url": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/",
+      "source": "MacRumors",
+      "published": "2026-12-24T00:10:57+00:00",
+      "summary": "Apple is offering free two-hour delivery on eligible, in-stock products for those who want to do some last-minute gift shopping. The two-hour delivery upgrade is available through noon local time on December 24 in most metro areas of the U.S. and Canada. Two-h",
+      "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
+      "url": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/",
+      "source": "MacRumors",
+      "published": "2026-12-23T23:34:11+00:00",
+      "summary": "At the beginning of 2026, it was possible to get an Apple TV 4K for $129. After a June price increase and a refresh in November, the ‌Apple TV‌ sells for $299. If you have an older ‌Apple TV‌, is upgrading worth the premium? Subscribe to the MacRumors YouTube ",
+      "image": "",
+      "category": "apple"
+    },
+    {
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T23:10:59+00:00",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "category": "other"
+    },
+    {
+      "title": "New Apple Account Rules for California Teens Start January 1",
+      "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+      "source": "MacRumors",
+      "published": "2026-12-23T23:10:58+00:00",
+      "summary": "Starting on January 1, 2027, California users under 18 years old who are creating a new Apple Account will need to have their age confirmed by a parent or guardian. Apple detailed the upcoming change in an update to its developer website on age assurance frame",
+      "image": "https://images.macrumors.com/article-new/2026/05/Apple-Developer-Feature-Redux.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "source": "9to5Mac",
+      "published": "2026-12-23T22:26:32+00:00",
+      "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "The Verge",
+      "published": "2026-12-23T21:40:44+00:00",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+      "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-23T21:18:04+00:00",
+      "summary": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status. Here’s every Emmy, Grammy, Oscar, and Tony the platform to",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "Apple details age assurance requirements for California, Alabama rollout paused",
       "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
@@ -15,7 +87,7 @@
       "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
       "source": "The Verge",
       "published": "2026-12-23T21:09:22+00:00",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is ",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybe",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     },
@@ -114,7 +186,7 @@
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "published": "2026-12-23T18:51:10+00:00",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "image": "",
       "category": "other"
     },
@@ -132,7 +204,7 @@
       "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
       "source": "MacRumors",
       "published": "2026-12-23T18:46:02+00:00",
-      "summary": "AI wearable devices haven't been popular with consumers so far, and two early options, the Rabbit R1 and the Humane Ai Pin , have been discontinued. A third early entrant into the AI wearable market is hoping to survive with a major price increase. Friend star",
+      "summary": "AI wearable devices haven't been popular with consumers so far, and early options like the Humane Ai Pin , have been discontinued. Another early entrant into the AI wearable market is hoping to survive with a major price increase. Friend started selling an AI ",
       "image": "https://images.macrumors.com/article-new/2024/07/friend-ai-necklace.jpg",
       "category": "apple"
     },
@@ -157,10 +229,10 @@
     {
       "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
       "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T18:09:26+00:00",
+      "source": "9to5Google",
+      "published": "2026-12-23T18:08:15+00:00",
       "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
       "category": "youtube"
     },
     {
@@ -1367,78 +1439,6 @@
       "published": "2026-12-22T12:59:00+00:00",
       "summary": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes. However, the launch of AirPods 5 bucked the trend and are one ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-better-than-ever.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Pay Adds Installment Plans in the UAE",
-      "url": "https://www.macrumors.com/2026/12/22/apple-pay-adds-installment-plans-in-the-uae/",
-      "source": "MacRumors",
-      "published": "2026-12-22T12:51:38+00:00",
-      "summary": "Apple today announced that Wio Bank is the first card issuer in the United Arab Emirates to offer installment plans via Apple Pay . Eligible Wio Personal credit cardholders can select \"Pay Later\" at checkout to split a purchase into monthly payments. The optio",
-      "image": "https://images.macrumors.com/article-new/2023/11/apple-pay-feature-dynamic-island.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T12:44:16+00:00",
-      "summary": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit wit",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?w=1376",
-      "category": "apple"
-    },
-    {
-      "title": "The danger in Surprise",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "source": "The Verge",
-      "published": "2026-12-22T12:30:00+00:00",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the new",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple Tests Reversing the Order of Photos in Your Library",
-      "url": "https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/",
-      "source": "MacRumors",
-      "published": "2026-12-22T12:18:04+00:00",
-      "summary": "Apple is testing a change to the Photos app that would move your most recent photos and videos from the bottom of your photo library to the top. In a video posted to X , code researcher \"pdfu\" demonstrated the redesigned Library tab. The layout is apparently c",
-      "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T12:15:11+00:00",
-      "summary": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this … more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Google finally says the quiet part out loud",
-      "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
-      "source": "9to5Google",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "Good morning. Today I’m feeling nostalgic about NASA’s Mars Odyssey orbiter , watching Apple TV’s new Justin Timberlake documentary , and listening to all the great albums I missed in 2026 . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Circle-to-Search.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The smart home in 2026 was all talk",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "source": "The Verge",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an A",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
-      "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T11:57:17+00:00",
-      "summary": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom. That security and privacy failure is set to cost the",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Massive-ATT-data-breach-to-cost-carrier-371M.webp?w=1500",
       "category": "apple"
     }
   ]
