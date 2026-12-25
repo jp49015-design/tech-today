@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-24T20:38:14.950044+00:00",
+  "updated_at": "2026-12-25T00:45:09.614069+00:00",
   "articles": [
+    {
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "source": "9to5Google",
+      "published": "2026-12-25T00:28:54+00:00",
+      "summary": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "image": "",
+      "category": "ai"
+    },
+    {
+      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+      "source": "9to5Mac",
+      "published": "2026-12-24T21:52:13+00:00",
+      "summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your sm",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+      "source": "9to5Mac",
+      "published": "2026-12-24T21:04:38+00:00",
+      "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
+      "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/",
+      "source": "MacRumors",
+      "published": "2026-12-24T21:00:12+00:00",
+      "summary": "If you're still looking for a Christmas gift, you can buy someone an iPhone or iPad app today and schedule it to arrive by email tomorrow. You'll find Apple's gifting option in the App Store 's share sheet. It works with eligible paid apps and games. On your i",
+      "image": "https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+      "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
+      "source": "9to5Mac",
+      "published": "2026-12-24T20:41:10+00:00",
+      "summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "How to Add Medical Records and Lab Results to Apple Health",
       "url": "https://www.macrumors.com/how-to/apple-health-medical-records/",
@@ -182,11 +236,11 @@
       "category": "apple"
     },
     {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "source": "TechCrunch",
       "published": "2026-12-24T13:45:26+00:00",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "image": "",
       "category": "other"
     },
@@ -510,7 +564,7 @@
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "source": "TechCrunch",
       "published": "2026-12-23T19:27:01+00:00",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "image": "",
       "category": "other"
     },
@@ -598,10 +652,10 @@
     {
       "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
       "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T18:09:26+00:00",
+      "source": "9to5Google",
+      "published": "2026-12-23T18:08:15+00:00",
       "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
       "category": "youtube"
     },
     {
@@ -1386,60 +1440,6 @@
       "summary": "Apple today seeded an updated first betas of upcoming iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, watchOS 27.4, visionOS 27.4, tvOS 27.4, and HomePod Software 27.4 updates to developers for testing purposes. The revised betas come a week after the first bet",
       "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
       "category": "apple"
-    },
-    {
-      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T18:44:17+00:00",
-      "summary": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone Air 2 is coming, here’s everything we know so far",
-      "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T18:29:00+00:00",
-      "summary": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including features, release date, and more. 9to5Mac is supported by Sony : The Sony ULT FIE",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Grok Bot comes to iMessage with support for group chats",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T18:19:54+00:00",
-      "summary": "Grok Bot now works with iMessage. You can text your bot directly in Apple’s Messages app or add it to a group chat with friends. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "source": "The Verge",
-      "published": "2026-12-22T17:49:44+00:00",
-      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "TechCrunch",
-      "published": "2026-12-22T17:21:13+00:00",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source": "Ars Technica",
-      "published": "2026-12-22T17:20:26+00:00",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-      "category": "other"
     }
   ]
 }
