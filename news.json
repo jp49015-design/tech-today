@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-26T00:01:43.536984+00:00",
+  "updated_at": "2026-12-26T05:39:48.913865+00:00",
   "articles": [
+    {
+      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+      "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
+      "source": "MacRumors",
+      "published": "2026-12-26T03:22:10+00:00",
+      "summary": "If you were gifted an Apple product that you don't need, you can send it back for a gift card without asking the giver to return it. Apple has a dedicated Gift Returns page in the U.S. where you can enter a serial number or an order number and UPC from the box",
+      "image": "https://images.macrumors.com/article-new/2026/11/product-red-homepod-mini-2.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "What the App Store reveals about how people spent Christmas Day",
+      "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-26T03:14:29+00:00",
+      "summary": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days require downloading an app just to get started. This year, the Ap",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "A look back at the European unicorns of 2026",
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -805,10 +823,10 @@
     {
       "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
       "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T18:09:26+00:00",
+      "source": "9to5Google",
+      "published": "2026-12-23T18:08:15+00:00",
       "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
       "category": "youtube"
     },
     {
@@ -1422,24 +1440,6 @@
       "summary": "Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after HomePod software 27.3 brought Siri AI to HomePod mini 2. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "published": "2026-12-22T21:13:30+00:00",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "source": "Ars Technica",
-      "published": "2026-12-22T20:54:28+00:00",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
-      "category": "other"
     }
   ]
 }
