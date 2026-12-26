@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-26T17:28:23.963874+00:00",
+  "updated_at": "2026-12-26T21:02:41.693548+00:00",
   "articles": [
+    {
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T20:56:38+00:00",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "source": "9to5Mac",
+      "published": "2026-12-26T18:53:27+00:00",
+      "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the compl",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "You should 100% change these Android settings right now [Video]",
       "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
@@ -1413,33 +1440,6 @@
       "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&strip=all&w=1600",
       "category": "google"
-    },
-    {
-      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
-      "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T00:53:40+00:00",
-      "summary": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "source": "Ars Technica",
-      "published": "2026-12-22T23:14:44+00:00",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Anyone can buy your home address right now – here’s how to fix that",
-      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T23:00:00+00:00",
-      "summary": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even he",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
-      "category": "apple"
     }
   ]
 }
