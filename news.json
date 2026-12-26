@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T05:39:48.913865+00:00",
+  "updated_at": "2026-12-26T11:56:32.926015+00:00",
   "articles": [
+    {
+      "title": "How to Collect Christmas Photos From iPhone and Android Users",
+      "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/",
+      "source": "MacRumors",
+      "published": "2026-12-26T09:00:13+00:00",
+      "summary": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album. Apple expanded Shared Albums this year to let Android users upload photos at full resolution through a web browser. They don",
+      "image": "https://images.macrumors.com/article-new/2026/12/icloud-shared-photos-albums.jpeg",
+      "category": "apple"
+    },
     {
       "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
       "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
@@ -1430,15 +1439,6 @@
       "published": "2026-12-22T21:39:27+00:00",
       "summary": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-news-app-icon.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-      "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-      "source": "9to5Mac",
-      "published": "2026-12-22T21:21:35+00:00",
-      "summary": "Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after HomePod software 27.3 brought Siri AI to HomePod mini 2. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     }
   ]
