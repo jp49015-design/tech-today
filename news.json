@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-27T00:36:37.680460+00:00",
+  "updated_at": "2026-12-27T06:32:05.878899+00:00",
   "articles": [
+    {
+      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+      "source": "9to5Mac",
+      "published": "2026-12-27T04:47:59+00:00",
+      "summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "source": "9to5Mac",
+      "published": "2026-12-27T02:12:34+00:00",
+      "summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, an",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+      "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-27T02:05:00+00:00",
+      "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
+      "category": "apple"
+    },
     {
       "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
       "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
@@ -976,10 +1003,10 @@
     {
       "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
       "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T18:09:26+00:00",
+      "source": "9to5Google",
+      "published": "2026-12-23T18:08:15+00:00",
       "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
       "category": "youtube"
     },
     {
@@ -1412,33 +1439,6 @@
       "published": "2026-12-23T12:00:55+00:00",
       "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T12:00:48+00:00",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge",
-      "published": "2026-12-23T12:00:00+00:00",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it re",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge",
-      "published": "2026-12-23T10:39:56+00:00",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
     }
   ]
