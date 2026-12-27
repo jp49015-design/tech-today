@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-27T06:32:05.878899+00:00",
+  "updated_at": "2026-12-27T13:53:37.095873+00:00",
   "articles": [
+    {
+      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "source": "9to5Google",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+      "source": "MacRumors",
+      "published": "2026-12-27T09:00:12+00:00",
+      "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music. Digg co-founder Kevin Rose shared the details on the \"Diggnation\" podcast. He said the two b",
+      "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
+      "category": "apple"
+    },
     {
       "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
       "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
@@ -1412,33 +1439,6 @@
       "published": "2026-12-23T12:30:00+00:00",
       "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumer",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
-      "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T12:23:16+00:00",
-      "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators. The federal agency says that the hugely popular children’s g",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/FTC-sues-Roblox-for-devastating-consequences-of-failing-to-protect-children.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Reportedly Rejects BOE's Plan to Split iPad Air OLED Production",
-      "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
-      "source": "MacRumors",
-      "published": "2026-12-23T12:18:39+00:00",
-      "summary": "Apple has rejected BOE's proposal to split production of OLED displays for the next 11-inch iPad Air between two factories in China, according to ZDNet Korea . The report says Apple still plans to launch new 11- and 13-inch ‌iPad Air‌ models with ‌OLED‌ displa",
-      "image": "https://images.macrumors.com/article-new/2024/09/ipad-air-gradient.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T12:00:55+00:00",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
       "category": "other"
     }
   ]
