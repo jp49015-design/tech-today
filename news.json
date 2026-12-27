@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-27T18:40:50.713494+00:00",
+  "updated_at": "2026-12-27T22:40:04.664934+00:00",
   "articles": [
+    {
+      "title": "These are the first things I do when setting up a new Mac",
+      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+      "source": "9to5Mac",
+      "published": "2026-12-27T22:31:57+00:00",
+      "summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From System Settings tweaks to trackpad gestures and keyboard shortcut",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Gmail to Lose Two Features in January",
+      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
+      "source": "MacRumors",
+      "published": "2026-12-27T22:00:12+00:00",
+      "summary": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers. The first is \"Check mail from other accounts,\" which automatically imports messages from another email account into Gmail ",
+      "image": "https://images.macrumors.com/article-new/2026/12/gmail.png",
+      "category": "apple"
+    },
+    {
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:00:00+00:00",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+      "source": "MacRumors",
+      "published": "2026-12-27T21:24:10+00:00",
+      "summary": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Focus Digital .\" The leaker provided the information in a new post on Weibo . In th",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+      "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+      "source": "9to5Mac",
+      "published": "2026-12-27T21:11:54+00:00",
+      "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are som",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Elizabeth Holmes has a new legal team",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T20:46:37+00:00",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+      "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
+      "source": "MacRumors",
+      "published": "2026-12-27T20:45:25+00:00",
+      "summary": "Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each \"blind box\" containing one of six designs at random. For its annual New Year sale , Apple has partnered with accessory manufacturer Native Union on a zippered case shaped li",
+      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "image": "",
+      "category": "ai"
+    },
     {
       "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
       "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
@@ -95,7 +176,7 @@
       "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
       "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
       "source": "MacRumors",
-      "published": "2026-12-27T09:00:12+00:00",
+      "published": "2026-12-27T09:00:00+00:00",
       "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music. Digg co-founder Kevin Rose shared the details on the \"Diggnation\" podcast. He said the two b",
       "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
       "category": "apple"
@@ -1359,87 +1440,6 @@
       "summary": "Nothing is preparing more new smartphones going into 2027, with the Nothing Phone (4c) now leaking with a unique design that ditches the transparent look iconic to the company’s products. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-phone-4c-1.webp?w=1600",
       "category": "google"
-    },
-    {
-      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-      "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T15:19:47+00:00",
-      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specifi",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 20 Pro: Three new features coming next year",
-      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T15:19:29+00:00",
-      "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-23T15:15:42+00:00",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returne",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-23T15:15:42+00:00",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returne",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge",
-      "published": "2026-12-23T15:13:22+00:00",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude f",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "source": "The Verge",
-      "published": "2026-12-23T15:00:00+00:00",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T14:41:35+00:00",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
-      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
-      "source": "MacRumors",
-      "published": "2026-12-23T14:31:34+00:00",
-      "summary": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo , according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , Fixed Focus Digital said the rear camera plateau on an ‌iPhone Duo‌ 2 prototype resemble",
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "source": "TechCrunch",
-      "published": "2026-12-23T14:24:32+00:00",
-      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "image": "",
-      "category": "other"
     }
   ]
 }
