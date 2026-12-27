@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-26T21:02:41.693548+00:00",
+  "updated_at": "2026-12-27T00:36:37.680460+00:00",
   "articles": [
+    {
+      "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+      "source": "9to5Google",
+      "published": "2026-12-26T22:52:00+00:00",
+      "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "source": "9to5Mac",
+      "published": "2026-12-26T21:45:50+00:00",
+      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If yo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "image": "",
+      "category": "other"
+    },
     {
       "title": "It’s a tough time for influencers",
       "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
@@ -9,6 +36,15 @@
       "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
       "image": "",
       "category": "other"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "source": "9to5Mac",
+      "published": "2026-12-26T20:30:00+00:00",
+      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser e",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
+      "category": "apple"
     },
     {
       "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
@@ -940,10 +976,10 @@
     {
       "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
       "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Google",
-      "published": "2026-12-23T18:08:15+00:00",
+      "source": "9to5Mac",
+      "published": "2026-12-23T18:09:26+00:00",
       "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&strip=all&w=1600",
       "category": "youtube"
     },
     {
@@ -1404,42 +1440,6 @@
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, ",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
-    },
-    {
-      "title": "This free Mac app lets you fling snow off your Dock and windows",
-      "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T03:34:27+00:00",
-      "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
-      "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T02:08:58+00:00",
-      "summary": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes . Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
-      "source": "Google Blog",
-      "published": "2026-12-23T02:00:00+00:00",
-      "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Creativity_EOY_Blog_Hero_Social.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
-      "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
-      "source": "9to5Google",
-      "published": "2026-12-23T01:20:04+00:00",
-      "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-now-playing-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
     }
   ]
 }
