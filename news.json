@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-28T02:23:50.467594+00:00",
+  "updated_at": "2026-12-28T10:05:45.469981+00:00",
   "articles": [
+    {
+      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
+      "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
+      "source": "MacRumors",
+      "published": "2026-12-28T09:00:09+00:00",
+      "summary": "New Year's Day is still four days away, but on an iPhone using the default U.S. calendar settings, the first week of 2027 began yesterday. To check, open Settings, tap Apps, select Calendar, and enable \" Week Numbers .\" Open the Calendar app in month view and ",
+      "image": "https://images.macrumors.com/article-new/2022/01/General-Calendar-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+      "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+      "source": "9to5Mac",
+      "published": "2026-12-28T02:39:52+00:00",
+      "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer. Now, ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+      "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+      "source": "9to5Mac",
+      "published": "2026-12-28T02:25:44+00:00",
+      "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
       "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
@@ -50,7 +77,7 @@
       "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
       "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
       "source": "MacRumors",
-      "published": "2026-12-27T21:24:10+00:00",
+      "published": "2026-12-27T21:24:00+00:00",
       "summary": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Focus Digital .\" The leaker provided the information in a new post on Weibo . In th",
       "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
       "category": "apple"
@@ -146,15 +173,6 @@
       "category": "other"
     },
     {
-      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
-      "source": "9to5Google",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but the",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-16.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "The Verge",
@@ -164,12 +182,12 @@
       "category": "other"
     },
     {
-      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
       "source": "9to5Google",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
+      "published": "2026-12-27T14:00:00+00:00",
+      "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but the",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-16.jpg?quality=82&strip=all&w=1600",
       "category": "google"
     },
     {
@@ -180,6 +198,15 @@
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
+    },
+    {
+      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "source": "9to5Google",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
     },
     {
       "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
@@ -1413,33 +1440,6 @@
       "summary": "Amazon this week introduced a new all-time low price on the 14-inch MacBook Pro with PROLED XDR, available for $2,729.00 in Silver, down from $2,899.00. This is the entry-level 14-inch model with 24GB RAM and 1TB SSD. Note: MacRumors is an affiliate partner wi",
       "image": "https://images.macrumors.com/article-new/2026/11/macbook-proled-candy.jpeg",
       "category": "apple"
-    },
-    {
-      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-      "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T15:38:28+00:00",
-      "summary": "I’ve said before that the true test of a technology’s value is to live without it for a while. My iPhone Duo isn’t going back to Apple for another couple of weeks, but I decided this was the point at which to test my return to the iPhone 18 Pro . I said last t",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Setting-the-iPhone-Duo-aside-to-see-how-much-I-miss-it.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T15:34:47+00:00",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-      "category": "other"
-    },
-    {
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T15:30:14+00:00",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-      "category": "other"
     }
   ]
 }
