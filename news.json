@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T22:40:04.664934+00:00",
+  "updated_at": "2026-12-28T02:23:50.467594+00:00",
   "articles": [
+    {
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+      "source": "MacRumors",
+      "published": "2026-12-27T22:40:13+00:00",
+      "summary": "The Chinese leaker known as \" Fixed Focus Digital \" is increasingly confident that the second-generation iPhone Duo will feature a rear camera module similar to that of the iPhone 18 Pro . \"The ‌iPhone Duo‌ 2's camera module is expected to follow that of the ‌",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
+      "category": "apple"
+    },
     {
       "title": "These are the first things I do when setting up a new Mac",
       "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
@@ -137,15 +146,6 @@
       "category": "other"
     },
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music pl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "category": "other"
-    },
-    {
       "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
       "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
       "source": "9to5Google",
@@ -155,12 +155,12 @@
       "category": "google"
     },
     {
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "The Verge",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-27T14:00:00+00:00",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music pl",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
       "category": "other"
     },
     {
@@ -171,6 +171,15 @@
       "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
@@ -1431,15 +1440,6 @@
       "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
       "category": "other"
-    },
-    {
-      "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
-      "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
-      "source": "9to5Google",
-      "published": "2026-12-23T15:30:00+00:00",
-      "summary": "Nothing is preparing more new smartphones going into 2027, with the Nothing Phone (4c) now leaking with a unique design that ditches the transparent look iconic to the company’s products. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-phone-4c-1.webp?w=1600",
-      "category": "google"
     }
   ]
 }
