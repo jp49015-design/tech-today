@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-29T03:16:43.648107+00:00",
+  "updated_at": "2026-12-29T11:19:44.158424+00:00",
   "articles": [
+    {
+      "title": "iPhone 18e Rumored to Feature Camera Control",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
+      "source": "MacRumors",
+      "published": "2026-12-29T11:11:02+00:00",
+      "summary": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \" Digital Chat Station .\" In a new post on Weibo , the leaker said that the iPhone 18e will have a redesigned enclosu",
+      "image": "https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T11:00:00+00:00",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect App",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "What’s new in Android’s December 2026 Google System Updates",
       "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
@@ -1421,24 +1439,6 @@
       "published": "2026-12-24T12:00:00+00:00",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-      "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
-      "source": "MacRumors",
-      "published": "2026-12-24T11:34:10+00:00",
-      "summary": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool, and the Codex IDE extension on Intel-based Macs on January 15, 2027. OpenAI says it will not disable existing installations, but it will no longer guarantee compatibility or bug ",
-      "image": "https://images.macrumors.com/article-new/2026/03/ChatGPT-Feature.jpg",
-      "category": "ai"
-    },
-    {
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "source": "The Verge",
-      "published": "2026-12-24T11:27:03+00:00",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 d",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975",
       "category": "other"
     }
   ]
