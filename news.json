@@ -1,11 +1,344 @@
 {
-  "updated_at": "2026-12-29T11:19:44.158424+00:00",
+  "updated_at": "2026-12-29T18:57:12.906212+00:00",
   "articles": [
+    {
+      "title": "Apple TV’s latest canceled shows make sense, except for one",
+      "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T18:39:50+00:00",
+      "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/apple-tv-logo.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "published": "2026-12-29T18:10:01+00:00",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
+      "url": "https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12/",
+      "source": "MacRumors",
+      "published": "2026-12-29T17:20:00+00:00",
+      "summary": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-gold-glitter.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Working on Better Under-Display Camera for iPhone",
+      "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
+      "source": "MacRumors",
+      "published": "2026-12-29T17:11:15+00:00",
+      "summary": "Apple is targeting 2028 or 2029 for its second-generation under-display camera for the iPhone, according to the Korean leaker known as \"yeux1122.\" In a new post on Naver citing sources in Apple's supply chain, the leaker said Apple is developing new components",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-inner-under-display-camera.png",
+      "category": "apple"
+    },
+    {
+      "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
+      "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T17:03:22+00:00",
+      "summary": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best battery-health practices. Because of this, I notice my iPhone gets warm to the touch from t",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-2.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+      "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
+      "source": "9to5Google",
+      "published": "2026-12-29T16:55:00+00:00",
+      "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-fitbit-air-review-4.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge",
+      "published": "2026-12-29T16:30:00+00:00",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-29T16:30:00+00:00",
+      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-ultra-onl-2.webp?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "New Home Screen changes in the works for iPhone, per leak",
+      "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T16:27:09+00:00",
+      "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:17:00+00:00",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
+      "url": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
+      "source": "9to5Google",
+      "published": "2026-12-29T16:16:07+00:00",
+      "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Baseus-magsafe-5000mah-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:05:00+00:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
+      "published": "2026-12-29T16:04:50+00:00",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glim",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "source": "9to5Google",
+      "published": "2026-12-29T15:57:12+00:00",
+      "summary": "Google announced today that a “cyber intrusion” last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/google-logo-4.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T15:52:03+00:00",
+      "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T15:45:00+00:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "iOS 27 has five new iPhone features I’ve been really loving",
+      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T15:05:42+00:00",
+      "summary": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-black-ios-27-official-apple.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google Blog",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google Blog",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "category": "google"
+    },
+    {
+      "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
+      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
+      "source": "MacRumors",
+      "published": "2026-12-29T14:40:34+00:00",
+      "summary": "Apple has initially approved Samsung Display's next-generation OLED material set, M17, for the 20th-anniversary iPhone, according to Korean outlet The Elec . Final approval of the finished panels is reportedly expected around May or June, ahead of the device's",
+      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Three new iPhones will launch early next year, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T14:10:09+00:00",
+      "summary": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-front-dynamic-island.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the peo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Google Blog",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published": "2026-12-29T13:57:14+00:00",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including V",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
+      "source": "MacRumors",
+      "published": "2026-12-29T13:55:22+00:00",
+      "summary": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research . LG Display will join Samsung as a main panel supplier for the next version of Apple's ultra-thin ",
+      "image": "https://images.macrumors.com/article-new/2026/09/iphone-air-2.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "The Galaxy Z Fold 8 returns to Black Friday pricing with this New Year’s deal",
+      "url": "https://9to5google.com/2026/12/29/the-galaxy-z-fold-8-returns-to-black-friday-pricing-with-this-new-years-deal/",
+      "source": "9to5Google",
+      "published": "2026-12-29T13:07:22+00:00",
+      "summary": "What better way to ring in the New Year than with a fantastic new phone? more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-fully-open-rear.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "published": "2026-12-29T13:00:18+00:00",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+      "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
+      "source": "MacRumors",
+      "published": "2026-12-29T12:05:29+00:00",
+      "summary": "Schneider Electric now lists January 15, 2027 as the U.S. launch date for its Power over Ethernet (PoE) wall mount for Apple's HomeView. Developed in collaboration with Apple, the mount uses a single Ethernet cable to provide both 20W of power and a wired netw",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png",
+      "category": "apple"
+    },
+    {
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "source": "Ars Technica",
+      "published": "2026-12-29T12:00:15+00:00",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "published": "2026-12-29T12:00:00+00:00",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, peo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+      "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+      "source": "MacRumors",
+      "published": "2026-12-29T11:47:25+00:00",
+      "summary": "Apple and Epic Games have until tomorrow to submit 50 internal Apple documents to a federal judge amid allegations that the company withheld evidence about the App Store . According to a court order on December 23, a U.S. magistrate judge will privately examin",
+      "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncove",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
     {
       "title": "iPhone 18e Rumored to Feature Camera Control",
       "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
       "source": "MacRumors",
-      "published": "2026-12-29T11:11:02+00:00",
+      "published": "2026-12-29T11:10:53+00:00",
       "summary": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \" Digital Chat Station .\" In a new post on Weibo , the leaker said that the iPhone 18e will have a redesigned enclosu",
       "image": "https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg",
       "category": "apple"
@@ -86,7 +419,7 @@
       "title": "How to Return an Apple Christmas Gift Without a Receipt",
       "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
       "source": "MacRumors",
-      "published": "2026-12-28T21:00:12+00:00",
+      "published": "2026-12-28T21:00:00+00:00",
       "summary": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the ",
       "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
       "category": "apple"
@@ -398,15 +731,6 @@
       "category": "google"
     },
     {
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "url": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/",
-      "source": "MacRumors",
-      "published": "2026-12-28T14:38:01+00:00",
-      "summary": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-gold-glitter.jpeg",
-      "category": "apple"
-    },
-    {
       "title": "Energy storage had a big 2026. Its future looks even brighter.",
       "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
       "source": "TechCrunch",
@@ -425,15 +749,6 @@
       "category": "other"
     },
     {
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "source": "The Verge",
-      "published": "2026-12-28T14:00:00+00:00",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, mo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
       "url": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
       "source": "9to5Google",
@@ -441,6 +756,15 @@
       "summary": "Wyze has another new bodyweight scale launching, this time the “Muscle Scale” which is tailored to GLP-1 users with the goal of helping to prevent muscle loss. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/wyze-muscle-scale-2.png?w=1500",
       "category": "google"
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
+      "published": "2026-12-28T14:00:00+00:00",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, mo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
@@ -677,15 +1001,6 @@
       "category": "other"
     },
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music pl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "category": "other"
-    },
-    {
       "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
       "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
       "source": "9to5Google",
@@ -695,12 +1010,12 @@
       "category": "google"
     },
     {
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "The Verge",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-27T14:00:00+00:00",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music pl",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
       "category": "other"
     },
     {
@@ -711,6 +1026,15 @@
       "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
@@ -1116,330 +1440,6 @@
       "summary": "If you're still looking for a Christmas gift, you can buy someone an iPhone or iPad app today and schedule it to arrive by email tomorrow. You'll find Apple's gifting option in the App Store 's share sheet. It works with eligible paid apps and games. On your i",
       "image": "https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg",
       "category": "apple"
-    },
-    {
-      "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
-      "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T20:41:10+00:00",
-      "summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How to Add Medical Records and Lab Results to Apple Health",
-      "url": "https://www.macrumors.com/how-to/apple-health-medical-records/",
-      "source": "MacRumors",
-      "published": "2026-12-24T20:04:11+00:00",
-      "summary": "When I shared my experience with Apple's in-app lab test option, comments from MacRumors readers made me realize not everyone is aware of some of the options to import data into the Health app. The design of the Health app also changed with iOS 27.3 , and opti",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T19:29:29+00:00",
-      "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-      "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
-      "source": "MacRumors",
-      "published": "2026-12-24T19:27:39+00:00",
-      "summary": "Apple is canceling or choosing not to renew eight Apple TV shows, according to Deadline . Brothers - Matthew McConaughey and Woody Harrelson starred as fictionalized versions of themselves who might be related. The show had one season, but reviews were lukewar",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-      "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/",
-      "source": "MacRumors",
-      "published": "2026-12-24T18:51:53+00:00",
-      "summary": "Apple today shared a short ad promoting the Apple Watch Series 12 as a tool for staying on track with fitness goals. The video features people working out succumbing to pillows falling from the sky. Workouts get cut short left and right as people are hit with ",
-      "image": "",
-      "category": "apple"
-    },
-    {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "published": "2026-12-24T18:44:38+00:00",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-      "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T18:08:37+00:00",
-      "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "published": "2026-12-24T18:00:00+00:00",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-      "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
-      "source": "9to5Google",
-      "published": "2026-12-24T17:40:00+00:00",
-      "summary": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/pebble-time-2-7.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-      "url": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/",
-      "source": "MacRumors",
-      "published": "2026-12-24T16:51:31+00:00",
-      "summary": "Thirteen years ago, you could open an app on your iPhone each morning to receive a small gift from Apple. The app was called \" 12 Days of Gifts .\" From December 26 through to January 6, Apple offered a different free download each day. The gifts included music",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-12-days-of-christmas.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "How to Record a Karaoke Video on Your iPhone",
-      "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/",
-      "source": "MacRumors",
-      "published": "2026-12-24T16:45:06+00:00",
-      "summary": "If you feel the need for karaoke after your holiday dinner, Apple Music is the place to record a clip. Introduced in iOS 27.3, Selfie Sing opens your iPhone's front camera and keeps the lyrics on screen while you wail into the mic. When your performance is per",
-      "image": "https://images.macrumors.com/article-new/2026/07/General-Music-App-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:38:02+00:00",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Best Buy Offers Same-Day Pickup on Last-Minute Apple Deals",
-      "url": "https://www.macrumors.com/2026/12/24/best-buy-last-minute-apple-deals/",
-      "source": "MacRumors",
-      "published": "2026-12-24T16:02:00+00:00",
-      "summary": "It's Christmas Eve, and getting a gift delivered in time for tomorrow is not possible at many retailers. However, Best Buy is offering same-day pickup and even delivery by 7 p.m. tonight in many locations, with deals that include some of the year's best prices",
-      "image": "https://images.macrumors.com/article-new/2025/12/Last-Minute-Holiday-Deals-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T16:01:28+00:00",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-      "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
-      "source": "9to5Google",
-      "published": "2026-12-24T15:45:00+00:00",
-      "summary": "Following a leak , Nothing has officially teased its budget-focused Phone (4c), acknowledging this isn’t a device “for everyone.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-phone-4c-teaser.jpeg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T15:40:17+00:00",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-24T15:30:00+00:00",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "published": "2026-12-24T15:00:23+00:00",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "category": "other"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T15:00:00+00:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
-      "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
-      "source": "MacRumors",
-      "published": "2026-12-24T14:59:53+00:00",
-      "summary": "After years of holding out, Walmart finally began accepting tap-to-pay options like Apple Pay and Google Pay in some of its Walmart and Sam's Club stores in August. At the time, the retailer said it planned to roll out these options to all of its U.S. stores b",
-      "image": "https://images.macrumors.com/article-new/2025/01/Apple-Pay-Walmart-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
-      "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
-      "source": "MacRumors",
-      "published": "2026-12-24T14:56:39+00:00",
-      "summary": "WhatsApp announced this week it's adding quantum-resistant encryption to one-to-one chats on iPhone, Android, and the web. Parent company Meta said the rollout began on Monday, and WABetaInfo now reports that the protection has started to reach some users. The",
-      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T13:45:26+00:00",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T13:22:14+00:00",
-      "summary": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concerns about privacy abuses, it now seems near-certain that Appl",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses-02.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "published": "2026-12-24T13:08:03+00:00",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content wi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "published": "2026-12-24T13:00:41+00:00",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "source": "The Verge",
-      "published": "2026-12-24T13:00:00+00:00",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-      "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T12:53:40+00:00",
-      "summary": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau. A leaker has now posted a photo of some far higher quality dummy models, and I really love the minimalist design … more",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/iphone-17-black.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Issued Weather Forecasts in Japan Without a License",
-      "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
-      "source": "MacRumors",
-      "published": "2026-12-24T12:52:44+00:00",
-      "summary": "Apple provided weather forecasts to iPhone users in Japan without the required license, according to Kyodo News . Apple's Japanese subsidiary iTunes K.K. obtained permit No. 258 today after the Japan Meteorological Agency raised the issue. Apple uses weather m",
-      "image": "https://images.macrumors.com/article-new/2026/04/apple-weather-app-icon.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "published": "2026-12-24T12:34:55+00:00",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing foo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T12:32:38+00:00",
-      "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” desi",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
-      "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
-      "source": "MacRumors",
-      "published": "2026-12-24T12:23:04+00:00",
-      "summary": "Chinese display maker BOE has begun mass-producing OLED panels for the next 11-inch iPad Air after receiving Apple's approval, according to ZDNet Korea . BOE began processing glass for the panels in October while still awaiting Apple's approval. Mass productio",
-      "image": "https://images.macrumors.com/article-new/2025/03/m3-ipad-air-blue-hue.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
-      "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/",
-      "source": "MacRumors",
-      "published": "2026-12-24T12:18:13+00:00",
-      "summary": "If the kids are asking where Santa is, we have the map you need. Google now has its annual Santa tracking feature up and running, allowing St. Nick to be tracked in real time on his journey to the North Pole as he starts delivering presents to children around ",
-      "image": "https://images.macrumors.com/article-new/2021/12/santa-tracker.jpg",
-      "category": "google"
-    },
-    {
-      "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-      "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
-      "source": "MacRumors",
-      "published": "2026-12-24T12:07:12+00:00",
-      "summary": "A new image of iPhone 18 , iPhone 18e, and iPhone Air 2 dummy models offers another look at their anticipated designs, lending further weight to rumors that the two lower-cost models will be more alike than ever. Image via Sonny Dickson . Leaker Sonny Dickson ",
-      "image": "https://images.macrumors.com/article-new/2026/12/sonny-dickson-iphone-18-18e-air-2-dummy-models.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-      "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
-      "source": "MacRumors",
-      "published": "2026-12-24T12:03:43+00:00",
-      "summary": "Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the mod",
-      "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "published": "2026-12-24T12:00:10+00:00",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "published": "2026-12-24T12:00:00+00:00",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
     }
   ]
 }
