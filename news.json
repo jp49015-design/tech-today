@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-28T20:46:32.279179+00:00",
+  "updated_at": "2026-12-29T03:16:43.648107+00:00",
   "articles": [
+    {
+      "title": "What’s new in Android’s December 2026 Google System Updates",
+      "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+      "source": "9to5Google",
+      "published": "2026-12-29T01:21:00+00:00",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at de",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "source": "9to5Mac",
+      "published": "2026-12-28T22:15:19+00:00",
+      "summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "source": "MacRumors",
+      "published": "2026-12-28T21:43:44+00:00",
+      "summary": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices. Apple's firmware catalog has a malformed entry for the AirPods Pro 3 , causing iPhones to think a new firmware update is continually availab",
+      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:24:37+00:00",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court i",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "Ars Technica",
+      "published": "2026-12-28T21:06:04+00:00",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
+      "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+      "source": "MacRumors",
+      "published": "2026-12-28T21:00:12+00:00",
+      "summary": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the ",
+      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+      "source": "9to5Mac",
+      "published": "2026-12-28T20:50:38+00:00",
+      "summary": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mx-master-textsniper.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -1359,87 +1440,6 @@
       "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 d",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6,0,94,95.799934373975",
       "category": "other"
-    },
-    {
-      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
-      "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
-      "source": "MacRumors",
-      "published": "2026-12-24T11:02:31+00:00",
-      "summary": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while featuring a higher-capacity battery and a redesigned MagSafe system, according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , the leaker said tha",
-      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "published": "2026-12-24T10:50:37+00:00",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed ma",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "ai"
-    },
-    {
-      "title": "How to Keep Christmas Songs Out of Your Apple Music Replay",
-      "url": "https://www.macrumors.com/2026/12/24/keep-christmas-songs-out-of-replay/",
-      "source": "MacRumors",
-      "published": "2026-12-24T09:00:11+00:00",
-      "summary": "If you're in charge of the music this Christmas, you can keep the whole family's song requests from counting toward your Apple Music Replay. Apple released its 2026 Replay at the end of November, but your playlist of the year's most-played songs still updates ",
-      "image": "https://images.macrumors.com/article-new/2026/10/apple-music-new-logo-red.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
-      "url": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/",
-      "source": "MacRumors",
-      "published": "2026-12-24T00:10:57+00:00",
-      "summary": "Apple is offering free two-hour delivery on eligible, in-stock products for those who want to do some last-minute gift shopping. The two-hour delivery upgrade is available through noon local time on December 24 in most metro areas of the U.S. and Canada. Two-h",
-      "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
-      "url": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/",
-      "source": "MacRumors",
-      "published": "2026-12-23T23:34:11+00:00",
-      "summary": "At the beginning of 2026, it was possible to get an Apple TV 4K for $129. After a June price increase and a refresh in November, the ‌Apple TV‌ sells for $299. If you have an older ‌Apple TV‌, is upgrading worth the premium? Subscribe to the MacRumors YouTube ",
-      "image": "",
-      "category": "apple"
-    },
-    {
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T23:10:59+00:00",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-      "category": "other"
-    },
-    {
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T23:10:59+00:00",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-      "category": "other"
-    },
-    {
-      "title": "New Apple Account Rules for California Teens Start January 1",
-      "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
-      "source": "MacRumors",
-      "published": "2026-12-23T23:10:58+00:00",
-      "summary": "Starting on January 1, 2027, California users under 18 years old who are creating a new Apple Account will need to have their age confirmed by a parent or guardian. Apple detailed the upcoming change in an update to its developer website on age assurance frame",
-      "image": "https://images.macrumors.com/article-new/2026/05/Apple-Developer-Feature-Redux.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T22:26:32+00:00",
-      "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?w=1600",
-      "category": "ai"
     }
   ]
 }
