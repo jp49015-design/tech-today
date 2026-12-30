@@ -1,6 +1,258 @@
 {
-  "updated_at": "2026-12-30T14:44:51.960809+00:00",
+  "updated_at": "2026-12-30T20:55:40.758438+00:00",
   "articles": [
+    {
+      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
+      "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T20:32:01+00:00",
+      "summary": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "published": "2026-12-30T20:12:33+00:00",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "iOS 28: Three new iPhone features rumored for next year",
+      "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T19:45:59+00:00",
+      "summary": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-28.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+      "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
+      "source": "9to5Google",
+      "published": "2026-12-30T19:29:33+00:00",
+      "summary": "Following last week’s launch , the Google Antigravity app now has over 1 million downloads on the Play Store. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-million.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T18:49:46+00:00",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
+      "url": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/",
+      "source": "MacRumors",
+      "published": "2026-12-30T18:49:12+00:00",
+      "summary": "Anker's New Year Sale is in full swing this week, offering direct discounts on the most popular charging accessories of 2026. This event also includes bundle deals and a few exclusive sale items for members. Note: MacRumors is an affiliate partner with Anker. ",
+      "image": "https://images.macrumors.com/article-new/2026/11/anker-blue-bf.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+      "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T18:26:34+00:00",
+      "summary": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge",
+      "published": "2026-12-30T18:25:25+00:00",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "source": "9to5Google",
+      "published": "2026-12-30T18:12:12+00:00",
+      "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-watch-9-11.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-30T17:48:00+00:00",
+      "summary": "Motorola is close to announcing its competitor to the iPhone Duo and Galaxy Z Fold 8 – the Razr Flex. As that approaches, Razr Flex accessory leaks give us better clues around the wide foldable’s Qi2 charging situation. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-accessories-11.jpg?quality=82&strip=all&w=1400",
+      "category": "google"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T17:05:00+00:00",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T16:51:19+00:00",
+      "summary": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "2026 Apple year in review",
+      "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T16:46:44+00:00",
+      "summary": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more. And in Happy Hour Plus, Be",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T16:45:00+00:00",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+      "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+      "source": "9to5Google",
+      "published": "2026-12-30T16:35:00+00:00",
+      "summary": "With a downgrade set to be followed by another downgrade, Samsung is rumored to finally improve its telephoto camera on the Galaxy S28 Ultra. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+      "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+      "source": "9to5Google",
+      "published": "2026-12-30T16:23:57+00:00",
+      "summary": "Honor looks to be jumping headfirst into the wide phone trend, with two major releases early in 2027, according to one leak. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/honor-magic-v6-space-wallpaper.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Free App Turns Your MacBook Into an Accordion",
+      "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/",
+      "source": "MacRumors",
+      "published": "2026-12-30T16:00:40+00:00",
+      "summary": "A new Mac app called Lidcordion lets you play your MacBook like an accordion, with the lid doubling as the instrument's bellows. To play, you hold the MacBook sideways and press the keys with one hand while opening and closing the lid with the other. Pressing ",
+      "image": "https://images.macrumors.com/article-new/2026/12/lidcordion-macbook-pro-app.png",
+      "category": "apple"
+    },
+    {
+      "title": "Three of Garmin’s best budget watches are still $50 off this week",
+      "url": "https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/",
+      "source": "9to5Google",
+      "published": "2026-12-30T15:57:29+00:00",
+      "summary": "The Garmin Forerunner 70, Forerunner 170, and Forerunner 170 Music are still on sale, giving you a great reason to begin your 2027 fitness journey early. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/garmin-forerunner-70-and-170.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "iOS 27 adds new Messages app setting I instantly started using",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T15:45:10+00:00",
+      "summary": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:43:18+00:00",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:27:00+00:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "image": "",
+      "category": "google"
+    },
+    {
+      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "source": "9to5Google",
+      "published": "2026-12-30T15:24:39+00:00",
+      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the la",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-onl-1.webp?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge",
+      "published": "2026-12-30T15:23:46+00:00",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat s",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "iOS 27.4 hints at button change on future iPhone models",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T15:20:41+00:00",
+      "summary": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google is updating devices as far back as Android 12 to improve security",
+      "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+      "source": "9to5Google",
+      "published": "2026-12-30T15:05:00+00:00",
+      "summary": "As the AI era surfaces new security threats, Google says it is updating Android devices as far back as Android 12 with improvements in this new “quantum era” of security. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/android-figures-mwc-2026-5.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T15:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "New iPhone 20 Pro leak signals an unexpected size change",
+      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T14:58:50+00:00",
+      "summary": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-30T14:45:00+00:00",
+      "summary": "According to a new leak, Motorola is effectively rebooting its Razr flip phone series with the new “Razr 27” set to launch as soon as next week with improved specs, design, and more. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/motorola-razr-2026-25.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
     {
       "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
       "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/",
@@ -162,6 +414,15 @@
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obt",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
+    },
+    {
+      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+      "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+      "source": "9to5Google",
+      "published": "2026-12-29T22:00:00+00:00",
+      "summary": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/Pixel-10-Camera-Coach-UI.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
     },
     {
       "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
@@ -479,15 +740,6 @@
       "category": "apple"
     },
     {
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "source": "The Verge",
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Google Blog",
@@ -495,6 +747,15 @@
       "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
       "image": "",
       "category": "google"
+    },
+    {
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
     },
     {
       "title": "A new app tries to redefine your relationship with phone calls",
@@ -920,15 +1181,6 @@
       "category": "apple"
     },
     {
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "source": "Google Blog",
@@ -936,6 +1188,15 @@
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
       "category": "google"
+    },
+    {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "image": "",
+      "category": "other"
     },
     {
       "title": "Springer Nature’s websites have been offline for days after a cyberattack",
@@ -1178,267 +1439,6 @@
       "published": "2026-12-27T21:24:00+00:00",
       "summary": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Focus Digital .\" The leaker provided the information in a new post on Weibo . In th",
       "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-      "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-27T21:11:54+00:00",
-      "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are som",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Elizabeth Holmes has a new legal team",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T20:46:37+00:00",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
-      "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
-      "source": "MacRumors",
-      "published": "2026-12-27T20:45:25+00:00",
-      "summary": "Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each \"blind box\" containing one of six designs at random. For its annual New Year sale , Apple has partnered with accessory manufacturer Native Union on a zippered case shaped li",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T19:32:22+00:00",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source": "9to5Google",
-      "published": "2026-12-27T18:35:44+00:00",
-      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/gemini-logo.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T17:18:49+00:00",
-      "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T17:00:00+00:00",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "source": "9to5Mac",
-      "published": "2026-12-27T15:30:32+00:00",
-      "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T15:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
-      "source": "9to5Google",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but the",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-16.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "published": "2026-12-27T14:00:00+00:00",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music pl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "category": "other"
-    },
-    {
-      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
-      "source": "9to5Google",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "published": "2026-12-27T12:00:00+00:00",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. Af",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
-      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
-      "source": "MacRumors",
-      "published": "2026-12-27T09:00:00+00:00",
-      "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music. Digg co-founder Kevin Rose shared the details on the \"Diggnation\" podcast. He said the two b",
-      "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-      "source": "9to5Mac",
-      "published": "2026-12-27T04:47:59+00:00",
-      "summary": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
-      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
-      "source": "9to5Mac",
-      "published": "2026-12-27T02:12:34+00:00",
-      "summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, an",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-      "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
-      "source": "9to5Google",
-      "published": "2026-12-27T02:05:00+00:00",
-      "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-      "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
-      "source": "9to5Google",
-      "published": "2026-12-26T22:52:00+00:00",
-      "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
-      "source": "9to5Mac",
-      "published": "2026-12-26T21:45:50+00:00",
-      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If yo",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "published": "2026-12-26T21:30:32+00:00",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "source": "TechCrunch",
-      "published": "2026-12-26T20:56:38+00:00",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
-      "source": "9to5Mac",
-      "published": "2026-12-26T20:30:00+00:00",
-      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser e",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
-      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
-      "source": "9to5Mac",
-      "published": "2026-12-26T18:53:27+00:00",
-      "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the compl",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "published": "2026-12-26T18:25:12+00:00",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "You should 100% change these Android settings right now [Video]",
-      "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
-      "source": "9to5Google",
-      "published": "2026-12-26T17:00:00+00:00",
-      "summary": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-9a-with-App-bubbles.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
-      "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/",
-      "source": "MacRumors",
-      "published": "2026-12-26T16:51:27+00:00",
-      "summary": "Best Buy today has a big collection of Apple Watch Ultra 3 models on sale, starting at $499.00 , down from $799.00. This is a big $300 discount on the previous-generation device, and it's a new all-time low price on these models, beating the prices we saw befo",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-ultra-3-blue.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-26T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
-      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-      "source": "9to5Mac",
-      "published": "2026-12-26T15:50:20+00:00",
-      "summary": "This fall, Apple released its first ever touchscreen MacBook Pro . The touchscreen itself received rather lukewarm reception, with some arguing that Apple didn’t do much to prove the value of a touch display on a laptop. Personally, I just think it’s a nice fe",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     }
   ]
