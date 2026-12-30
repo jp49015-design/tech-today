@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-29T18:57:12.906212+00:00",
+  "updated_at": "2026-12-30T00:15:46.068812+00:00",
   "articles": [
+    {
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T00:14:24+00:00",
+      "summary": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. mo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "published": "2026-12-29T23:24:45+00:00",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, an",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T23:11:35+00:00",
+      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T23:05:08+00:00",
+      "summary": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details. mor",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "published": "2026-12-29T22:44:41+00:00",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obt",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+      "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T21:16:50+00:00",
+      "summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "Ars Technica",
+      "published": "2026-12-29T20:41:40+00:00",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "HomeView is getting a new wall mount option with one key advantage",
+      "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T20:13:56+00:00",
+      "summary": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "watchOS 27 has three new updates for Apple Watch faces",
+      "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T20:11:12+00:00",
+      "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
+      "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T20:00:35+00:00",
+      "summary": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-TV-4K-261013.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T19:44:30+00:00",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with at",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Google Pixel sale brings boosted trade-ins and 12 months of Google Fi for free",
+      "url": "https://9to5google.com/2026/12/29/google-pixel-best-buy-year-end-sale/",
+      "source": "9to5Google",
+      "published": "2026-12-29T19:30:00+00:00",
+      "summary": "There’s a crazy Google Pixel sale to end the year, with Best Buy not only offering boosted trade-ins towards a new Pixel phone, but also a full year of Google Fi service for free. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-4.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "source": "MacRumors",
+      "published": "2026-12-29T19:23:53+00:00",
+      "summary": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The code has been removed after customer backlash, but some Claude users described it as spyware and have lost tru",
+      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+      "category": "apple"
+    },
     {
       "title": "Apple TV’s latest canceled shows make sense, except for one",
       "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
@@ -38,6 +182,15 @@
       "category": "apple"
     },
     {
+      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "source": "9to5Google",
+      "published": "2026-12-29T17:10:00+00:00",
+      "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in the years to come. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-buds-4-pro-1.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
       "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
       "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
       "source": "9to5Mac",
@@ -47,6 +200,15 @@
       "category": "apple"
     },
     {
+      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+      "source": "9to5Google",
+      "published": "2026-12-29T17:00:00+00:00",
+      "summary": "The Pixel Watch 5 is a stunning product that, somewhat confusingly, I haven’t quite loved enough to keep wearing…but not for the reasons you would expect. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-Watch-5-Steph-Curry-.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
       "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
       "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
       "source": "9to5Google",
@@ -54,6 +216,15 @@
       "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-fitbit-air-review-4.jpg?quality=82&strip=all&w=1600",
       "category": "google"
+    },
+    {
+      "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
+      "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+      "source": "9to5Mac",
+      "published": "2026-12-29T16:50:00+00:00",
+      "summary": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
     },
     {
       "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
@@ -1268,177 +1439,6 @@
       "published": "2026-12-25T22:28:40+00:00",
       "summary": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the d",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
-      "source": "MacRumors",
-      "published": "2026-12-25T21:00:12+00:00",
-      "summary": "If you got a new iPhone or iPad for Christmas and don't have enough iCloud storage to back up your old device, Apple will give you the extra space you need for free. Apple introduced the feature with iOS 15. It works whether you've filled up your free 5GB of s",
-      "image": "https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
-      "source": "9to5Google",
-      "published": "2026-12-25T16:30:00+00:00",
-      "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-android-auto-6.jpg?quality=82&strip=all&w=1600",
-      "category": "youtube"
-    },
-    {
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-      "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-      "source": "9to5Google",
-      "published": "2026-12-25T15:40:00+00:00",
-      "summary": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/pixel-11-blueprint-wallpaper.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Unwrapped New AirPods? Try These 5 Tips First",
-      "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/",
-      "source": "MacRumors",
-      "published": "2026-12-25T15:00:13+00:00",
-      "summary": "If you're new to AirPods or coming to the AirPods Pro 3 or AirPods 5 from an earlier model, we have a list of tips to help you get the most out of your earbuds. Head Gestures The ‌AirPods Pro 3‌ and the ‌AirPods 5‌ both support head gestures for controlling Si",
-      "image": "https://images.macrumors.com/article-new/2026/12/airpods-pro-3-red-glitter.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-      "source": "9to5Mac",
-      "published": "2026-12-25T14:29:45+00:00",
-      "summary": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "You install or try these apps on your new Android smartphone",
-      "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
-      "source": "9to5Google",
-      "published": "2026-12-25T13:29:57+00:00",
-      "summary": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already usi",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/10/Pixel-8-Pro-App-drawer-12.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "published": "2026-12-25T13:00:00+00:00",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For th",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "published": "2026-12-25T12:00:00+00:00",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source": "The Verge",
-      "published": "2026-12-25T12:00:00+00:00",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Gi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "published": "2026-12-25T11:00:28+00:00",
-      "summary": "This holiday season, give the gift of repairability.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
-      "source": "MacRumors",
-      "published": "2026-12-25T11:00:11+00:00",
-      "summary": "If you received an Apple gift card for Christmas today, we have come up with a list of ways to spend it, with each idea costing up to $60. To redeem an Apple gift card on an iPhone or iPad, open the App Store, tap your photo in the top-right corner, tap the \"R",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
-      "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/",
-      "source": "MacRumors",
-      "published": "2026-12-25T09:00:09+00:00",
-      "summary": "Twenty-five years ago today, MacRumors forum member \"jefhatfield\" asked , \"what apple stuff did you get for christmas?\" \"GeneralAntilles,\" got an 867MHz Power Mac G4, which Apple sold for $2,499. \"sparkleytone\" received their first Mac as an early Christmas pr",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-logo-holiday-feature.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-      "source": "9to5Mac",
-      "published": "2026-12-25T01:33:46+00:00",
-      "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "What new Google Messages features are rolling out [December 2026]",
-      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-      "source": "9to5Google",
-      "published": "2026-12-25T01:15:00+00:00",
-      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current ",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Google Antigravity resets Gemini quota as holiday surprise",
-      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
-      "source": "9to5Google",
-      "published": "2026-12-25T00:28:54+00:00",
-      "summary": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "published": "2026-12-24T22:32:42+00:00",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-      "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T21:52:13+00:00",
-      "summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your sm",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
-      "source": "9to5Mac",
-      "published": "2026-12-24T21:04:38+00:00",
-      "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
-      "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/",
-      "source": "MacRumors",
-      "published": "2026-12-24T21:00:12+00:00",
-      "summary": "If you're still looking for a Christmas gift, you can buy someone an iPhone or iPad app today and schedule it to arrive by email tomorrow. You'll find Apple's gifting option in the App Store 's share sheet. It works with eligible paid apps and games. On your i",
-      "image": "https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg",
       "category": "apple"
     }
   ]
