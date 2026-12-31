@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T01:30:31.209198+00:00",
+  "updated_at": "2026-12-31T08:31:40.063526+00:00",
   "articles": [
+    {
+      "title": "Look Back at Apple's 2026 With The MacRumors Show",
+      "url": "https://www.macrumors.com/2026/12/31/look-back-at-apple-2026/",
+      "source": "MacRumors",
+      "published": "2026-12-31T08:30:12+00:00",
+      "summary": "If you missed the final episode of The MacRumors Show for 2026, there's still time to listen on Apple Podcasts or watch on YouTube before midnight. We look back at the year Apple turned 50, John Ternus succeeded Tim Cook as CEO, and the iPhone Duo and the firs",
+      "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
+      "category": "apple"
+    },
     {
       "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
       "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
@@ -1431,15 +1440,6 @@
       "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
       "category": "other"
-    },
-    {
-      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-      "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
-      "source": "MacRumors",
-      "published": "2026-12-28T09:00:09+00:00",
-      "summary": "New Year's Day is still four days away, but on an iPhone using the default U.S. calendar settings, the first week of 2027 began yesterday. To check, open Settings, tap Apps, select Calendar, and enable \" Week Numbers .\" Open the Calendar app in month view and ",
-      "image": "https://images.macrumors.com/article-new/2022/01/General-Calendar-Feature.jpg",
-      "category": "apple"
     }
   ]
 }
