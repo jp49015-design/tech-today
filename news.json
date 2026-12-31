@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-31T16:41:36.208029+00:00",
+  "updated_at": "2026-12-31T22:15:46.582224+00:00",
   "articles": [
+    {
+      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+      "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T22:05:48+00:00",
+      "summary": "We discuss our favorite Apple products of 2026, the iPhone Duo and the M5 MacBook Air, and look ahead to 2027. Jeff explains using MCP servers for video editing, and we talk AI in Final Cut Pro, DIY apps, Siri’s future, new iPads, and the 20th-anniversary iPho",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-096.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+      "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T21:25:30+00:00",
+      "summary": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T20:58:52+00:00",
+      "summary": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T20:27:31+00:00",
+      "summary": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+      "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T20:03:56+00:00",
+      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specifi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "published": "2026-12-31T19:27:58+00:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T19:26:08+00:00",
+      "summary": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "published": "2026-12-31T19:24:54+00:00",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal so",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Honor confirms its wide foldable will debut at MWC 2027",
+      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "source": "9to5Google",
+      "published": "2026-12-31T19:09:24+00:00",
+      "summary": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/weibo-9.jpg?quality=82&strip=all&w=1500",
+      "category": "google"
+    },
+    {
+      "title": "What's on Your Apple Wish List for 2027?",
+      "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
+      "source": "MacRumors",
+      "published": "2026-12-31T18:57:10+00:00",
+      "summary": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark the occasion with a redesign. Rumors suggest the \"iPhone 20 Pro\" will have glass ",
+      "image": "https://images.macrumors.com/article-new/2026/12/What-Do-You-Want-to-See-From-Apple-in-2027-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+      "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T18:42:12+00:00",
+      "summary": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/hbo-max-paramount-plus-apps.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+      "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T18:31:52+00:00",
+      "summary": "Disney pulled its official Star Wars app for iPhone and iPad from the US App Store on New Year’s Eve. The Android version is also gone from Google Play. Disney hasn’t publicly explained why it retired the app. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/star-wars-app.webp?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-31T18:30:00+00:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "source": "TechCrunch",
+      "published": "2026-12-31T18:13:23+00:00",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+      "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
+      "source": "MacRumors",
+      "published": "2026-12-31T18:00:12+00:00",
+      "summary": "You can write your New Year's messages now and have your iPhone send them at midnight. Here's how to do it. Apple introduced Send Later with iOS 18. The feature requires iMessage, and recipients won't see that you scheduled your greeting in advance. Open Messa",
+      "image": "https://images.macrumors.com/article-new/2025/01/General-Apps-Messages-Redux.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Why You Should Update Your iPhone Software Before the New Year",
+      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "source": "MacRumors",
+      "published": "2026-12-31T17:16:37+00:00",
+      "summary": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researchers. In a new report today filed by Reuters , mobile security firm iVerify and bro",
+      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+      "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T17:10:35+00:00",
+      "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+      "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+      "source": "MacRumors",
+      "published": "2026-12-31T16:51:37+00:00",
+      "summary": "A new theme for the free Mac app RetroMac gives the original Mac OS X desktop the look of BeOS, a rival operating system Apple considered for the Mac 30 years ago. In 1996, Apple was looking for a replacement for the classic Mac OS. It compared two alternative",
+      "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
+      "category": "apple"
+    },
     {
       "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
       "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/",
@@ -18,6 +180,15 @@
       "summary": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed sin",
       "image": "https://images.macrumors.com/article-new/2019/05/15-inch-macbook-pro-2019.jpg",
       "category": "apple"
+    },
+    {
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "source": "TechCrunch",
+      "published": "2026-12-31T16:10:00+00:00",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "image": "",
+      "category": "other"
     },
     {
       "title": "The next wave of fusion power startups promise to do it cheaper and faster",
@@ -1269,177 +1440,6 @@
       "summary": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back. In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the ",
       "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
       "category": "apple"
-    },
-    {
-      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
-      "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T20:50:38+00:00",
-      "summary": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mx-master-textsniper.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T20:33:01+00:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "image": "",
-      "category": "ai"
-    },
-    {
-      "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
-      "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
-      "source": "9to5Google",
-      "published": "2026-12-28T20:11:42+00:00",
-      "summary": "The Samsung ISOCELL HPU introduces 0.7µm pixels, 360FPS video capture, and a massive 1/1.1-inch size. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T19:41:10+00:00",
-      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "source": "Ars Technica",
-      "published": "2026-12-28T19:35:02+00:00",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Apple wins document order against OpenAI, but must narrow its searches",
-      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T19:29:00+00:00",
-      "summary": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
-      "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T19:13:00+00:00",
-      "summary": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the boxes I want with up to 8 bills of cash and up to 9 cards. more",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_820857.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T19:08:14+00:00",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front ",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Using my Mac to research family history",
-      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T18:55:51+00:00",
-      "summary": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whic",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macfamilytree.webp?w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T18:52:22+00:00",
-      "summary": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
-      "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
-      "source": "9to5Google",
-      "published": "2026-12-28T18:30:00+00:00",
-      "summary": "Samsung’s S Pen stylus is beloved, but also only on a single smartphone at this point seeing as the Galaxy Z Fold series has dropped support. But, according to a new Samsung app update, the Galaxy Z Fold 9 could be reviving S Pen support. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-v-fold-shape.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "WhatsApp is bringing post-quantum protection to iPhone users",
-      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T18:29:12+00:00",
-      "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
-      "source": "MacRumors",
-      "published": "2026-12-28T18:26:01+00:00",
-      "summary": "Apple tested multiple changes for the Home Screen prior to launching iOS 27 , but never released them, according to leaker pdfu. Signs of the features are tucked away in iOS 27 and were added in the first ‌iOS 27‌ beta. Some of the biggest changes included a f",
-      "image": "https://images.macrumors.com/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
-      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
-      "source": "9to5Google",
-      "published": "2026-12-28T18:24:02+00:00",
-      "summary": "Samsung’s Galaxy Studio headphones have surfaced in newly leaked images with a design that looks rather familiar. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Galaxy-Studio-Headphones-leak-2.jpg?quality=82&strip=all&w=1400",
-      "category": "google"
-    },
-    {
-      "title": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
-      "url": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/",
-      "source": "9to5Google",
-      "published": "2026-12-28T18:05:00+00:00",
-      "summary": "Ahead of its unveiling next week, Motorola has shared more Razr Flex teasers, including poking fun at its rival, the iPhone Duo. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-teaser.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
-      "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T18:02:00+00:00",
-      "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/MagSafe-holiday-retouched.jpg?quality=82&strip=all&w=1500",
-      "category": "apple"
-    },
-    {
-      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
-      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
-      "source": "9to5Google",
-      "published": "2026-12-28T17:45:00+00:00",
-      "summary": "New software leaks suggest that Samsung’s One UI 9.5 update will add a new way to identify the history of a photo, helping users to tell if AI was involved in what they’re seeing. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/06/Galaxy-S25-Ultra-camera-app.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Got a new Mac? Here are five apps I can’t live without",
-      "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T17:30:10+00:00",
-      "summary": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually install as soon as I get a new Mac. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/macbook-air-hello-m2.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-      "source": "9to5Google",
-      "published": "2026-12-28T17:25:53+00:00",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Galaxy-Buds-Active-leak.jpg?quality=82&strip=all&w=1400",
-      "category": "google"
     }
   ]
 }
