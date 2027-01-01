@@ -1,6 +1,78 @@
 {
-  "updated_at": "2027-01-01T18:26:25.589102+00:00",
+  "updated_at": "2027-01-01T23:58:08.117499+00:00",
   "articles": [
+    {
+      "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T23:35:10+00:00",
+      "summary": "Apple’s four-day New Year sale is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualify for both a gift card and a free limited-edition AirTag. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "source": "9to5Google",
+      "published": "2027-01-01T23:13:16+00:00",
+      "summary": "Following the previous one on Christmas Eve, Google Antigravity is rolling out another Gemini quota reset to celebrate 2027. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Googlebook-Antigravity-Macro.jpg?quality=82&strip=all&w=1600",
+      "category": "ai"
+    },
+    {
+      "title": "Three Apple Stores Temporarily Closing Later This Month",
+      "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
+      "source": "MacRumors",
+      "published": "2027-01-01T21:49:40+00:00",
+      "summary": "Three of Apple's retail stores will be temporarily closed for renovations later this month: Apple King of Prussia (Philadelphia area) starting January 10, Apple Manchester Arndale (England) starting January 17, and Apple Southdale (Minneapolis area) starting J",
+      "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01T21:08:31+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Pl",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+      "source": "MacRumors",
+      "published": "2027-01-01T20:00:12+00:00",
+      "summary": "Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone. \"The first 30 years were just the beginning. Welcome to 2007,\" read the message above a backlit Apple logo on Januar",
+      "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png",
+      "category": "apple"
+    },
+    {
+      "title": "Google botched the Pixel HiLight launch, but potential remains",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+      "source": "9to5Google",
+      "published": "2027-01-01T20:00:00+00:00",
+      "summary": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep iterati",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "url": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T19:58:00+00:00",
+      "summary": "Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup include",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T19:01:50+00:00",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "category": "other"
+    },
     {
       "title": "Google raises Pixel 11 prices by up to $350",
       "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
@@ -155,6 +227,15 @@
       "category": "other"
     },
     {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "category": "other"
+    },
+    {
       "title": "Meet the new tech laws of 2027",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "source": "The Verge",
@@ -170,15 +251,6 @@
       "published": "2027-01-01T13:00:00+00:00",
       "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to p",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "source": "Ars Technica",
-      "published": "2027-01-01T13:00:00+00:00",
-      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
       "category": "other"
     },
     {
@@ -1367,78 +1439,6 @@
       "published": "2026-12-29T16:16:07+00:00",
       "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Baseus-magsafe-5000mah-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T16:05:00+00:00",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "source": "The Verge",
-      "published": "2026-12-29T16:04:50+00:00",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glim",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T16:00:00+00:00",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
-      "source": "9to5Google",
-      "published": "2026-12-29T15:57:12+00:00",
-      "summary": "Google announced today that a “cyber intrusion” last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/google-logo-4.jpg?quality=82&strip=all&w=1600",
-      "category": "ai"
-    },
-    {
-      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T15:52:03+00:00",
-      "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T15:45:00+00:00",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "iOS 27 has five new iPhone features I’ve been really loving",
-      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T15:05:42+00:00",
-      "summary": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-black-ios-27-official-apple.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google Blog",
-      "published": "2026-12-29T15:00:00+00:00",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
       "category": "google"
     }
   ]
