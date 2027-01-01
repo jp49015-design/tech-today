@@ -1,6 +1,204 @@
 {
-  "updated_at": "2027-01-01T10:27:22.693973+00:00",
+  "updated_at": "2027-01-01T18:26:25.589102+00:00",
   "articles": [
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "published": "2027-01-01T18:03:32+00:00",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "google"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T17:38:59+00:00",
+      "summary": "Apple Watch ( from $199, reg. $249 ) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027. Whether you’re setting up your first Apple Watch or giving one you already own another shot, here are some of my favorite tips ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-watch-modular-ultra-new-years-day-2027.webp.png?w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T17:01:02+00:00",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "published": "2027-01-01T17:00:00+00:00",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+      "url": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout/",
+      "source": "MacRumors",
+      "published": "2027-01-01T16:59:14+00:00",
+      "summary": "It's 2027, and we're kicking off the New Year with all of the best Apple-related discounts you can find online this week. Many of these are matching (or beating) the low prices we saw over the holidays, including Apple Watch Series 12, MacBook Air, Mac mini, a",
+      "image": "https://images.macrumors.com/article-new/2025/12/best-apple-deals-hero-glitter-blue.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "source": "9to5Google",
+      "published": "2027-01-01T16:49:46+00:00",
+      "summary": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants up by hundreds. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-and-Googlebook.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T16:21:15+00:00",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Plaud says data breach compromised user recordings and AI transcripts",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "source": "9to5Google",
+      "published": "2027-01-01T16:18:19+00:00",
+      "summary": "Users with Plaud AI’s recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place. The breach affected user-recorded files and transcripts stored in the app. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+      "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
+      "source": "MacRumors",
+      "published": "2027-01-01T16:15:18+00:00",
+      "summary": "iPhone driver's licenses in the Apple Wallet app are currently available in 16 U.S. states, and the feature should expand to more states in 2027. Starting this year, residents of Connecticut will be able to add their driver's license or state ID to the Apple W",
+      "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Security Bite: Apple threat landscape review (December)",
+      "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T15:35:55+00:00",
+      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specifi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T15:31:51+00:00",
+      "summary": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/plaud.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "These Will Be Apple's First New Products of 2027",
+      "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/",
+      "source": "MacRumors",
+      "published": "2027-01-01T14:59:19+00:00",
+      "summary": "Happy New Year! Now that the calendar has turned to 2027, it is a fitting time to look at Apple's first new products expected this year. In his Power On newsletter , Bloomberg 's Mark Gurman said he expected Apple's first new products in 2027 to be an iPhone 1",
+      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Logo-Glow.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Here’s everything new Apple TV has coming in January",
+      "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
+      "source": "9to5Mac",
+      "published": "2027-01-01T14:17:10+00:00",
+      "summary": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T14:11:07+00:00",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "published": "2027-01-01T14:00:00+00:00",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to p",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T12:00:59+00:00",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "category": "other"
+    },
+    {
+      "title": "CarPlay Ultra's Rollout Stalled Completely in 2026",
+      "url": "https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/",
+      "source": "MacRumors",
+      "published": "2027-01-01T12:00:09+00:00",
+      "summary": "In May 2025, Apple launched CarPlay Ultra , the long-awaited next-generation version of CarPlay that it first previewed in 2022 . Unfortunately, it is now 2027 and CarPlay Ultra is still limited to select Aston Martin vehicles with six-figure price tags. CarPl",
+      "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg",
+      "category": "apple"
+    },
     {
       "title": "Apple Just Broke a Tradition It Held for 19 Years",
       "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
@@ -1242,204 +1440,6 @@
       "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
       "category": "google"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google Blog",
-      "published": "2026-12-29T15:00:00+00:00",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
-      "category": "google"
-    },
-    {
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T15:00:00+00:00",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
-      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
-      "source": "MacRumors",
-      "published": "2026-12-29T14:40:34+00:00",
-      "summary": "Apple has initially approved Samsung Display's next-generation OLED material set, M17, for the 20th-anniversary iPhone, according to Korean outlet The Elec . Final approval of the finished panels is reportedly expected around May or June, ahead of the device's",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Three new iPhones will launch early next year, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T14:10:09+00:00",
-      "summary": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-front-dynamic-island.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Google Blog",
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
-      "image": "",
-      "category": "google"
-    },
-    {
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "source": "The Verge",
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "source": "The Verge",
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the peo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "published": "2026-12-29T13:57:14+00:00",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including V",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
-      "source": "MacRumors",
-      "published": "2026-12-29T13:55:22+00:00",
-      "summary": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research . LG Display will join Samsung as a main panel supplier for the next version of Apple's ultra-thin ",
-      "image": "https://images.macrumors.com/article-new/2026/09/iphone-air-2.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "The Galaxy Z Fold 8 returns to Black Friday pricing with this New Year’s deal",
-      "url": "https://9to5google.com/2026/12/29/the-galaxy-z-fold-8-returns-to-black-friday-pricing-with-this-new-years-deal/",
-      "source": "9to5Google",
-      "published": "2026-12-29T13:07:22+00:00",
-      "summary": "What better way to ring in the New Year than with a fantastic new phone? more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-fully-open-rear.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "source": "Ars Technica",
-      "published": "2026-12-29T13:00:18+00:00",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "published": "2026-12-29T13:00:00+00:00",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tr",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge",
-      "published": "2026-12-29T13:00:00+00:00",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
-      "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
-      "source": "MacRumors",
-      "published": "2026-12-29T12:05:29+00:00",
-      "summary": "Schneider Electric now lists January 15, 2027 as the U.S. launch date for its Power over Ethernet (PoE) wall mount for Apple's HomeView. Developed in collaboration with Apple, the mount uses a single Ethernet cable to provide both 20W of power and a wired netw",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png",
-      "category": "apple"
-    },
-    {
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "source": "Ars Technica",
-      "published": "2026-12-29T12:00:15+00:00",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
-      "category": "other"
-    },
-    {
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "source": "The Verge",
-      "published": "2026-12-29T12:00:00+00:00",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, peo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
-      "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
-      "source": "MacRumors",
-      "published": "2026-12-29T11:47:25+00:00",
-      "summary": "Apple and Epic Games have until tomorrow to submit 50 internal Apple documents to a federal judge amid allegations that the company withheld evidence about the App Store . According to a court order on December 23, a U.S. magistrate judge will privately examin",
-      "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "published": "2026-12-29T11:11:29+00:00",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncove",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "iPhone 18e Rumored to Feature Camera Control",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
-      "source": "MacRumors",
-      "published": "2026-12-29T11:10:53+00:00",
-      "summary": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \" Digital Chat Station .\" In a new post on Weibo , the leaker said that the iPhone 18e will have a redesigned enclosu",
-      "image": "https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
-      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T11:00:00+00:00",
-      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect App",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "What’s new in Android’s December 2026 Google System Updates",
-      "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
-      "source": "9to5Google",
-      "published": "2026-12-29T01:21:00+00:00",
-      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at de",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T22:30:28+00:00",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "image": "",
-      "category": "other"
     }
   ]
 }
