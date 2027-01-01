@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T02:51:38.866602+00:00",
+  "updated_at": "2027-01-01T10:27:22.693973+00:00",
   "articles": [
+    {
+      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
+      "source": "MacRumors",
+      "published": "2027-01-01T08:01:11+00:00",
+      "summary": "With 2026 now over, Apple has officially broken a 19-year tradition of releasing a new generation of its standard flagship iPhone every calendar year. From the original model in 2007 through the iPhone 17 in 2025, Apple introduced a new mainline generation eve",
+      "image": "https://images.macrumors.com/article-new/2023/09/Apple-Logo-Spotlight.jpg",
+      "category": "apple"
+    },
     {
       "title": "How to Turn Your 2026 Photos Into a Movie on iPhone",
       "url": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/",
@@ -221,7 +230,7 @@
       "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
       "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
       "source": "MacRumors",
-      "published": "2026-12-31T16:29:59+00:00",
+      "published": "2026-12-31T16:29:48+00:00",
       "summary": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed sin",
       "image": "https://images.macrumors.com/article-new/2019/05/15-inch-macbook-pro-2019.jpg",
       "category": "apple"
@@ -1431,15 +1440,6 @@
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "image": "",
       "category": "other"
-    },
-    {
-      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
-      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-      "source": "9to5Mac",
-      "published": "2026-12-28T22:15:19+00:00",
-      "summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
     }
   ]
 }
