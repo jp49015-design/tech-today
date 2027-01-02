@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-02T05:45:33.985899+00:00",
+  "updated_at": "2027-01-02T12:40:26.258324+00:00",
   "articles": [
+    {
+      "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
+      "url": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T12:21:30+00:00",
+      "summary": "We are bringing in the New Year with a host of price drops on Apple gear, starting with the return of Amazon all-time lows on Apple Watch Series 12 at $100 off , as well as AirPods Pro 3 at $50 off and AirPods Max 2 at $100 off . But another serious headliner ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/Apple-New-Years-2027-deals.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "Gmail Is Losing Two Features This Month: Here's What to Do",
+      "url": "https://www.macrumors.com/2027/01/02/gmail-losing-two-features-this-month/",
+      "source": "MacRumors",
+      "published": "2027-01-02T12:00:04+00:00",
+      "summary": "You can still read your Gmail and Yahoo Mail messages in one inbox on your iPhone when Google discontinues two features this month. Gmail will stop fetching messages from other email providers using POP. Google is also dropping Gmailify, which lets Gmail sort ",
+      "image": "https://images.macrumors.com/article-new/2026/12/gmail.png",
+      "category": "apple"
+    },
+    {
+      "title": "Your iPhone Can Show You Where You Went in 2026",
+      "url": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "source": "MacRumors",
+      "published": "2027-01-02T06:00:11+00:00",
+      "summary": "If you can't remember the name of a restaurant you visited on vacation in 2026, Apple Maps may have saved it even if you never asked for directions. Open Maps on your iPhone, tap Places, then tap Visited Places . Tap All Visits to browse your history, or narro",
+      "image": "https://images.macrumors.com/article-new/2025/07/iOS-26-Maps-Glass.jpg",
+      "category": "apple"
+    },
     {
       "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
       "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
@@ -1412,33 +1439,6 @@
       "published": "2026-12-29T16:50:00+00:00",
       "summary": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
-      "source": "9to5Google",
-      "published": "2026-12-29T16:30:00+00:00",
-      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-ultra-onl-2.webp?w=1600",
-      "category": "google"
-    },
-    {
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "source": "The Verge",
-      "published": "2026-12-29T16:30:00+00:00",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
-      "category": "other"
-    },
-    {
-      "title": "New Home Screen changes in the works for iPhone, per leak",
-      "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T16:27:09+00:00",
-      "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     }
   ]
