@@ -1,6 +1,114 @@
 {
-  "updated_at": "2027-01-02T12:40:26.258324+00:00",
+  "updated_at": "2027-01-02T18:44:41.119573+00:00",
   "articles": [
+    {
+      "title": "A bad week for Anthropic and privacy",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "TechCrunch",
+      "published": "2027-01-02T18:12:30+00:00",
+      "summary": "Oops.",
+      "image": "",
+      "category": "other"
+    },
+    {
+      "title": "Nvidia officially confirms new Shield TV ‘2’ is coming next week",
+      "url": "https://9to5google.com/2027/01/02/nvidia-officially-confirms-new-shield-tv-2-is-coming-next-week/",
+      "source": "9to5Google",
+      "published": "2027-01-02T18:04:12+00:00",
+      "summary": "The beloved Nvidia Shield TV is finally getting a sequel. That’s the official word from Nvidia, which just teased a January 5th announcement. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/04/Nvidia-Shield-TV-Pro-3.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple's MacBook Neo Could Get 50% More RAM This Year",
+      "url": "https://www.macrumors.com/2027/01/02/cheapest-macbook-could-get-more-ram/",
+      "source": "MacRumors",
+      "published": "2027-01-02T18:00:14+00:00",
+      "summary": "Apple's next MacBook Neo could come with 12GB of RAM, up from 8GB, according to a series of reports dating back to last spring. Apple launched the ‌MacBook Neo‌ in March 2026 at $599, making it the company's most affordable laptop ever. Demand exceeded Apple's",
+      "image": "https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "My favorite connected home tech in 2027",
+      "url": "https://9to5mac.com/2027/01/02/favorite-tech-for-a-connected-home-2027/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T17:59:51+00:00",
+      "summary": "I’ve been writing about HomeKit on 9to5Mac for over a decade now, and while I still appreciate when a product works with Apple’s Home app, some of my favorite pieces of technology around the house these days have very little to do with HomeKit. With that in mi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/matic-robot-connected-home-2027.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "It’s going to be a rough year for tech and smartphones [Video]",
+      "url": "https://9to5google.com/2027/01/02/its-going-to-be-a-rough-year-for-tech-and-smartphones-video/",
+      "source": "9to5Google",
+      "published": "2027-01-02T17:00:00+00:00",
+      "summary": "Yes, we’re set for more price hikes, awful “deals,” and probably a wave of products that might actually be worse than the tech and devices they are set to replace. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Expensive-tech.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Apple Store on Las Vegas Strip Temporarily Closing",
+      "url": "https://www.macrumors.com/2027/01/02/apple-fashion-show-temporarily-closing/",
+      "source": "MacRumors",
+      "published": "2027-01-02T16:28:09+00:00",
+      "summary": "Apple today announced that its retail store at the Fashion Show shopping mall on the Las Vegas Strip will be temporarily closed for renovations starting Saturday, January 16 at 9 p.m. local time. In the meantime, customers can visit Apple's nearby store at The",
+      "image": "https://images.macrumors.com/article-new/2027/01/Apple-Fashion-Show-scaled.jpeg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple temporarily closing four retail stores this month",
+      "url": "https://9to5mac.com/2027/01/02/temporary-apple-store-closures-january/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T16:00:49+00:00",
+      "summary": "Apple is temporarily closing four retail stores for refurbishment this month. The closures affect locations in Minnesota, Nevada, and Pennsylvania in the United States, and Manchester in the UK. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-Southdale.jpeg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
+    {
+      "title": "iPhone Air 2 is launching this spring, here’s why it has more to prove than ever",
+      "url": "https://9to5mac.com/2027/01/02/iphone-air-2-has-a-lot-to-prove-heres-why/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T15:43:42+00:00",
+      "summary": "In just a few months, Apple will take the stage to unveil the second-generation iPhone Air to the world, after taking a bit more time to go back to the drawing board and incorporate a second camera into the design. That said, iPhone Air is no longer the flashy",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Second-gen-iPhone-Air-may-get-two-cameras.jpg?quality=82&strip=all&w=1500",
+      "category": "apple"
+    },
+    {
+      "title": "Samsung bets Galaxy Z Fold 9 and two other S Pen foldables will boost its 2027 totals",
+      "url": "https://9to5google.com/2027/01/02/galaxy-z-fold-9-s-pen-production-report/",
+      "source": "9to5Google",
+      "published": "2027-01-02T14:50:00+00:00",
+      "summary": "Samsung is apparently gearing up to revive S Pen support on its new foldables, with support reportedly coming to Galaxy Z Fold 9 and two other foldables. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Fold-8-and-Fold-8-Ultra-inner-display.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Samsung leaks show Android-based laptop with One UI instead of Googlebook, new DeX [Gallery]",
+      "url": "https://9to5google.com/2027/01/02/samsung-leaks-show-android-based-laptop-with-one-ui-instead-of-googlebook-new-dex-gallery/",
+      "source": "9to5Google",
+      "published": "2027-01-02T14:30:00+00:00",
+      "summary": "Android-based laptops have arrived courtesy of Googlebook, but it seems that won’t be alone as Samsung is working on its own Android-based laptop which has now leaked with One UI instead of Google’s offering. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2027/01/sg-samsung-android-laptop-1.png?w=1600",
+      "category": "google"
+    },
+    {
+      "title": "Top Stories: Apple's 2027 Plans, iPhone Rumors, and More",
+      "url": "https://www.macrumors.com/2027/01/02/top-stories-apple-2027-plans/",
+      "source": "MacRumors",
+      "published": "2027-01-02T14:00:12+00:00",
+      "summary": "Happy New Year! After a busy 2026 for Apple, it looks like 2027 might end being even busier, so buckle up and enjoy the ride! We've got a full guide outlining what we're expecting from Apple this year, plus fresh rumors specifically about a couple of the upcom",
+      "image": "https://images.macrumors.com/article-new/2027/01/top-stories-2027-01-02.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Apple @ Work: Apple should rebuild its USB-C multiport adapter to simplify IT deployments",
+      "url": "https://9to5mac.com/2027/01/02/apple-usb-c-adapter-simplify-it-deployments/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T14:00:00+00:00",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+      "category": "apple"
+    },
     {
       "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
       "url": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
@@ -1100,6 +1208,15 @@
       "category": "apple"
     },
     {
+      "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak claims [Gallery]",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
+      "source": "9to5Google",
+      "published": "2026-12-30T14:45:00+00:00",
+      "summary": "According to a new leak, Motorola is effectively rebooting its Razr flip phone series with the new “Razr 27” set to launch as soon as next week with improved specs, design, and more. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/motorola-razr-2026-25.jpg?quality=82&strip=all&w=1600",
+      "category": "google"
+    },
+    {
       "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
       "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
       "source": "9to5Google",
@@ -1322,123 +1439,6 @@
       "published": "2026-12-29T20:11:12+00:00",
       "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T20:00:35+00:00",
-      "summary": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-TV-4K-261013.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T19:44:30+00:00",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with at",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "Google Pixel sale brings boosted trade-ins and 12 months of Google Fi for free",
-      "url": "https://9to5google.com/2026/12/29/google-pixel-best-buy-year-end-sale/",
-      "source": "9to5Google",
-      "published": "2026-12-29T19:30:00+00:00",
-      "summary": "There’s a crazy Google Pixel sale to end the year, with Best Buy not only offering boosted trade-ins towards a new Pixel phone, but also a full year of Google Fi service for free. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Canyon-4.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
-      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
-      "source": "MacRumors",
-      "published": "2026-12-29T19:23:53+00:00",
-      "summary": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The code has been removed after customer backlash, but some Claude users described it as spyware and have lost tru",
-      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple TV’s latest canceled shows make sense, except for one",
-      "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T18:39:50+00:00",
-      "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/apple-tv-logo.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "source": "Ars Technica",
-      "published": "2026-12-29T18:10:01+00:00",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-      "category": "other"
-    },
-    {
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "url": "https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12/",
-      "source": "MacRumors",
-      "published": "2026-12-29T17:20:00+00:00",
-      "summary": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-gold-glitter.jpeg",
-      "category": "apple"
-    },
-    {
-      "title": "Apple Working on Better Under-Display Camera for iPhone",
-      "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/",
-      "source": "MacRumors",
-      "published": "2026-12-29T17:11:15+00:00",
-      "summary": "Apple is targeting 2028 or 2029 for its second-generation under-display camera for the iPhone, according to the Korean leaker known as \"yeux1122.\" In a new post on Naver citing sources in Apple's supply chain, the leaker said Apple is developing new components",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-inner-under-display-camera.png",
-      "category": "apple"
-    },
-    {
-      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
-      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
-      "source": "9to5Google",
-      "published": "2026-12-29T17:10:00+00:00",
-      "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in the years to come. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-buds-4-pro-1.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
-      "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T17:03:22+00:00",
-      "summary": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best battery-health practices. Because of this, I notice my iPhone gets warm to the touch from t",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-2.jpg?quality=82&strip=all&w=1600",
-      "category": "apple"
-    },
-    {
-      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
-      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
-      "source": "9to5Google",
-      "published": "2026-12-29T17:00:00+00:00",
-      "summary": "The Pixel Watch 5 is a stunning product that, somewhat confusingly, I haven’t quite loved enough to keep wearing…but not for the reasons you would expect. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-Watch-5-Steph-Curry-.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
-      "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
-      "source": "9to5Google",
-      "published": "2026-12-29T16:55:00+00:00",
-      "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-fitbit-air-review-4.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
-    },
-    {
-      "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
-      "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
-      "source": "9to5Mac",
-      "published": "2026-12-29T16:50:00+00:00",
-      "summary": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     }
   ]
