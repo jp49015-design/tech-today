@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T23:58:08.117499+00:00",
+  "updated_at": "2027-01-02T05:45:33.985899+00:00",
   "articles": [
+    {
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "source": "9to5Mac",
+      "published": "2027-01-02T04:32:46+00:00",
+      "summary": "GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. With i",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+      "category": "apple"
+    },
     {
       "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
       "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
@@ -227,15 +236,6 @@
       "category": "other"
     },
     {
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "source": "Ars Technica",
-      "published": "2027-01-01T13:00:00+00:00",
-      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
-      "category": "other"
-    },
-    {
       "title": "Meet the new tech laws of 2027",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "source": "The Verge",
@@ -251,6 +251,15 @@
       "published": "2027-01-01T13:00:00+00:00",
       "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to p",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+      "category": "other"
+    },
+    {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
       "category": "other"
     },
     {
@@ -737,6 +746,15 @@
       "published": "2026-12-31T08:30:12+00:00",
       "summary": "If you missed the final episode of The MacRumors Show for 2026, there's still time to listen on Apple Podcasts or watch on YouTube before midnight. We look back at the year Apple turned 50, John Ternus succeeded Tim Cook as CEO, and the iPhone Duo and the firs",
       "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
+      "category": "apple"
+    },
+    {
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts [U]",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "source": "9to5Mac",
+      "published": "2026-12-31T01:04:52+00:00",
+      "summary": "Update, January 1: 37signals has published a postmortem with a detailed account of the security failures that led to the breach. You can read it here . The original post follows below. 37signals today confirmed that someone accessed details from about 76,000 a",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
     },
     {
@@ -1422,24 +1440,6 @@
       "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&w=1600",
       "category": "apple"
-    },
-    {
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "source": "TechCrunch",
-      "published": "2026-12-29T16:17:00+00:00",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-      "image": "",
-      "category": "other"
-    },
-    {
-      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
-      "url": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
-      "source": "9to5Google",
-      "published": "2026-12-29T16:16:07+00:00",
-      "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Baseus-magsafe-5000mah-2.jpg?quality=82&strip=all&w=1600",
-      "category": "google"
     }
   ]
 }
